@@ -21,7 +21,7 @@
  {
   "name": "video-section",
   "search": "<!-- wp:paragraph \\{\"className\":\"cta-inline\"\\} -->\\s*<p class=\"cta-inline\"><strong>Prefer video\\?</strong> <a href=\"https://alleastbayproperties\\.com/videos/california-eviction-notice-requirements-2026/\">.*?Thanks for watching\\.</p>\\s*<!-- /wp:paragraph --></details>\\s*<!-- /wp:details -->",
-  "replace": "<!-- wp:paragraph {\"className\":\"cta-inline\"} -->\n<p class=\"cta-inline\"><strong>Prefer video?</strong> <a href=\"/videos/california-eviction-notice-requirements-2026/\">Watch the short video version</a>, with chapter links and a full transcript.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><em>🎥 Video in production. The updated 2027 video will appear here once it's published.</em></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:details -->\n<details class=\"wp-block-details\"><summary><strong>Video Script</strong></summary><!-- wp:paragraph -->\n<p>If you serve an eviction notice in California, January first, 2027 changes the paperwork that comes after it. Here's what stays the same, what's new, and what to write down.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>First, what doesn't change. The notice type still depends on the reason. Unpaid rent gets a three-day notice to pay rent or quit. A lease violation that can be fixed gets a three-day notice to cure or quit. And a no-fault ending, where the law allows one, gets a thirty- or sixty-day notice. The three days don't count Saturdays, Sundays or court holidays.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>The ways to serve a notice don't change either. Hand it to the tenant first. If the tenant isn't at home or at work, leave it with an adult there and mail a copy. Posting it on the door and mailing a copy is the last resort.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Now, what's new. Starting January first, the eviction complaint has to say more than how the notice was served. It has to give the date, the time and the location. If a notice you serve in December leads to a case filed in January, plan on needing those details too.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>The rest of the changes land on the summons and complaint. Before leaving the papers with someone else, or posting them with the court's permission, a process server has to try personal delivery three times, on three different days at three different times. And the proof of service generally needs a photo stamped with the date, time and GPS location.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>So when you serve a notice, write down the date, the time, the exact spot, the method and who you handed it to, and keep a copy.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>At All East Bay Properties, we prepare and serve notices for the units we manage, and each one is checked against state law and the local ordinance first. We keep a record of when, where and how it was served, with a copy on the tenant's page in AppFolio. If a case goes to court, the eviction attorneys we hire handle it.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>The full guide, with a checklist and the Oakland and Berkeley rules, is linked below.</p>\n<!-- /wp:paragraph --></details>\n<!-- /wp:details -->",
+  "replace": "<!-- wp:paragraph {\"className\":\"cta-inline\"} -->\n<p class=\"cta-inline\"><strong>Prefer video?</strong> <a href=\"/videos/california-eviction-notice-requirements-2026/\">Watch the short video version</a>, with chapter links and a full transcript.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><em>🎥 Video in production. The updated 2027 video will appear here once it's published.</em></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:details -->\n<details class=\"wp-block-details\"><summary><strong>Video Script</strong></summary><!-- wp:paragraph -->\n<p>If you serve an eviction notice in California, January first, 2027 changes the paperwork that comes after it. Here's what stays the same, what's new, and what to write down.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>First, what doesn't change. The notice type still depends on the reason. Unpaid rent gets a three-day notice to pay rent or quit. A lease violation that can be fixed gets a three-day notice to cure or quit. And a no-fault ending, where the law allows one, gets a thirty- or sixty-day notice. For those two, the three days start the day after service and skip Saturdays, Sundays and court holidays.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>The ways to serve a notice don't change either. Hand it to the tenant first. If the tenant isn't at home or at work, leave it with a responsible adult at either place and mail a copy to the tenant's home. Posting it on the door and mailing a copy is the last resort.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Now, what's new. Starting January first, the eviction complaint has to say more than how the notice was served. It has to give the date, the time and the location. If a notice you serve in December leads to a case filed in January, plan on needing those details too.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>The rest of the changes land on the summons and complaint. Before leaving the papers with someone else, or posting them with the court's permission, a process server has to try personal delivery three times, on three different days at three different times. And the proof of service generally needs a photo stamped with the date, time and GPS location.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>So when you serve a notice, write down the date, the time, the exact spot, the method and who you handed it to, and keep a copy.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>At All East Bay Properties, we prepare and serve notices for the units we manage, and each one is checked against state law and the local ordinance first. We keep a record of when, where and how it was served, with a copy on the tenant's page in AppFolio. If a case goes to court, the eviction attorneys we hire handle it.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>The full guide, with a checklist and the Oakland and Berkeley rules, is linked below.</p>\n<!-- /wp:paragraph --></details>\n<!-- /wp:details -->",
   "regex": true,
   "flags": "s"
  },
@@ -104,6 +104,164 @@
   "name": "related-2027",
   "search": "Related Reading</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->",
   "replace": "Related Reading</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li><a href=\"/new-california-landlord-laws-2027/\">New California Landlord Laws for 2027: 4 Changes East Bay Owners Need to Know</a></li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li><a href=\"/california-rental-laws/ab-747-spare-act-service-of-process/\">AB 747 (SPARE Act): Stricter Proof of Service in Evictions</a></li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->",
+  "regex": false
+ },
+ {
+  "name": "r2-keyfacts-type",
+  "search": "<li><strong>Notice type is determined by the reason for termination</strong> — not the length of tenancy. Nonpayment requires a 3-Day Notice to Pay or Quit. A lease violation requires a 3-Day Notice to Cure or Quit. Using the wrong one voids the entire case.</li>",
+  "replace": "<li><strong>The reason for termination determines the notice category.</strong> Nonpayment calls for a 3-Day Notice to Pay or Quit; a curable lease violation, a 3-Day Notice to Cure or Quit. Length of occupancy, exemptions and state and local just-cause rules then decide whether a termination is allowed and which notice period applies. Using the wrong notice can defeat the case.</li>",
+  "regex": false
+ },
+ {
+  "name": "r2-keyfacts-8day",
+  "search": "many eviction attorneys wait an extra five days before filing as a precaution — treating a posted-and-mailed \"3-Day Notice\" as roughly an 8-day wait.</li>",
+  "replace": "many eviction attorneys wait an extra five days before filing as a precaution. Confirm the filing date with your eviction attorney.</li>",
+  "regex": false
+ },
+ {
+  "name": "r2-body-8day",
+  "search": "In practice, that treats a 3-Day Notice served by post-and-mail as roughly an <strong>8-day</strong> wait before you file a UD.",
+  "replace": "Confirm the applicable deadline with your eviction attorney before filing.",
+  "regex": false
+ },
+ {
+  "name": "r2-remove-8day-svg",
+  "search": "<!-- wp:html -->\\s*<svg viewBox=\"0 0 567\\.19 204\\.28\">.*?</svg>\\s*<!-- /wp:html -->\\s*",
+  "replace": "",
+  "regex": true,
+  "flags": "s"
+ },
+ {
+  "name": "r2-table-8day-1",
+  "search": "3 court days (many attorneys wait ~8 days as a precaution)",
+  "replace": "3 court days (many attorneys add a 5-day buffer)",
+  "regex": false
+ },
+ {
+  "name": "r2-table-8day-2",
+  "search": "3 court days (many attorneys wait ~8 days: 3 + 5 buffer)",
+  "replace": "3 court days (many attorneys add a 5-day buffer)",
+  "regex": false
+ },
+ {
+  "name": "r2-flow-count",
+  "search": "Clock starts same day · No mailing required",
+  "replace": "Count starts next day · No mailing required",
+  "regex": false
+ },
+ {
+  "name": "r2-method1-count",
+  "search": "The notice period begins the day of service.</p>",
+  "replace": "Don't count the day of service; for a pay-or-quit or cure-or-quit notice, the three days start the next day and skip weekends and judicial holidays.</p>",
+  "regex": false
+ },
+ {
+  "name": "r2-faq1-count",
+  "search": "Deliver the notice directly to the tenant in person — the notice period begins the same day.",
+  "replace": "Deliver the notice directly to the tenant in person; service is complete on delivery, and the count starts the next day.",
+  "regex": false
+ },
+ {
+  "name": "r2-quit-calendar",
+  "search": "courts apply heightened scrutiny to these notices.",
+  "replace": "courts apply heightened scrutiny to these notices. Unlike pay-or-quit and cure-or-quit notices, §1161(4) doesn't say weekends and judicial holidays are excluded, so the three days are generally counted as calendar days, subject to the usual last-day rules. Confirm the count with your eviction attorney.",
+  "regex": false
+ },
+ {
+  "name": "r2-date-noexceptions",
+  "search": "Fill in the date by hand the moment you serve it. No exceptions.</p>",
+  "replace": "Fill in the date by hand the moment you serve it. Dating the notice that way is good record-keeping; what matters legally is recording the actual date of service.</p>",
+  "regex": false
+ },
+ {
+  "name": "r2-defective-short",
+  "search": "<p>The short answer: the case is dismissed and you restart from zero.</p>",
+  "replace": "<p>The short answer: a legally defective notice or improper service can prevent a judgment for possession, and you may have to restart the notice and filing process.</p>",
+  "regex": false
+ },
+ {
+  "name": "r2-defective-discretion",
+  "search": "<p>California courts in Alameda County — and throughout the state — do not have discretion to overlook notice defects or allow amendments mid-proceeding\\. A defective notice results in the UD being dismissed\\. The tenant walks out having lost no time\\. ",
+  "replace": "<p>The notice is the foundation of the unlawful detainer case, and courts don't rewrite a defective one for you. If the notice or its service doesn't hold up, the tenant keeps possession for now. ",
+  "regex": true,
+  "flags": "s"
+ },
+ {
+  "name": "r2-mistake1",
+  "search": "is void on its face. The court does not ask whether the tenant actually owes the rent. If the notice type is wrong, the case is dismissed and the clock resets. One detail. Four to eight weeks lost.</p>",
+  "replace": "is defective. Whether the tenant actually owes the rent doesn't fix it. If the notice type is wrong, you can expect to re-serve the correct notice and wait out the period again.</p>",
+  "regex": false
+ },
+ {
+  "name": "r2-faq-wrongtype",
+  "search": "<p class=\"aebp-a\" id=\"a4\">The notice is void on its face. A 3-Day Notice to Quit served where a 3-Day Notice to Pay or Quit was required gives the tenant an automatic basis for dismissal, regardless of whether the underlying grounds for eviction are legitimate. The court does not correct the error — it dismisses the case.",
+  "replace": "<p class=\"aebp-a\" id=\"a4\">The notice is defective. A 3-Day Notice to Quit served where a 3-Day Notice to Pay or Quit was required gives the tenant a strong defense, even if the underlying grounds for eviction are legitimate. The court won't correct the notice for you.",
+  "regex": false
+ },
+ {
+  "name": "r2-part1-void",
+  "search": "An incorrectly chosen notice is void on its face. The tenant doesn't need to prove anything happened — just that the wrong form was used.",
+  "replace": "An incorrectly chosen notice is defective, and the tenant can challenge it on that basis alone, without disputing the underlying facts.",
+  "regex": false
+ },
+ {
+  "name": "r2-caption-void",
+  "search": "is void on its face — regardless of whether the underlying grounds are valid.",
+  "replace": "is defective, even if the underlying grounds are valid.",
+  "regex": false
+ },
+ {
+  "name": "r2-1167",
+  "search": " to file a written response (C.C.P. §1167), plus five more court days if service was completed by mail.",
+  "replace": " to file a written response after service of the summons and complaint (C.C.P. §1167(a)). The additional five court days in §1167(b) apply to service through the Secretary of State's address confidentiality program (Safe at Home).",
+  "regex": false
+ },
+ {
+  "name": "r2-latefees",
+  "search": "Rounded figures, estimates, or amounts that include late fees not specified in the lease can all be grounds for challenge",
+  "replace": "Demand only past-due rent: rounded figures, estimates, and non-rent charges such as late fees, utilities or damages can all be grounds for challenge",
+  "regex": false
+ },
+ {
+  "name": "r2-waiver",
+  "search": "The legal consequence is that you've signaled the tenancy continues and must start the process over.</p>",
+  "replace": "Whether accepting rent waives the notice depends on the facts, so consult an eviction attorney before accepting any payment or proceeding.</p>",
+  "regex": false
+ },
+ {
+  "name": "r2-ab1482",
+  "search": "Under AB 1482 statewide, the notice must include specific statutory language and relocation assistance must accompany the termination.",
+  "replace": "For a no-fault termination covered by AB 1482, the written notice must state the just cause and tell the tenant of their right to relocation assistance or a rent waiver: one month's rent, either paid directly within 15 calendar days of service or waived for the final month (Civil Code §1946.2(d)). Oakland and Berkeley require more; confirm coverage and timing with counsel.",
+  "regex": false
+ },
+ {
+  "name": "r2-berkeley",
+  "search": "Berkeley notices must also comply with the city's Good Cause Ordinance, which parallels but is not identical to Oakland's requirements.",
+  "replace": "Berkeley notices must also comply with the Rent Stabilization and Eviction for Good Cause Ordinance (B.M.C. Chapter 13.76), which parallels but is not identical to Oakland's requirements. For covered Oakland and Berkeley units, confirm the allowed grounds, notice language, registration, filing and cure requirements against the current ordinance and the city's official guidance before serving.",
+  "regex": false
+ },
+ {
+  "name": "r2-faq-waitday",
+  "search": "When in doubt, wait one additional day before filing.",
+  "replace": "Confirm the applicable deadline with your eviction attorney before filing.",
+  "regex": false
+ },
+ {
+  "name": "r2-intro-judge",
+  "search": "None of these errors are corrected by a judge. They result in dismissal, and you begin again from zero.",
+  "replace": "A judge won't correct these errors for you. They can defeat the case and send you back to a new notice.",
+  "regex": false
+ },
+ {
+  "name": "r2-mistake2",
+  "search": "defective service gets the case dismissed in Alameda County.",
+  "replace": "defective service can get the case dismissed.",
+  "regex": false
+ },
+ {
+  "name": "r2-auto",
+  "search": "invite automatic dismissal,",
+  "replace": "invite dismissal,",
   "regex": false
  }
 ]
