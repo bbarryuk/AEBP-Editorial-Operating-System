@@ -425,5 +425,185 @@
   "search": "And the proof of service generally needs a photo stamped with the date, time and GPS location.",
   "replace": "And the proof of service generally needs photos of each attempt, stamped with the date, time and GPS location.",
   "regex": false
+ },
+ {
+  "name": "r5-kf-methods",
+  "search": "<li><strong>Three legally recognized service methods exist</strong>, and they must be attempted in order:",
+  "replace": "<li><strong>For residential notices, CCP §1162 sets three service methods</strong>, attempted in order:",
+  "regex": false
+ },
+ {
+  "name": "r5-kf-methods-1946",
+  "search": "or no person of suitable age and discretion can be found.</li>",
+  "replace": "or no person of suitable age and discretion can be found. A 30- or 60-day notice under Civil Code §1946.1 may also be sent by certified or registered mail (§1946.1(f)).</li>",
+  "regex": false
+ },
+ {
+  "name": "r5-part2-methods",
+  "search": "specifies three legally recognized methods of service in California (including Alameda County), and they must be attempted in order:",
+  "replace": "specifies three methods for serving a residential notice, and they must be attempted in order:",
+  "regex": false
+ },
+ {
+  "name": "r5-part2-1946",
+  "search": "Skipping straight to post-and-mail without a genuine attempt at personal or substituted service is itself a basis for dismissal.</p>",
+  "replace": "Skipping straight to post-and-mail without a genuine attempt at personal or substituted service is itself a basis for dismissal. A 30- or 60-day notice ending a periodic tenancy under Civil Code §1946.1 may be served the same ways or sent by certified or registered mail (§1946.1(f)). Confirm the method and deadline with your eviction attorney.</p>",
+  "regex": false
+ },
+ {
+  "name": "r5-2027-short",
+  "search": "and neither do the three ways to serve them under CCP §1162.",
+  "replace": "and neither do the ways to serve them (CCP §1162, plus certified or registered mail for a 30- or 60-day notice under Civil Code §1946.1(f)).",
+  "regex": false
+ },
+ {
+  "name": "r5-2027-row1",
+  "search": "<td>Personal service, then substituted service, then post-and-mail</td><td>No change</td>",
+  "replace": "<td>Personal service, then substituted service, then post-and-mail; a 30- or 60-day notice may also go by certified or registered mail</td><td>No change</td>",
+  "regex": false
+ },
+ {
+  "name": "r5-script-methods",
+  "search": "Posting it on the door and mailing a copy is a last resort, with its own conditions.",
+  "replace": "Posting it on the door and mailing a copy is a last resort, with its own conditions. A thirty- or sixty-day notice can also go by certified or registered mail.",
+  "regex": false
+ },
+ {
+  "name": "r5-ellis",
+  "search": "You have a qualifying no-fault just cause reason to end the tenancy — owner move-in, substantial rehabilitation, or Ellis Act withdrawal.</p>",
+  "replace": "You have a qualifying no-fault just cause reason to end the tenancy, such as owner move-in or substantial rehabilitation, where state and local law allow it. The notice period depends on the grounds and the applicable law. Some use a 30- or 60-day notice; Ellis Act withdrawals follow a separate process with longer deadlines. Confirm the required notice, attachments and relocation obligations with counsel before serving.</p>",
+  "regex": false
+ },
+ {
+  "name": "r5-script-nofault",
+  "search": "And a no-fault ending, where the law allows one, gets a thirty- or sixty-day notice.",
+  "replace": "And a no-fault ending, where the law allows one, often uses a thirty- or sixty-day notice, though some, like Ellis Act withdrawals, follow a longer process.",
+  "regex": false
+ },
+ {
+  "name": "r5-script-photo",
+  "search": "And the proof of service generally needs photos of each attempt, stamped with the date, time and GPS location.",
+  "replace": "And the proof of service generally needs photos of each completed or attempted service, automatically stamped with the date, time and GPS location, with limited exceptions that have to be explained.",
+  "regex": false
+ },
+ {
+  "name": "r5-table-door",
+  "search": "at a home or business, at least one shows the door or entrance.",
+  "replace": "at a home or business, at least one shows the door, or the entrance with an explanation if the door isn't reasonably accessible.",
+  "regex": false
+ },
+ {
+  "name": "r5-5days-body",
+  "search": "But because courts and attorneys differ on whether mailing extends the period (CCP §1013 adds five calendar days for papers mailed in a lawsuit), some attorneys build in extra days before filing. Confirm",
+  "replace": "But courts and attorneys differ on whether mailing extends the period (CCP §1013 adds five calendar days for papers mailed in a lawsuit). Confirm",
+  "regex": false
+ },
+ {
+  "name": "r5-most-miss",
+  "search": "<strong>And</strong> — this is the step most landlords miss — a copy must also be mailed",
+  "replace": "<strong>And</strong> a copy must also be mailed",
+  "regex": false
+ },
+ {
+  "name": "r5-most-miscalc",
+  "search": "<strong>The timing question that most landlords miscalculate:</strong>",
+  "replace": "<strong>The timing question:</strong>",
+  "regex": false
+ },
+ {
+  "name": "r5-slowest",
+  "search": "post-and-mail is usually the slowest of the three options in practice.",
+  "replace": "post-and-mail can take longer to reach a filing date.",
+  "regex": false
+ },
+ {
+  "name": "r5-faq3",
+  "search": "If a tenant does not pay, cure the violation, or vacate within the notice period, the landlord's next step is filing an unlawful detainer (UD) with the Alameda County Superior Court (or the applicable court for the jurisdiction). The UD is the only legal mechanism in California for recovering possession of a rental unit. Once the UD summons and complaint are served, the tenant has 10 days — excluding Saturdays, Sundays and judicial holidays — to file a written response after service of the summons and complaint (C.C.P. §1167(a)). The additional five court days in §1167(b) apply to service through the Secretary of State's address confidentiality program (Safe at Home).",
+  "replace": "If the tenant stays after a legally sufficient notice expires and the applicable requirements are met, the landlord generally must file an unlawful detainer (UD) case in Alameda County Superior Court (or the court for the property's county) to get a court-ordered eviction. The tenant generally has 10 court days to respond after service of the summons and complaint is legally complete (C.C.P. §1167(a)). Substituted service and court-ordered posting aren't complete until the 10th day after mailing, or after posting and mailing (C.C.P. §§415.20, 415.45). §1167(b) adds five court days for service through the Secretary of State's address confidentiality program (Safe at Home). Have your attorney calculate the deadline.",
+  "regex": false
+ },
+ {
+  "name": "r5-oakland",
+  "search": "and a copy must be filed with the Rent Board within 10 days of service.",
+  "replace": "and a copy must be filed with the Rent Board within 10 days of service. A nonpayment notice isn't grounds for eviction if the rent demanded is less than one month of HUD fair market rent for a unit of equivalent size in the Oakland metro area (O.M.C. 8.22.360). For the no-fault grounds in O.M.C. 8.22.360 A.8–10, the notice must also include a copy of the owner's current business tax certificate and a statement about the eviction limits that apply to owners without one; check the City's current requirements before serving.",
+  "regex": false
+ },
+ {
+  "name": "r5-berkeley",
+  "search": "must be filed with the Rent Board within three business days of service.",
+  "replace": "must be filed with the Rent Board within three business days of service. A nonpayment notice isn't grounds for eviction if the rent demanded is less than one month of HUD fair market rent for a unit of equivalent size (Oakland-Fremont HUD Metro FMR for the fiscal year the rent is demanded; B.M.C. §13.76.130(A)(1)).",
+  "regex": false
+ },
+ {
+  "name": "r5-payquit-local",
+  "search": "<p><strong>Use when:</strong> The tenant has not paid rent (or any portion of rent) when it was due.</p>",
+  "replace": "<p><strong>Use when:</strong> The tenant has not paid rent (or any portion of rent) when it was due. For covered units in Oakland and Berkeley, a nonpayment eviction also requires that the rent demanded be at least one month of HUD fair market rent for a unit of equivalent size; check the current figure before serving (see Part 4).</p>",
+  "regex": false
+ },
+ {
+  "name": "r5-kf-local",
+  "search": "<li><strong>In Oakland and Berkeley</strong>, local ordinances may impose additional notice language requirements.",
+  "replace": "<li><strong>In Oakland and Berkeley</strong>, local ordinances may impose additional notice language and filing requirements, and a minimum unpaid-rent threshold for nonpayment evictions.",
+  "regex": false
+ },
+ {
+  "name": "r5-abep-1",
+  "search": "<!-- wp:details {\"className\":\"container abep-q\"",
+  "replace": "<!-- wp:details {\"className\":\"container aebp-q\"",
+  "regex": false
+ },
+ {
+  "name": "r5-abep-2",
+  "search": "<details id=\"q3\" class=\"wp-block-details container abep-q\"",
+  "replace": "<details id=\"q3\" class=\"wp-block-details container aebp-q\"",
+  "regex": false
+ },
+ {
+  "name": "r5-remove-inline-cta",
+  "search": "<!-- wp:group {\"className\":\"cta-inline\",\"style\":{\"spacing\":{\"padding\":{\"top\":\"var:preset|spacing|10\",\"bottom\":\"var:preset|spacing|10\",\"left\":\"var:preset|spacing|10\",\"right\":\"var:preset|spacing|10\"}}},\"layout\":{\"type\":\"default\"}} -->\n<div class=\"wp-block-group cta-inline\" style=\"padding-top:var(--wp--preset--spacing--10);padding-right:var(--wp--preset--spacing--10);padding-bottom:var(--wp--preset--spacing--10);padding-left:var(--wp--preset--spacing--10)\"><!-- wp:paragraph -->\n<p><strong>Rather not handle notices yourself?</strong> For the properties we manage, AEBP prepares and serves notices, checks each one against state and local law, and keeps the service record on file.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph {\"className\":\"cta-button\"} -->\n<p class=\"cta-button\"><a href=\"https://alleastbayproperties.com/eliminate-rental-property-headaches/\">Schedule a free consultation →</a></p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n",
+  "replace": "",
+  "regex": false
+ },
+ {
+  "name": "r5-sources-cta",
+  "search": "<!-- wp:group {\"className\":\"reference-card\",\"layout\":{\"type\":\"default\"}} -->\n<div class=\"wp-block-group reference-card\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\" id=\"h-related-reading\">",
+  "replace": "<!-- wp:group {\"className\":\"container\",\"style\":{\"spacing\":{\"padding\":{\"top\":\"var:preset|spacing|10\",\"bottom\":\"var:preset|spacing|10\",\"left\":\"var:preset|spacing|10\",\"right\":\"var:preset|spacing|10\"}}},\"layout\":{\"type\":\"default\"}} -->\n<div class=\"wp-block-group container\" style=\"padding-top:var(--wp--preset--spacing--10);padding-right:var(--wp--preset--spacing--10);padding-bottom:var(--wp--preset--spacing--10);padding-left:var(--wp--preset--spacing--10)\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\" id=\"h-sources\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Notice types and day counts (CCP §1161) — <em>Required by law.</em> <a href=\"https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&amp;sectionNum=1161.\" target=\"_blank\" rel=\"noreferrer noopener\">CCP §1161</a></li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Service of notices (CCP §1162); certified or registered mail for 30- and 60-day notices (Civil Code §1946.1(f)) — <em>Required by law.</em> <a href=\"https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&amp;sectionNum=1162.\" target=\"_blank\" rel=\"noreferrer noopener\">CCP §1162</a>; <a href=\"https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&amp;sectionNum=1946.1.\" target=\"_blank\" rel=\"noreferrer noopener\">Civil Code §1946.1</a></li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>2027 complaint contents, summons service, photo proof and default challenges (CCP §§415.20, 415.45, 417.10, 473.2, 1166) — <em>Required by law, operative January 1, 2027.</em> <a href=\"https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB747\" target=\"_blank\" rel=\"noreferrer noopener\">AB 747 (Stats. 2025, ch. 563)</a>; <a href=\"https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2042\" target=\"_blank\" rel=\"noreferrer noopener\">AB 2042 (Stats. 2026, ch. 379)</a></li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Unlawful detainer response time (CCP §1167) — <em>Required by law.</em> <a href=\"https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&amp;sectionNum=1167.\" target=\"_blank\" rel=\"noreferrer noopener\">CCP §1167</a></li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>AB 1482 no-fault notice and relocation assistance (Civil Code §1946.2(d)) — <em>Required by law.</em> <a href=\"https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&amp;sectionNum=1946.2.\" target=\"_blank\" rel=\"noreferrer noopener\">Civil Code §1946.2</a></li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Judicial Council forms implementing AB 747 — <a href=\"https://jcc.legistar.com/LegislationDetail.aspx?GUID=7033F86C-5B1B-46E4-8FEB-61775ADD5A5B&amp;ID=8280262\" target=\"_blank\" rel=\"noreferrer noopener\">Judicial Council, item acted on October 16, 2026</a></li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Oakland notice contents, nonpayment threshold, business tax certificate and 10-day filing (O.M.C. 8.22.360) — <em>Required by local ordinance.</em> <a href=\"https://www.oaklandca.gov/Community/Housing-Programs-Support/Evictions-and-Tenant-Rights/Managing-Evictions-For-Landlords/Understanding-Evictions-in-Oakland\" target=\"_blank\" rel=\"noreferrer noopener\">City of Oakland, Understanding Evictions</a></li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Berkeley notice contents, nonpayment threshold and 3-business-day filing (B.M.C. §13.76.130); Tenant Protection Ordinance notice — <em>Required by local ordinance.</em> <a href=\"https://rentboard.berkeleyca.gov/rights-responsibilities/evictions/just-cause-other-local-requirements\" target=\"_blank\" rel=\"noreferrer noopener\">Berkeley Rent Board, Just Cause and Other Local Requirements</a></li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Accepting rent after a 3-day notice (waiver) — <em>Case law.</em> <em>Woodman Partners v. Sofa U Love</em> (2001) 94 Cal.App.4th 766</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>AEBP's notice preparation and review, service records in AppFolio, and use of eviction attorneys for unlawful detainers — <em>Company policy</em>, confirmed by AEBP (November 12 and 28, 2026).</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {\"className\":\"cta-primary\",\"backgroundColor\":\"accent-5\"} -->\n<div class=\"wp-block-group cta-primary has-accent-5-background-color has-background\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading has-base-2-color has-text-color has-link-color\" id=\"h-rather-not-handle-notices-yourself\">Rather Not Handle Notices Yourself?</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p class=\"has-base-2-color has-text-color has-link-color\">For the 600+ East Bay units we manage, AEBP prepares and serves termination notices, checks each one against current state law and the local ordinance, and keeps a record of when, where and how it was served. If a case goes to court, the eviction attorneys we hire handle it.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph {\"className\":\"cta-button\"} -->\n<p class=\"cta-button\"><a href=\"https://alleastbayproperties.com/lets-talk/?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=nov2026-week5&amp;utm_content=bottom-cta\">Let's Talk About Your Property →</a></p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {\"className\":\"reference-card\",\"layout\":{\"type\":\"default\"}} -->\n<div class=\"wp-block-group reference-card\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\" id=\"h-related-reading\">",
+  "regex": false
+ },
+ {
+  "name": "r5-x-often",
+  "search": "This happens most often when a landlord prepares",
+  "replace": "This can happen when a landlord prepares",
+  "regex": false
+ },
+ {
+  "name": "r5-x-heading",
+  "search": "The Most Common California Eviction Notice Mistakes",
+  "replace": "Avoidable California Eviction Notice Mistakes",
+  "regex": false
+ },
+ {
+  "name": "r5-x-consequential",
+  "search": "is the most consequential decision in the California eviction process.",
+  "replace": "is a consequential decision in the California eviction process.",
+  "regex": false
+ },
+ {
+  "name": "r5-x-prefer",
+  "search": "This is the most legally straightforward method and the one California courts prefer.",
+  "replace": "This is the most legally straightforward method.",
+  "regex": false
+ },
+ {
+  "name": "r6-remove-image-1",
+  "search": "<!-- wp:image {\"id\":6755,\"sizeSlug\":\"large\",\"linkDestination\":\"media\",\"align\":\"center\"} -->\n<figure class=\"wp-block-image aligncenter size-large\"><a href=\"https://dev.alleastbayproperties.com/wp-content/uploads/2026/05/eviction-notice-date-mismatch-california-landlord-tip-2026.webp\"><img src=\"https://dev.alleastbayproperties.com/wp-content/uploads/2026/05/eviction-notice-date-mismatch-california-landlord-tip-2026-1024x576.webp\" alt=\"Quick reference table matching five common California landlord situations to the correct eviction notice type and cure period\" class=\"wp-image-6755\"/></a><figcaption class=\"wp-element-caption\">Matching the notice type to the specific situation is a consequential decision in the California eviction process. A 3-Day Notice to Quit served where a 3-Day Notice to Pay or Quit was required is defective, even if the underlying grounds are valid.</figcaption></figure>\n<!-- /wp:image -->\n\n",
+  "replace": "",
+  "regex": false
+ },
+ {
+  "name": "r6-remove-image-2",
+  "search": "<!-- wp:image {\"id\":6756,\"sizeSlug\":\"large\",\"linkDestination\":\"media\",\"align\":\"center\"} -->\n<figure class=\"wp-block-image aligncenter size-large\"><a href=\"https://dev.alleastbayproperties.com/wp-content/uploads/2026/05/california-eviction-notice-5-mistakes-east-bay-2026-v2.webp\"><img src=\"https://dev.alleastbayproperties.com/wp-content/uploads/2026/05/california-eviction-notice-5-mistakes-east-bay-2026-v2-1024x576.webp\" alt=\"Graphic listing five California eviction notice mistakes that can get a case dismissed: wrong notice type, posting without mailing, accepting partial rent, wrong rent amount, and a wrong date on the notice or proof of service\" class=\"wp-image-6756\"/></a><figcaption class=\"wp-element-caption\">An avoidable problem: a notice prepared on one date and served on another — with the wrong date on the document. Leave the date blank. Fill it in by hand the moment you serve it.</figcaption></figure>\n<!-- /wp:image -->\n\n",
+  "replace": "",
+  "regex": false
  }
 ]
