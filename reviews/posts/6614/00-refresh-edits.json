@@ -263,5 +263,167 @@
   "search": "invite automatic dismissal,",
   "replace": "invite dismissal,",
   "regex": false
+ },
+ {
+  "name": "r3-faq-count",
+  "search": "The three-day period excludes Saturdays, Sundays and judicial holidays (C.C.P. §1161), so only court days are counted. Day one is the day after service — not the day of service itself.",
+  "replace": "Don't count the day service is completed. For a 3-Day Notice to Pay Rent or Quit or a 3-Day Notice to Cure or Quit, the three days also exclude Saturdays, Sundays and judicial holidays (C.C.P. §1161(2)–(3)). For an unconditional 3-Day Notice to Quit, the three days are generally calendar days, subject to the usual last-day rules.",
+  "regex": false
+ },
+ {
+  "name": "r3-faq-count-5",
+  "search": "For substituted or post-and-mail service, §1162 doesn't add extra days, but many eviction attorneys wait an extra five days before filing as a precaution. Confirm the applicable deadline with your eviction attorney before filing.",
+  "replace": "For substituted or post-and-mail service, §1162 doesn't expressly add extra days. Courts and attorneys differ on whether mailing extends the period, so confirm the filing date with your eviction attorney.",
+  "regex": false
+ },
+ {
+  "name": "r3-table1-head",
+  "search": "<th>When Does Clock Start?</th><th>Effective Notice Period (3-Day)</th>",
+  "replace": "<th>When Does the Count Start?</th><th>Period for a Pay-or-Quit or Cure-or-Quit Notice</th>",
+  "regex": false
+ },
+ {
+  "name": "r3-table1-rows",
+  "search": "<tr><td>Personal service</td><td>No</td><td>Day of service</td><td>3 court days</td></tr><tr><td>Substituted service</td><td>Yes (same day is best practice)</td><td>Day of service + mailing</td><td>3 court days (many attorneys add a 5-day buffer)</td></tr><tr><td>Post-and-mail</td><td>Yes (same day is best practice)</td><td>Day of posting + mailing</td><td>3 court days (many attorneys add a 5-day buffer)</td></tr>",
+  "replace": "<tr><td>Personal service</td><td>No</td><td>The next day</td><td>3 court days</td></tr><tr><td>Substituted service</td><td>Yes (same day is best practice)</td><td>The day after service is complete</td><td>3 court days; confirm with your attorney whether mailing extends the filing date</td></tr><tr><td>Post-and-mail</td><td>Yes (same day is best practice)</td><td>The day after service is complete</td><td>3 court days; confirm with your attorney whether mailing extends the filing date</td></tr>",
+  "regex": false
+ },
+ {
+  "name": "r3-table2-head",
+  "search": "<th>Mailing Required?</th><th>Effective Notice Period (3-Day)</th></tr></thead><tbody><tr><td>Personal service</td><td>No</td><td>3 court days</td></tr><tr><td>Substituted service</td><td>Yes (same day is best practice)</td><td>3 court days (many attorneys add a 5-day buffer)</td></tr><tr><td>Post-and-mail</td><td>Yes (same day is best practice)</td><td>3 court days (many attorneys add a 5-day buffer)</td></tr>",
+  "replace": "<th>Mailing Required?</th><th>Period for a Pay-or-Quit or Cure-or-Quit Notice (count starts the next day)</th></tr></thead><tbody><tr><td>Personal service</td><td>No</td><td>3 court days</td></tr><tr><td>Substituted service</td><td>Yes (same day is best practice)</td><td>3 court days; confirm the filing date with your attorney</td></tr><tr><td>Post-and-mail</td><td>Yes (same day is best practice)</td><td>3 court days; confirm the filing date with your attorney</td></tr>",
+  "regex": false
+ },
+ {
+  "name": "r3-intro-restart",
+  "search": "— not corrected, not a second chance. You start over.",
+  "replace": "; a legally defective notice or improper service can prevent a judgment for possession and may mean restarting the notice and filing process.",
+  "regex": false
+ },
+ {
+  "name": "r3-3060-list",
+  "search": "<li><strong>30-Day Notice:</strong> Tenants who have occupied the unit for less than one year</li>",
+  "replace": "<li><strong>30-Day Notice:</strong> generally, tenants who have occupied the unit for less than one year (Civil Code §1946.1, subject to exceptions)</li>",
+  "regex": false
+ },
+ {
+  "name": "r3-3060-list2",
+  "search": "<li><strong>60-Day Notice:</strong> Tenants who have occupied the unit for one year or more</li>",
+  "replace": "<li><strong>60-Day Notice:</strong> generally, tenants who have occupied the unit for one year or more. Local ordinances can require more notice or additional steps.</li>",
+  "regex": false
+ },
+ {
+  "name": "r3-which-table",
+  "search": "<td>Owner moving into the unit</td><td>60-Day Notice to Terminate</td><td>None (relocation assistance required)</td></tr><tr><td>No-fault termination, tenant &lt; 1 year</td><td>30-Day Notice to Terminate</td><td>None (just cause required)</td>",
+  "replace": "<td>Owner moving into the unit</td><td>Termination notice, generally 30 or 60 days under state law depending on occupancy, subject to exceptions and local rules</td><td>None (relocation assistance or rent waiver required where covered)</td></tr><tr><td>Other no-fault termination</td><td>Termination notice, generally 30 or 60 days under state law, subject to exceptions and local rules</td><td>None (just cause required where covered)</td>",
+  "regex": false
+ },
+ {
+  "name": "r3-summary-table",
+  "search": "<td>30-Day Terminate</td><td>No-fault, &lt; 1 yr tenancy</td><td>None</td></tr><tr><td>60-Day Terminate</td><td>No-fault, 1+ yr tenancy</td><td>None</td>",
+  "replace": "<td>30-Day Terminate</td><td>No-fault, generally &lt; 1 yr occupancy (exceptions and local rules apply)</td><td>None</td></tr><tr><td>60-Day Terminate</td><td>No-fault, generally 1+ yr occupancy (exceptions and local rules apply)</td><td>None</td>",
+  "regex": false
+ },
+ {
+  "name": "r3-2027-attempts",
+  "search": "After at least three good-faith attempts at personal delivery, on three different days at three different times</td><td>CCP §§415.20, 415.45</td>",
+  "replace": "After at least three good-faith attempts at personal delivery, on three different days at three different times; for court-ordered posting in a residential eviction, at least one attempt generally must be at the tenant's home if it's known or reasonably ascertainable</td><td>CCP §§415.20, 415.45</td>",
+  "regex": false
+ },
+ {
+  "name": "r3-2027-photo",
+  "search": "Also at least one photo of the site with a readable date, time and GPS stamp; a missing stamp (no signal) or a skipped photo (safety) must be explained</td>",
+  "replace": "Also one or more photos of the site of each completed or attempted service, with a readable stamp showing the date, time and GPS (or equivalent) coordinates; at a home or business, at least one shows the door or entrance. A missing stamp (no signal) or a skipped photo (safety) must be explained</td>",
+  "regex": false
+ },
+ {
+  "name": "r3-2027-473",
+  "search": "<td>Server's return is presumed correct</td><td>Once the tenant offers evidence service wasn't lawful, the landlord must prove it was, by a preponderance of the evidence</td>",
+  "replace": "<td>Server's return is presumed correct</td><td>If a tenant moves to set aside a default and offers evidence, by sworn statement or otherwise, that service wasn't lawful, the landlord must prove lawful service by a preponderance of the evidence (service attempted or completed on or after January 1, 2027)</td>",
+  "regex": false
+ },
+ {
+  "name": "r3-1166-option",
+  "search": "<p><em>Strongly recommended best practice.</em> The law requires the complaint to state these details; it doesn't prescribe how you keep them.",
+  "replace": "<p><em>Strongly recommended best practice.</em> The law requires the complaint to state these details, either by completing the service items on the Judicial Council complaint form or by attaching a proof of service of the notice (CCP §1166(a)(5)). It doesn't prescribe how you keep them.",
+  "regex": false
+ },
+ {
+  "name": "r3-forms",
+  "search": "The Judicial Council has proposed revised forms to carry out AB 747, including the proof of service of summons (POS-010) and a new proof of service form (POS-012). Your attorney will use the versions in effect when the case is filed.",
+  "replace": "On October 16, 2026, the Judicial Council acted on new and revised forms to implement AB 747, including a revised Proof of Service of Summons (POS-010) and a Declaration of Diligence (POS-012), recommended to take effect January 1, 2027. Your attorney will use the forms in effect when the case is filed.",
+  "regex": false
+ },
+ {
+  "name": "r3-superlative",
+  "search": "The single most common eviction error — and the one with the most expensive consequences — is serving the wrong notice type for the situation.",
+  "replace": "One potentially costly eviction error is serving the wrong notice type for the situation.",
+  "regex": false
+ },
+ {
+  "name": "r3-kf-5days",
+  "search": "but because courts and attorneys differ on whether mailing extends the period, many eviction attorneys wait an extra five days before filing as a precaution. Confirm the filing date with your eviction attorney.</li>",
+  "replace": "but courts and attorneys differ on whether mailing extends the period. Confirm the filing date with your eviction attorney.</li>",
+  "regex": false
+ },
+ {
+  "name": "r3-body-5days",
+  "search": ", many eviction attorneys wait an extra five days before filing as a precaution. Confirm the applicable deadline with your eviction attorney before filing.</p>",
+  "replace": ", some attorneys build in extra days before filing. Confirm the applicable deadline with your eviction attorney before filing.</p>",
+  "regex": false
+ },
+ {
+  "name": "r3-faq1-5days",
+  "search": ", and because many attorneys wait an extra five days before filing after post-and-mail service as a precaution, it is usually the slowest of the three options in practice.",
+  "replace": ", and because the filing date after mailed service can be uncertain, post-and-mail is usually the slowest of the three options in practice.",
+  "regex": false
+ },
+ {
+  "name": "r3-steps-5days",
+  "search": "(same-day mailing is best practice); many attorneys wait an extra 5 days before filing a UD as a precaution</li>",
+  "replace": "(same-day mailing is best practice); confirm the filing date with your eviction attorney</li>",
+  "regex": false
+ },
+ {
+  "name": "r3-svg-5days",
+  "search": "Post, hand to any resident, AND mail · many attorneys wait +5 days",
+  "replace": "Post, hand to any resident, AND mail · confirm filing date",
+  "regex": false
+ },
+ {
+  "name": "r3-checklist-5days",
+  "search": "decide with your attorney whether to wait the precautionary extra 5 days before filing a UD",
+  "replace": "confirm the filing date with your attorney before filing a UD",
+  "regex": false
+ },
+ {
+  "name": "r3-reserve",
+  "search": "<p class=\"aebp-a\" id=\"a8\">No. You can re-serve a corrected notice as soon as it is ready — there is no mandatory waiting period between a dismissed UD and re-serving. However, if you accepted partial rent between the first notice and the dismissal, that acceptance may affect the new notice. Review the situation with a property manager or attorney before re-serving.",
+  "replace": "<p class=\"aebp-a\" id=\"a8\">It depends. Whether and when you can serve a corrected notice depends on why the case was dismissed and the facts since, including any rent you accepted after the first notice. Confirm the next step with your eviction attorney before re-serving.",
+  "regex": false
+ },
+ {
+  "name": "r3-berkeley",
+  "search": "<p><strong>Berkeley:</strong> The <a href=\"https://www.cityofberkeley.info/rent/\" target=\"_blank\" rel=\"noreferrer noopener\">Berkeley Rent Stabilization Board</a> requires that rental units be registered before a landlord can pursue eviction. An unregistered unit — or one with delinquent registration fees — can create additional hurdles in a UD proceeding. Berkeley notices must also comply with the Rent Stabilization and Eviction for Good Cause Ordinance (B.M.C. Chapter 13.76), which parallels but is not identical to Oakland's requirements. For covered Oakland and Berkeley units, confirm the allowed grounds, notice language, registration, filing and cure requirements against the current ordinance and the city's official guidance before serving.</p>",
+  "replace": "<p><strong>Berkeley:</strong> For units covered by the <a href=\"https://rentboard.berkeleyca.gov/rights-responsibilities/evictions/just-cause-other-local-requirements\" target=\"_blank\" rel=\"noreferrer noopener\">Berkeley Rent Board's</a> just cause rules (Rent Stabilization and Eviction for Good Cause Ordinance, B.M.C. §13.76.130), a notice terminating tenancy must state the just cause and that advice about the notice is available from the Rent Board, with the Board's housing counseling phone number and website. In the eviction action, the landlord must also allege compliance with registration and lawful rent levels and substantial compliance with the warranty of habitability. Copies of the notice, and later the summons and complaint, must be filed with the Rent Board within three business days of service. The Rent Board also says a Tenant Protection Ordinance notice must be included with any eviction notice. Additional protections may apply, so confirm current coverage and requirements with the Rent Board and your attorney before serving.</p>",
+  "regex": false
+ },
+ {
+  "name": "r3-script-1",
+  "search": "For those two, the three days start the day after service and skip Saturdays, Sundays and court holidays.",
+  "replace": "For the two three-day notices that allow payment or a fix, don't count the day of service, weekends or court holidays.",
+  "regex": false
+ },
+ {
+  "name": "r3-script-2",
+  "search": "If the tenant isn't at home or at work, leave it with a responsible adult at either place and mail a copy to the tenant's home. Posting it on the door and mailing a copy is the last resort.",
+  "replace": "If the tenant is away from both home and work, you can leave it with a responsible adult at either place and mail a copy to the tenant's home. Posting it on the door and mailing a copy is a last resort, with its own conditions.",
+  "regex": false
+ },
+ {
+  "name": "r3-script-3",
+  "search": "And the proof of service generally needs a photo stamped with the date, time and GPS location.",
+  "replace": "And the proof of service generally needs photos of each attempt, stamped with the date, time and GPS location.",
+  "regex": false
  }
 ]

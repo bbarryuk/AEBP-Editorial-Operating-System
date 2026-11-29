@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0.0",
+  "post_id": 6614,
+  "content_type": "cornerstone",
+  "responds_to": {
+    "review_file": "reviews/posts/6614/03-final-review.json",
+    "timestamp": "2026-11-29T02:00:00Z"
+  },
+  "repo": {
+    "commit": "139ffad7ea845600c7c7d69b423565c4da90cfd3",
+    "state": "dirty"
+  },
+  "wordpress": {
+    "post_id": 6614,
+    "revision_id": null,
+    "modified_gmt": null,
+    "status": "publish",
+    "permalink": "https://dev.alleastbayproperties.com/california-eviction-notice-requirements-2026/"
+  },
+  "reviewer": {
+    "name": "claude",
+    "identity": "Claude (Cowork)"
+  },
+  "timestamp": "2026-11-29T01:45:00Z",
+  "dispositions": [
+    {
+      "finding_id": "6614-R03-F01",
+      "disposition": "accepted",
+      "rationale": "Correct; FAQ and both service tables still generalized the curable-notice rule.",
+      "change_applied": "FAQ \"How do I count the days\"; Service Methods at a Glance table (header now \"When Does the Count Start?\" / \"Period for a Pay-or-Quit or Cure-or-Quit Notice\", rows \"The next day\" / \"The day after service is complete\"); summary service table header now scoped and says the count starts the next day.",
+      "quote_before": "The three-day period excludes Saturdays, Sundays and judicial holidays (C.C.P. §1161), so only court days are counted.",
+      "quote_after": "Don't count the day service is completed. For a 3-Day Notice to Pay Rent or Quit or a 3-Day Notice to Cure or Quit, the three days also exclude Saturdays, Sundays and judicial holidays (C.C.P. §1161(2)–(3)). For an unconditional 3-Day Notice to Quit, the three days are generally calendar days, subject to the usual last-day rules."
+    },
+    {
+      "finding_id": "6614-R03-F02",
+      "disposition": "accepted",
+      "rationale": "Correct; the intro escaped the round-2 pass.",
+      "change_applied": "Quick-answer intro paragraph.",
+      "quote_before": "not corrected, not a second chance. You start over.",
+      "quote_after": "a legally defective notice or improper service can prevent a judgment for possession and may mean restarting the notice and filing process."
+    },
+    {
+      "finding_id": "6614-R03-F04",
+      "disposition": "accepted",
+      "rationale": "Correct; Civ. 1946.1 periods are general and subject to exceptions and local rules.",
+      "change_applied": "Which Notice Applies table (owner move-in and other no-fault rows); 30/60-day definitions list; summary notice-type table.",
+      "quote_before": "Owner moving into the unit 60-Day Notice to Terminate",
+      "quote_after": "Termination notice, generally 30 or 60 days under state law depending on occupancy, subject to exceptions and local rules"
+    },
+    {
+      "finding_id": "6614-R03-F05",
+      "disposition": "accepted",
+      "rationale": "Correct against the chaptered text: CCP §417.10(a)(1) requires one or more photographs of the site of each effected or attempted service, with GPS \"or equivalent\" coordinates, and (a)(2) a door/entrance photo at a dwelling or business; §415.45 requires at least one posting-diligence attempt at the dwelling when known or reasonably ascertainable (ab-747-2025-ch563.txt lines 90, 110–122). Also qualified the §473.2 burden-shift row per the reviewer's article-fix note (motion under subdivision (b) with sworn or other evidence; service on/after Jan 1, 2027) and added the §1166(a)(5) form/attached-proof option.",
+      "change_applied": "2027 table rows for attempts, proof of service and default challenges; \"What to record\" best-practice paragraph (now names the Judicial Council form / attached proof-of-service options); video script and 6761 Key Takeaway now say \"photos of each attempt.\"",
+      "quote_before": "Also at least one photo of the site with a readable date, time and GPS stamp",
+      "quote_after": "Also one or more photos of the site of each completed or attempted service, with a readable stamp showing the date, time and GPS (or equivalent) coordinates; at a home or business, at least one shows the door or entrance."
+    },
+    {
+      "finding_id": "6614-R03-F06",
+      "disposition": "accepted_with_modification",
+      "rationale": "Checked the Judicial Council Legistar item: Oct 16, 2026 meeting, status Passed, recommended effective date Jan 1, 2027; POS-012 is the Declaration of Diligence—Service of Summons and POS-010 is revised. The page's Action field is blank, so the post says the Council \"acted on\" the forms rather than \"adopted.\"",
+      "change_applied": "\"What to record\" section, forms paragraph.",
+      "quote_before": "The Judicial Council has proposed revised forms to carry out AB 747",
+      "quote_after": "On October 16, 2026, the Judicial Council acted on new and revised forms to implement AB 747, including a revised Proof of Service of Summons (POS-010) and a Declaration of Diligence (POS-012), recommended to take effect January 1, 2027."
+    },
+    {
+      "finding_id": "6614-R03-F07",
+      "disposition": "accepted",
+      "rationale": "Unsupported superlative.",
+      "change_applied": "Part 1, first sentence.",
+      "quote_before": "The single most common eviction error — and the one with the most expensive consequences — is serving the wrong notice type for the situation.",
+      "quote_after": "One potentially costly eviction error is serving the wrong notice type for the situation."
+    },
+    {
+      "finding_id": "6614-R03-F08",
+      "disposition": "accepted",
+      "rationale": "Correct: the prevalence claim (\"many attorneys\") is unsourced. All seven occurrences replaced with the supportable point (courts and attorneys differ; confirm the filing date with your attorney). The CCP §1013 parenthetical stays as a statutory fact.",
+      "change_applied": "Key Facts bullet 3; Part 2 timing paragraph (\"some attorneys build in extra days\"); How-to steps list; flowchart SVG label; both service tables; pre-service checklist; FAQ 1; FAQ on counting days.",
+      "quote_before": "many eviction attorneys wait an extra five days before filing as a precaution",
+      "quote_after": "courts and attorneys differ on whether mailing extends the period. Confirm the filing date with your eviction attorney."
+    },
+    {
+      "finding_id": "6614-R03-script-count",
+      "disposition": "accepted",
+      "rationale": "Ambiguous antecedent. Fixed in the master script and both Video Script blocks (6614, 6761).",
+      "change_applied": "Script paragraph 2.",
+      "quote_before": "For those two, the three days start the day after service and skip Saturdays, Sundays and court holidays.",
+      "quote_after": "For the two three-day notices that allow payment or a fix, don't count the day of service, weekends or court holidays."
+    },
+    {
+      "finding_id": "6614-R03-script-sub",
+      "disposition": "accepted",
+      "rationale": "Correct; §1162(a)(2) requires absence from both places, and (a)(3) has its own conditions.",
+      "change_applied": "Script paragraph 3, master and both pages.",
+      "quote_before": "If the tenant isn't at home or at work, leave it with a responsible adult at either place and mail a copy to the tenant's home. Posting it on the door and mailing a copy is the last resort.",
+      "quote_after": "If the tenant is away from both home and work, you can leave it with a responsible adult at either place and mail a copy to the tenant's home. Posting it on the door and mailing a copy is a last resort, with its own conditions."
+    },
+    {
+      "finding_id": "6614-R03-script-photo",
+      "disposition": "accepted",
+      "rationale": "Correct per §417.10(a)(1).",
+      "change_applied": "Script paragraph 5, master and both pages; 6761 Key Takeaway.",
+      "quote_before": "the proof of service generally needs a photo stamped with the date, time and GPS location.",
+      "quote_after": "the proof of service generally needs photos of each attempt, stamped with the date, time and GPS location."
+    },
+    {
+      "finding_id": "6614-R03-F03",
+      "disposition": "accepted_with_modification",
+      "rationale": "Verified against the repo snapshot of BMC 13.76.130(B)–(D): notice must state just cause, Rent Board advice availability, housing counseling phone and website; the complaint must allege registration/lawful-rent and habitability compliance; copies of the notice and summons and complaint must be filed within three business days of service. TPO notice requirement taken from the Rent Board page the reviewer cited (attributed to the Rent Board). The unverified \"registration before a landlord can pursue eviction\" sentence was removed. Not added: \"minimum unpaid-rent thresholds,\" which neither source in the repo supports for Berkeley; replaced with \"Additional protections may apply.\" Measure X changes AGA increase limits, not notice or filing requirements, so it isn't referenced here.",
+      "change_applied": "Part 4, Berkeley paragraph rewritten.",
+      "quote_before": "The Berkeley Rent Stabilization Board requires that rental units be registered before a landlord can pursue eviction.",
+      "quote_after": "Copies of the notice, and later the summons and complaint, must be filed with the Rent Board within three business days of service."
+    },
+    {
+      "finding_id": "6614-R03-production",
+      "disposition": "accepted",
+      "rationale": "Agreed: the placeholder stays until the new video is uploaded, embedded and checked. The \"Video in production\" line is intentional pre-recording state, swapped for the shortcode at the video step.",
+      "change_applied": "No content change now; tracked as a publish gate."
+    },
+    {
+      "finding_id": "6614-R03-advice",
+      "disposition": "accepted",
+      "rationale": "Overbroad.",
+      "change_applied": "FAQ \"If I have to re-serve a notice.\"",
+      "quote_before": "No. You can re-serve a corrected notice as soon as it is ready — there is no mandatory waiting period between a dismissed UD and re-serving.",
+      "quote_after": "It depends. Whether and when you can serve a corrected notice depends on why the case was dismissed and the facts since, including any rent you accepted after the first notice. Confirm the next step with your eviction attorney before re-serving."
+    },
+    {
+      "finding_id": "6614-R03-recording",
+      "disposition": "accepted",
+      "rationale": "Agreed. Both pages keep \"Video Script\" until the SRT is checked against the recording; relabel to \"Video Transcript\" only then.",
+      "change_applied": "No content change now; tracked as a publish gate."
+    }
+  ],
+  "operating_system_followups": [
+    {
+      "description": "For combined post + companion-video refreshes, one revision response covers both 6614 and 6761 (the companion is a full replacement whose findings are the script findings above). Consider a convention for naming companion dispositions in the schema.",
+      "target_doc": "docs/07-Editorial-Automation.md",
+      "type_c_followup": true
+    },
+    {
+      "description": "Add knowledge/laws/berkeley-eviction-notice.md capturing BMC 13.76.130(B)–(D) notice contents and the 3-business-day filing rule, plus the Rent Board's TPO-notice guidance, so the next Berkeley notice claim has a Level 1 reference.",
+      "target_doc": "knowledge/laws/",
+      "type_c_followup": true
+    }
+  ],
+  "summary": "All 15 round-03 findings accepted (2 with modification). Every repeat of each flagged claim was fixed, including tables, the flowchart SVG, FAQs, the master video script and both Video Script blocks. 70 staged edits replay exactly once against live 6614 markup. Publish gates still open: record and verify the new video, embed it, relabel Script to Transcript after the SRT check. Nothing applied to WordPress yet.",
+  "requires_human_review": true,
+  "recommendation_to_brian": "proceed_to_gpt_final_review"
+}
