@@ -1,0 +1,377 @@
+{
+  "schema_version": "0.1.0",
+  "post_id": 6614,
+  "title": "California Eviction Notice Requirements (2026): How to Serve a 3-Day, 30-Day & 60-Day Notice",
+  "content_type": "cornerstone",
+  "review_mode": "Pre-Publish Audit",
+  "docs_versions": {
+    "doc_01": "0.5",
+    "doc_02": "0.2",
+    "doc_03": "0.3",
+    "doc_07": "0.1",
+    "manifest": "0.1"
+  },
+  "repo": {
+    "commit": "6d4244a535606872b34e8d24ef23c4b60e4649e2",
+    "state": "clean"
+  },
+  "wordpress": {
+    "post_id": 6614,
+    "status": "publish",
+    "revision_id": null,
+    "modified_gmt": null,
+    "permalink": "https://dev.alleastbayproperties.com/california-eviction-notice-requirements-2026/"
+  },
+  "reviewer": {
+    "name": "chatgpt",
+    "identity": "GPT-6.2"
+  },
+  "timestamp": "2026-11-29T00:49:00Z",
+  "gates": [
+    {
+      "gate_id": "GATE-LEGAL-ACCURACY",
+      "status": "FAIL",
+      "findings": [
+        {
+          "finding_id": "6614-mail",
+          "quote": "In practice, that treats a 3-Day Notice served by post-and-mail as roughly an 8-day wait before you file a UD.",
+          "find_type": [
+            "A"
+          ],
+          "root_cause": "CCP 1162 does not expressly prescribe five extra days; case law on mailing timing needs verification. An eight-day shortcut also conflates calendar and court days.",
+          "fix": "CCP §1162 does not expressly add five days for substituted or post-and-mail service. Confirm the applicable deadline with an eviction attorney.",
+          "future_prevention": "Check article, companion page, graphics and recorded-video correction notice together."
+        },
+        {
+          "finding_id": "6614-date",
+          "quote": "Fill in the date by hand the moment you serve it. No exceptions.",
+          "find_type": [
+            "A"
+          ],
+          "root_cause": "Preparation date is confused with actual service date.",
+          "fix": "Accurately record the actual service date. Dating the notice on that date is a recommended record-keeping practice, not an express requirement of CCP §§1161–1162.",
+          "future_prevention": "Check article, companion page, graphics and recorded-video correction notice together."
+        },
+        {
+          "finding_id": "6614-same",
+          "quote": "you also have to mail a copy to the tenant on the same day.",
+          "find_type": [
+            "A"
+          ],
+          "root_cause": "Statutory mailing requirement is conflated with recommended timing.",
+          "fix": "Mailing is required for substituted and post-and-mail service. Completing the steps on the same day is recommended practice.",
+          "future_prevention": "Check article, companion page, graphics and recorded-video correction notice together."
+        },
+        {
+          "finding_id": "6614-count",
+          "quote": "The notice period begins the day of service.",
+          "find_type": [
+            "A"
+          ],
+          "root_cause": "Service date is conflated with day one; unconditional quit notices differ from curable notices.",
+          "fix": "Do not count the day service is completed. For pay-or-quit and cure-or-quit notices exclude weekends and judicial holidays; unconditional quit notices generally count calendar days, subject to applicable last-day rules.",
+          "future_prevention": "Check article, companion page, graphics and recorded-video correction notice together."
+        },
+        {
+          "finding_id": "6614-sub",
+          "quote": "If the tenant isn't home, you can give the notice to an adult household member.",
+          "find_type": [
+            "A"
+          ],
+          "root_cause": "CCP 1162 conditions omitted.",
+          "fix": "If the tenant is absent from both their residence and usual place of business, leave a copy with a person of suitable age and discretion at either location and mail a copy to the residence.",
+          "future_prevention": "Check article, companion page, graphics and recorded-video correction notice together."
+        },
+        {
+          "finding_id": "6614-dismiss",
+          "quote": "California courts in Alameda County — and throughout the state — do not have discretion to overlook notice defects or allow amendments mid-proceeding.",
+          "find_type": [
+            "A"
+          ],
+          "root_cause": "Overstates outcome and conflates a potential defense with inevitable disposition.",
+          "fix": "A legally defective notice or improper service can prevent a judgment for possession and may require restarting the notice and filing process.",
+          "future_prevention": "Check article, companion page, graphics and recorded-video correction notice together."
+        },
+        {
+          "finding_id": "6614-length",
+          "quote": "Notice type is determined by the reason for termination — not the length of tenancy.",
+          "find_type": [
+            "A"
+          ],
+          "root_cause": "Occupancy duration matters for periodic termination and just-cause coverage.",
+          "fix": "The reason for termination determines the notice category. Occupancy duration, exemptions, state and local just-cause rules and special notice requirements determine whether termination is permitted and which notice period applies.",
+          "future_prevention": "Check article, companion page, graphics and recorded-video correction notice together."
+        },
+        {
+          "finding_id": "6614-response",
+          "quote": "plus five more court days if service was completed by mail.",
+          "find_type": [
+            "A"
+          ],
+          "root_cause": "CCP 1167(b) addresses qualifying service via Secretary of State confidentiality program, not generic mailing.",
+          "fix": "A defendant generally has ten court days after service of the summons and complaint to respond. The method of service determines when service is complete; the additional five court days in CCP §1167(b) applies to qualifying confidentiality-program service.",
+          "future_prevention": "Check article, companion page, graphics and recorded-video correction notice together."
+        },
+        {
+          "finding_id": "6614-fees",
+          "quote": "amounts that include late fees not specified in the lease",
+          "find_type": [
+            "A"
+          ],
+          "root_cause": "Implies lease-authorized late fees are collectible as rent in residential three-day demand.",
+          "fix": "Demand only legally collectible past-due rent; do not include late fees, utilities, damages or other non-rent charges.",
+          "future_prevention": "Check article, companion page, graphics and recorded-video correction notice together."
+        },
+        {
+          "finding_id": "6614-waiver",
+          "quote": "The legal consequence is that you've signaled the tenancy continues and must start the process over.",
+          "find_type": [
+            "A"
+          ],
+          "root_cause": "Waiver is fact dependent.",
+          "fix": "Accepting rent after a termination notice may constitute waiver or affect enforceability. Consult an eviction attorney before accepting payment or proceeding.",
+          "future_prevention": "Check article, companion page, graphics and recorded-video correction notice together."
+        },
+        {
+          "finding_id": "6614-termination",
+          "quote": "relocation assistance must accompany the termination.",
+          "find_type": [
+            "A"
+          ],
+          "root_cause": "Civil Code 1946.1 and 1946.2 coverage, timing and waiver alternatives omitted.",
+          "fix": "For covered no-fault terminations, follow applicable state and local notice and relocation rules. State law may permit direct payment or waiver of final-month rent. Confirm applicability and timing with counsel.",
+          "future_prevention": "Check article, companion page, graphics and recorded-video correction notice together."
+        }
+      ]
+    },
+    {
+      "gate_id": "GATE-LOCAL-ACCURACY",
+      "status": "FAIL",
+      "findings": [
+        {
+          "finding_id": "6614-local",
+          "quote": "Berkeley notices must also comply with the city's Good Cause Ordinance",
+          "find_type": [
+            "B"
+          ],
+          "root_cause": "Current ordinance, filing requirements and Measure X effective dates not independently checked in this pass.",
+          "fix": "For covered Oakland and Berkeley properties, confirm applicable grounds, notice language, registration, filing and cure requirements against current city ordinances and official guidance before serving.",
+          "future_prevention": "Check article, companion page, graphics and recorded-video correction notice together."
+        }
+      ]
+    },
+    {
+      "gate_id": "GATE-TECHNICAL-SEO",
+      "status": "FAIL",
+      "findings": [
+        {
+          "finding_id": "6614-tech",
+          "quote": "Schedule a FREE Consultation →",
+          "find_type": [
+            "B"
+          ],
+          "root_cause": "Development-domain CTA; metadata, schema and deployed links not fully verified.",
+          "fix": "Schedule a free consultation →",
+          "future_prevention": "Check article, companion page, graphics and recorded-video correction notice together."
+        }
+      ]
+    },
+    {
+      "gate_id": "GATE-COMPLIANCE-RISK",
+      "status": "FAIL",
+      "findings": [
+        {
+          "finding_id": "6614-advice",
+          "quote": "When in doubt, wait one additional day before filing.",
+          "find_type": [
+            "A"
+          ],
+          "root_cause": "Overconfident instructions risk individualized deadline advice.",
+          "fix": "Confirm the applicable deadline and notice requirements with an eviction attorney.",
+          "future_prevention": "Check article, companion page, graphics and recorded-video correction notice together."
+        }
+      ]
+    },
+    {
+      "gate_id": "GATE-ANECDOTE-INTEGRITY",
+      "status": "FAIL",
+      "findings": [
+        {
+          "finding_id": "6614-C1",
+          "quote": "most dismissed eviction cases we see are not because the landlord lacked a valid reason",
+          "find_type": [
+            "B"
+          ],
+          "root_cause": "No supporting record verified.",
+          "fix": "A defective notice may create a dispute and delay recovery of possession; consult an eviction attorney about the circumstances.",
+          "future_prevention": "Check article, companion page, graphics and recorded-video correction notice together."
+        },
+        {
+          "finding_id": "6614-C2",
+          "quote": "the wrong date — is the most common purely avoidable cause of UD dismissal we see among self-managing landlords",
+          "find_type": [
+            "B"
+          ],
+          "root_cause": "No supporting record verified.",
+          "fix": "A defective notice may create a dispute and delay recovery of possession; consult an eviction attorney about the circumstances.",
+          "future_prevention": "Check article, companion page, graphics and recorded-video correction notice together."
+        },
+        {
+          "finding_id": "6614-C3",
+          "quote": "A single notice defect in a contested East Bay situation typically adds 4 to 8 weeks to the process",
+          "find_type": [
+            "B"
+          ],
+          "root_cause": "No supporting record verified.",
+          "fix": "A defective notice may create a dispute and delay recovery of possession; consult an eviction attorney about the circumstances.",
+          "future_prevention": "Check article, companion page, graphics and recorded-video correction notice together."
+        },
+        {
+          "finding_id": "6614-C4",
+          "quote": "Every notice is checked against the current version of state law and the applicable local ordinance before it is served.",
+          "find_type": [
+            "B"
+          ],
+          "root_cause": "No supporting record verified.",
+          "fix": "A defective notice may create a dispute and delay recovery of possession; consult an eviction attorney about the circumstances.",
+          "future_prevention": "Check article, companion page, graphics and recorded-video correction notice together."
+        },
+        {
+          "finding_id": "6614-C5",
+          "quote": "We see this all the time with self-managing landlords.",
+          "find_type": [
+            "B"
+          ],
+          "root_cause": "No supporting record verified.",
+          "fix": "A defective notice may create a dispute and delay recovery of possession; consult an eviction attorney about the circumstances.",
+          "future_prevention": "Check article, companion page, graphics and recorded-video correction notice together."
+        }
+      ]
+    },
+    {
+      "gate_id": "CORNERSTONE-COMPANION-VIDEO",
+      "status": "FAIL",
+      "findings": [
+        {
+          "finding_id": "6614-video",
+          "quote": "Note (September 2026): Since this video was recorded",
+          "find_type": [
+            "A"
+          ],
+          "root_cause": "Material recording errors remain; correction must be before player, not hidden inside transcript.",
+          "fix": "Important legal clarification: This recording predates corrections to notice timing, mailing, notice dates and substituted service. See the updated written guide before relying on the video. Preserve the verbatim transcript; replace recording or affected portions where feasible.",
+          "future_prevention": "Check article, companion page, graphics and recorded-video correction notice together."
+        }
+      ]
+    }
+  ],
+  "scores": [
+    {
+      "score_id": "SCORE-SEO",
+      "value": 92,
+      "threshold": 90,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "Answer-first structure, checklist, tables and FAQ.",
+      "whats_holding_back": "Legal contradictions and unsupported claims; metadata and rendered schema not audited."
+    },
+    {
+      "score_id": "SCORE-GEO",
+      "value": 85,
+      "threshold": 95,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Answer-first structure, checklist, tables and FAQ.",
+      "whats_holding_back": "Legal contradictions and unsupported claims; metadata and rendered schema not audited."
+    },
+    {
+      "score_id": "SCORE-EEAT",
+      "value": 82,
+      "threshold": 95,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Answer-first structure, checklist, tables and FAQ.",
+      "whats_holding_back": "Legal contradictions and unsupported claims; metadata and rendered schema not audited."
+    },
+    {
+      "score_id": "SCORE-READABILITY",
+      "value": 87,
+      "threshold": 90,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Answer-first structure, checklist, tables and FAQ.",
+      "whats_holding_back": "Legal contradictions and unsupported claims; metadata and rendered schema not audited."
+    },
+    {
+      "score_id": "SCORE-CONVERSION",
+      "value": 91,
+      "threshold": 85,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "Answer-first structure, checklist, tables and FAQ.",
+      "whats_holding_back": "Legal contradictions and unsupported claims; metadata and rendered schema not audited."
+    },
+    {
+      "score_id": "SCORE-OVERALL",
+      "value": 87,
+      "threshold": 95,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Answer-first structure, checklist, tables and FAQ.",
+      "whats_holding_back": "Legal contradictions and unsupported claims; metadata and rendered schema not audited."
+    }
+  ],
+  "claim_provenance": [
+    {
+      "claim_id": "6614-C1",
+      "quote": "most dismissed eviction cases we see are not because the landlord lacked a valid reason",
+      "provenance": "unverified",
+      "note": "Obtain identifiable internal evidence or remove/qualify; no owner confirmation inferred."
+    },
+    {
+      "claim_id": "6614-C2",
+      "quote": "the wrong date — is the most common purely avoidable cause of UD dismissal we see among self-managing landlords",
+      "provenance": "unverified",
+      "note": "Obtain identifiable internal evidence or remove/qualify; no owner confirmation inferred."
+    },
+    {
+      "claim_id": "6614-C3",
+      "quote": "A single notice defect in a contested East Bay situation typically adds 4 to 8 weeks to the process",
+      "provenance": "unverified",
+      "note": "Obtain identifiable internal evidence or remove/qualify; no owner confirmation inferred."
+    },
+    {
+      "claim_id": "6614-C4",
+      "quote": "Every notice is checked against the current version of state law and the applicable local ordinance before it is served.",
+      "provenance": "unverified",
+      "note": "Obtain identifiable internal evidence or remove/qualify; no owner confirmation inferred."
+    },
+    {
+      "claim_id": "6614-C5",
+      "quote": "We see this all the time with self-managing landlords.",
+      "provenance": "unverified",
+      "note": "Obtain identifiable internal evidence or remove/qualify; no owner confirmation inferred."
+    }
+  ],
+  "strengths": [
+    "Direct answer, key facts, comparison tables and pre-service checklist; preserve existing qualified September corrections."
+  ],
+  "article_fixes": [
+    "Correct all occurrences of flagged claims, including SVG diagrams, FAQ, excerpts and chapter labels.",
+    "Place legal correction before video embed on both pages; preserve original transcript; update YouTube description and pinned comment; consider replacement recording.",
+    "Verify current local ordinances and statutory sources before final clearance.",
+    "Consolidate duplicate FAQs, update completed series links and normalize production URLs where applicable."
+  ],
+  "operating_system_improvements": [
+    {
+      "description": "Add regression check for correction propagation across article, video, transcript, diagrams and YouTube description.",
+      "type_c_followup": true
+    },
+    {
+      "description": "Add deadline calculation regression for curable versus unconditional notices and summons service.",
+      "type_c_followup": true
+    }
+  ],
+  "recommendation": "hold_pending_fixes",
+  "notes": "Retrospective audit of published development posts. External statutory verification, local ordinance verification, metadata/schema and manifest checks incomplete; no final legal clearance. Remote main SHA recorded at artifact creation; clean denotes remote committed snapshot only, local working tree unavailable. Timestamp uses conversation review start. Sources to verify: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=1161.; https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=1162.; https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=1167.; https://selfhelp.courts.ca.gov/eviction-landlord/notice; Civil Code §§1946.1–1946.2. Earlier chat citations were not verified in this session; do not rely on them as evidence."
+}
