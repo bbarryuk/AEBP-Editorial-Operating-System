@@ -1,0 +1,109 @@
+[
+ {
+  "name": "intro-2027",
+  "search": "A mistake in any one of these steps can get your case thrown out in Alameda County Superior Court — not corrected, not a second chance. You start over.</p>",
+  "replace": "A mistake in any one of these steps can get your case thrown out in Alameda County Superior Court — not corrected, not a second chance. You start over. Starting January 1, 2027, the eviction complaint must also state the date, time and location the notice was served, so record all three when you serve it (CCP §1166, as amended by AB 747).</p>",
+  "regex": false
+ },
+ {
+  "name": "update-note",
+  "search": "<p class=\"has-small-font-size\"><strong>Part of the May 2026 Series:</strong>.*?</em></p>",
+  "replace": "<p class=\"has-small-font-size\"><strong>Updated November 30, 2026 for 2027:</strong> AB 747 (Stats. 2025, ch. 563) takes effect January 1, 2027, and AB 2042 (Stats. 2026, ch. 379) confirmed which of its service rules apply on and after that date. The notice types and the §1162 service methods below haven't changed. What's new is what the eviction complaint must say about how the notice was served, and how the summons must be served. See <a href=\"#h-what-changes-on-january-1-2027\">What Changes on January 1, 2027</a>.</p>",
+  "regex": true,
+  "flags": "s"
+ },
+ {
+  "name": "keyfacts-new",
+  "search": "<li><strong>Every service attempt must be documented</strong> — date, time, method, and who was present or what was posted. That documentation is what holds up in an Alameda County courtroom.</li>",
+  "replace": "<li><strong>Document every service</strong> — date, time, exact location, method, and who was present or what was posted. That documentation is what holds up in an Alameda County courtroom.</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li><strong>New for 2027:</strong> starting January 1, 2027, the eviction complaint must state the date, time and location the notice was served, not just the method (CCP §1166(a)(5)). The notice itself and the §1162 service methods don't change; AB 747's three-attempt and photo rules apply to serving the summons and complaint.</li>",
+  "regex": false
+ },
+ {
+  "name": "video-section",
+  "search": "<!-- wp:paragraph \\{\"className\":\"cta-inline\"\\} -->\\s*<p class=\"cta-inline\"><strong>Prefer video\\?</strong> <a href=\"https://alleastbayproperties\\.com/videos/california-eviction-notice-requirements-2026/\">.*?Thanks for watching\\.</p>\\s*<!-- /wp:paragraph --></details>\\s*<!-- /wp:details -->",
+  "replace": "<!-- wp:paragraph {\"className\":\"cta-inline\"} -->\n<p class=\"cta-inline\"><strong>Prefer video?</strong> <a href=\"/videos/california-eviction-notice-requirements-2026/\">Watch the short video version</a>, with chapter links and a full transcript.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><em>🎥 Video in production. The updated 2027 video will appear here once it's published.</em></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:details -->\n<details class=\"wp-block-details\"><summary><strong>Video Script</strong></summary><!-- wp:paragraph -->\n<p>If you serve an eviction notice in California, January first, 2027 changes the paperwork that comes after it. Here's what stays the same, what's new, and what to write down.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>First, what doesn't change. The notice type still depends on the reason. Unpaid rent gets a three-day notice to pay rent or quit. A lease violation that can be fixed gets a three-day notice to cure or quit. And a no-fault ending, where the law allows one, gets a thirty- or sixty-day notice. The three days don't count Saturdays, Sundays or court holidays.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>The ways to serve a notice don't change either. Hand it to the tenant first. If the tenant isn't at home or at work, leave it with an adult there and mail a copy. Posting it on the door and mailing a copy is the last resort.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Now, what's new. Starting January first, the eviction complaint has to say more than how the notice was served. It has to give the date, the time and the location. If a notice you serve in December leads to a case filed in January, plan on needing those details too.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>The rest of the changes land on the summons and complaint. Before leaving the papers with someone else, or posting them with the court's permission, a process server has to try personal delivery three times, on three different days at three different times. And the proof of service generally needs a photo stamped with the date, time and GPS location.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>So when you serve a notice, write down the date, the time, the exact spot, the method and who you handed it to, and keep a copy.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>At All East Bay Properties, we prepare and serve notices for the units we manage, and each one is checked against state law and the local ordinance first. We keep a record of when, where and how it was served, with a copy on the tenant's page in AppFolio. If a case goes to court, the eviction attorneys we hire handle it.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>The full guide, with a checklist and the Oakland and Berkeley rules, is linked below.</p>\n<!-- /wp:paragraph --></details>\n<!-- /wp:details -->",
+  "regex": true,
+  "flags": "s"
+ },
+ {
+  "name": "insert-2027-and-aebp",
+  "search": "(<!-- wp:group \\{\"className\":\"container\"[^\\n]*\\n<div class=\"wp-block-group container\"[^>]*><!-- wp:heading -->\\s*<h2 class=\"wp-block-heading\" id=\"h-who-this-guide-is-for\">)",
+  "replace": "<!-- wp:group {\"className\":\"container\",\"style\":{\"spacing\":{\"padding\":{\"top\":\"var:preset|spacing|10\",\"bottom\":\"var:preset|spacing|10\",\"left\":\"var:preset|spacing|10\",\"right\":\"var:preset|spacing|10\"}}},\"layout\":{\"type\":\"default\"}} -->\n<div class=\"wp-block-group container\" style=\"padding-top:var(--wp--preset--spacing--10);padding-right:var(--wp--preset--spacing--10);padding-bottom:var(--wp--preset--spacing--10);padding-left:var(--wp--preset--spacing--10)\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\" id=\"h-what-changes-on-january-1-2027\">What Changes on January 1, 2027</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><strong>Short answer: your 3-day, 30-day and 60-day notices don't change, and neither do the three ways to serve them under CCP §1162. What changes is the paperwork that follows. Starting January 1, 2027, the eviction complaint must state the date, time and location the notice was served, and the summons and complaint must be served under stricter rules.</strong></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>AB 747 (the SPARE Act, Stats. 2025, ch. 563) made these changes, with a January 1, 2027 start date. AB 2042 (Stats. 2026, ch. 379) clarified that the summons service rules apply to service attempted or completed on or after that date. Neither bill amends §1161 or §1162, the sections that govern the notice itself.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table {\"className\":\"is-style-stripes\"} -->\n<figure class=\"wp-block-table is-style-stripes\"><table class=\"has-fixed-layout\"><thead><tr><th>Step</th><th>Through 2026</th><th>From January 1, 2027</th><th>Source</th></tr></thead><tbody><tr><td>Serving the termination notice (3-day, 30-day, 60-day)</td><td>Personal service, then substituted service, then post-and-mail</td><td>No change</td><td>CCP §1162</td></tr><tr><td>What the eviction complaint says about the notice</td><td>The method used to serve it</td><td>The method <strong>plus the date, time and location</strong> of service</td><td>CCP §1166(a)(5)</td></tr><tr><td>Substituted service or court-ordered posting of the summons</td><td>After \"reasonable diligence\"</td><td>After at least three good-faith attempts at personal delivery, on three different days at three different times</td><td>CCP §§415.20, 415.45</td></tr><tr><td>Proof of service of the summons</td><td>Server's declaration of time, place and manner</td><td>Also at least one photo of the site with a readable date, time and GPS stamp; a missing stamp (no signal) or a skipped photo (safety) must be explained</td><td>CCP §417.10</td></tr><tr><td>Tenant challenges a default for bad service</td><td>Server's return is presumed correct</td><td>Once the tenant offers evidence service wasn't lawful, the landlord must prove it was, by a preponderance of the evidence</td><td>CCP §473.2</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\" id=\"h-a-notice-you-serve-in-december\">A notice you serve in December</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>A notice served in December 2026 can lead to a complaint filed in January 2027. The new complaint rule takes effect January 1 with no exception for notices served earlier, so plan on needing the date, time and location either way. <em>(Our reading of the statute; confirm with your eviction attorney.)</em></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\" id=\"h-what-to-record-every-time-you-serve-a-notice\">What to record every time you serve a notice</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>The <strong>date</strong> and <strong>time</strong> of service</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>The <strong>location</strong>: the address and unit, and where the notice was handed over or posted</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>The <strong>method</strong> (personal, substituted or post-and-mail) and the name or description of the person who received it</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>The <strong>mailing date</strong>, if the method requires mailing</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>A <strong>copy of the notice</strong> exactly as served</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p><em>Strongly recommended best practice.</em> The law requires the complaint to state these details; it doesn't prescribe how you keep them. A written record made at the time of service is the easiest way to give your attorney accurate answers.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>The Judicial Council has proposed revised forms to carry out AB 747, including the proof of service of summons (POS-010) and a new proof of service form (POS-012). Your attorney will use the versions in effect when the case is filed. For the full summons rules, see our <a href=\"https://alleastbayproperties.com/california-rental-laws/ab-747-spare-act-service-of-process/\">AB 747 law library entry</a> and <a href=\"https://alleastbayproperties.com/new-california-landlord-laws-2027/?utm_source=blog&amp;utm_medium=internal&amp;utm_campaign=nov2026-week5&amp;utm_content=2027-section\">New California Landlord Laws for 2027</a>.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {\"className\":\"container cta-soft\",\"style\":{\"spacing\":{\"padding\":{\"top\":\"var:preset|spacing|10\",\"bottom\":\"var:preset|spacing|10\",\"left\":\"var:preset|spacing|10\",\"right\":\"var:preset|spacing|10\"}}},\"layout\":{\"type\":\"default\"}} -->\n<div id=\"aebp-observation\" class=\"wp-block-group container cta-soft\" style=\"padding-top:var(--wp--preset--spacing--10);padding-right:var(--wp--preset--spacing--10);padding-bottom:var(--wp--preset--spacing--10);padding-left:var(--wp--preset--spacing--10)\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\" id=\"h-how-we-handle-notices-at-aebp\">How We Handle Notices at AEBP</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>For the units we manage, AEBP prepares and serves termination notices ourselves. Before a notice goes out, it's checked against current state law and the local ordinance for that city, because Oakland and Berkeley add requirements on top of state law.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>When we serve a notice, we keep a record of when, where and how it was served, and a copy goes on the tenant's page in AppFolio. If the tenant doesn't pay, cure or move and the matter becomes an unlawful detainer, it goes to the eviction attorneys we hire. They file the case and handle service of the summons and complaint, which is where AB 747's three-attempt and photo rules apply.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Starting January 1, the complaint they file must state the date, time and location the notice was served. That's the record we already keep for every notice we serve, so it's in the tenant file before the case reaches them.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table {\"className\":\"is-style-stripes\"} -->\n<figure class=\"wp-block-table is-style-stripes\"><table class=\"has-fixed-layout\"><thead><tr><th>Task</th><th>If You Self-Manage</th><th>With AEBP</th></tr></thead><tbody><tr><td>Preparing the notice</td><td>You choose the notice type and check it against state and local rules</td><td>AEBP prepares it and checks it against current state law and the local ordinance</td></tr><tr><td>Serving the notice</td><td>You serve it under §1162 and keep your own record</td><td>AEBP serves it and records when, where and how; a copy goes on the tenant's AppFolio page</td></tr><tr><td>Date, time and location for a 2027 complaint</td><td>You pull them from your own notes for your attorney</td><td>Already in the tenant file</td></tr><tr><td>Unlawful detainer and summons service</td><td>You hire the attorney and process server</td><td>Handled by the eviction attorneys we hire</td></tr></tbody></table></figure>\n<!-- /wp:table --></div>\n<!-- /wp:group -->\n\n$1",
+  "regex": true,
+  "flags": "s"
+ },
+ {
+  "name": "intro-claim",
+  "search": "<p>At All East Bay Properties, most dismissed eviction cases we see are not because the landlord lacked a valid reason — they're because the notice was served incorrectly.",
+  "replace": "<p>An eviction case can be lost even when the landlord has a valid reason, because the notice was served incorrectly.",
+  "regex": false
+ },
+ {
+  "name": "weeks-1",
+  "search": "In a contested Alameda County situation, a single notice defect typically adds 4 to 8 weeks to the process — before you've even reached a hearing on the merits.",
+  "replace": "In a contested Alameda County situation, a single notice defect can add weeks, because you have to re-serve and wait out the notice period again before you reach a hearing on the merits.",
+  "regex": false
+ },
+ {
+  "name": "date-claim",
+  "search": "<p>In our experience managing properties across Alameda County, this single detail — the wrong date — is the most common purely avoidable cause of UD dismissal we see among self-managing landlords. It costs nothing to get right and costs 4 to 8 weeks when you get it wrong.</p>",
+  "replace": "<p>It costs nothing to get right.</p>",
+  "regex": false
+ },
+ {
+  "name": "caption-claim",
+  "search": "The most common avoidable dismissal we see in Alameda County: a notice prepared",
+  "replace": "An avoidable problem: a notice prepared",
+  "regex": false
+ },
+ {
+  "name": "mistake5-claim",
+  "search": "This is the most common avoidable mistake we see in self-managed East Bay properties. ",
+  "replace": "",
+  "regex": false
+ },
+ {
+  "name": "checklist-2027",
+  "search": "<li>Service attempt will be documented: date, time, method, outcome, witness if available</li>",
+  "replace": "<li>Service will be documented: date, time, exact location, method, who received it, outcome and witness if available (starting January 1, 2027, the eviction complaint must state the date, time and location of service)</li>",
+  "regex": false
+ },
+ {
+  "name": "weeks-2",
+  "search": "<p>A single notice defect in a contested East Bay situation typically adds 4 to 8 weeks to the process — before you've reached a hearing on the merits.</p>",
+  "replace": "<p>A single notice defect in a contested East Bay situation can add weeks, because the notice has to be re-served and the notice period run again before you reach a hearing on the merits.</p>",
+  "regex": false
+ },
+ {
+  "name": "review-claim",
+  "search": "This is why, at All East Bay Properties, we treat notice preparation as a legal document review process — not an administrative task. Every notice is checked against the current version of state law and the applicable local ordinance before it is served. The 20 minutes that review takes is worth more than the weeks it prevents losing.",
+  "replace": "This is why, at All East Bay Properties, every notice is checked against current state law and the applicable local ordinance before it is served.",
+  "regex": false
+ },
+ {
+  "name": "cta-claim",
+  "search": "<p><strong>Not sure which notice applies — or how to serve it correctly?</strong> We review notices for East Bay landlords before they're served. A 10-minute review can save 4 to 8 weeks. </p>",
+  "replace": "<p><strong>Rather not handle notices yourself?</strong> For the properties we manage, AEBP prepares and serves notices, checks each one against state and local law, and keeps the service record on file.</p>",
+  "regex": false
+ },
+ {
+  "name": "remove-still-to-come",
+  "search": "<!-- wp:group \\{\"className\":\"container\"[^\\n]*\\n<div class=\"wp-block-group container\"[^>]*><!-- wp:heading -->\\s*<h2 class=\"wp-block-heading\" id=\"h-still-to-come-in-this-series\">.*?<!-- /wp:list --></div>\\s*<!-- /wp:group -->\\s*",
+  "replace": "",
+  "regex": true,
+  "flags": "s"
+ },
+ {
+  "name": "faq-swap",
+  "search": "<!-- wp:details \\{\"className\":\"container aebp-q\"[^\\n]*\\n<details id=\"a7\"[^>]*><summary><strong>Can I email a California eviction notice to the tenant\\?</strong>.*?<!-- /wp:details -->",
+  "replace": "<!-- wp:details {\"className\":\"container aebp-q\",\"style\":{\"spacing\":{\"padding\":{\"top\":\"var:preset|spacing|10\",\"bottom\":\"var:preset|spacing|10\",\"left\":\"var:preset|spacing|10\",\"right\":\"var:preset|spacing|10\"}}}} -->\n<details class=\"wp-block-details container aebp-q\" style=\"padding-top:var(--wp--preset--spacing--10);padding-right:var(--wp--preset--spacing--10);padding-bottom:var(--wp--preset--spacing--10);padding-left:var(--wp--preset--spacing--10)\"><summary><strong>Do the 2027 service rules change how I serve a 3-day notice?</strong></summary><!-- wp:paragraph {\"className\":\"aebp-a\"} -->\n<p class=\"aebp-a\" id=\"a7\">No. The three-attempt and photo rules in AB 747 apply to serving the summons and complaint, not the 3-day notice, and CCP §1162's three methods for serving a notice are unchanged. What changes is the complaint: starting January 1, 2027, it must state the date, time and location the notice was served, along with the method (CCP §1166(a)(5)). Record all four when you serve.</p>\n<!-- /wp:paragraph --></details>\n<!-- /wp:details -->",
+  "regex": true,
+  "flags": "s"
+ },
+ {
+  "name": "related-2027",
+  "search": "Related Reading</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->",
+  "replace": "Related Reading</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li><a href=\"/new-california-landlord-laws-2027/\">New California Landlord Laws for 2027: 4 Changes East Bay Owners Need to Know</a></li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li><a href=\"/california-rental-laws/ab-747-spare-act-service-of-process/\">AB 747 (SPARE Act): Stricter Proof of Service in Evictions</a></li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->",
+  "regex": false
+ }
+]

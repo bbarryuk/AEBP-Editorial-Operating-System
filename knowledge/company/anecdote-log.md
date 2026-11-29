@@ -192,3 +192,18 @@ Any future post, video script, or social copy reusing this same observation (rat
 **Used in:** Post 10515 (Key Facts AEBP row, What We See at AEBP, Self-Managed vs. AEBP table, CTA, Video Script) and video page 10516 (Video Script).
 
 **Underlying point:** Civil Code §1941.1(a)(1) makes weatherproofing (roof, exterior walls, unbroken windows and doors) a habitability standard, and §1942's "reasonable time" shortens when circumstances require; the same-day classification of active leaks is AEBP's operational answer, and the first-storm spike shows when that rule gets tested.
+
+### 2026-11-28 — Termination notices: who prepares and serves them, review, service records (post 6614 refresh, video page 6761)
+
+**Source:** Brian, directly, in the session building the Nov 30 refresh of "California Eviction Notice Requirements" (2026-11-28), answering who handles termination notices for AEBP-managed units and which of 6614's first-person claims are true.
+
+**Claims (company policy / practice):**
+1. For AEBP-managed units, AEBP prepares and serves termination notices (3-day pay or quit, cure or quit, 30/60-day). Once a matter becomes an unlawful detainer, the eviction attorneys AEBP hires handle it, including service (see 2026-11-12 claim 3).
+2. Every notice is checked against current state law and the applicable local ordinance before it is served.
+3. AEBP keeps a record of when, where and how each notice was served; copies are saved to the tenant's page in AppFolio.
+
+**Confirmed by:** Brian, 2026-11-28.
+
+**Not confirmed (removed from 6614/6761 in this refresh):** "most dismissed eviction cases we see are notice errors, not bad grounds"; "the wrong date is the most common avoidable UD dismissal we see"; "we see this every month" (Tuesday/Thursday scenario); "we review notices for East Bay landlords before they're served" / "10-minute review" / "20 minutes that review takes" (offered as a service to non-clients); "every service attempt is documented" and "complete, timestamped... legal history in the AppFolio owner portal" (6761 CTA).
+
+**Do not:** say AEBP serves notices with a process server or photo/GPS proof; say AEBP or its attorneys have changed practices for AB 747; quantify dismissals, notice volume or review time; offer notice reviews to non-clients; say owners can see the service record in their portal (Brian said tenant page in AppFolio, not owner portal).
