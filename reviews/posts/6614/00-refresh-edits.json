@@ -605,5 +605,47 @@
   "search": "<!-- wp:image {\"id\":6756,\"sizeSlug\":\"large\",\"linkDestination\":\"media\",\"align\":\"center\"} -->\n<figure class=\"wp-block-image aligncenter size-large\"><a href=\"https://dev.alleastbayproperties.com/wp-content/uploads/2026/05/california-eviction-notice-5-mistakes-east-bay-2026-v2.webp\"><img src=\"https://dev.alleastbayproperties.com/wp-content/uploads/2026/05/california-eviction-notice-5-mistakes-east-bay-2026-v2-1024x576.webp\" alt=\"Graphic listing five California eviction notice mistakes that can get a case dismissed: wrong notice type, posting without mailing, accepting partial rent, wrong rent amount, and a wrong date on the notice or proof of service\" class=\"wp-image-6756\"/></a><figcaption class=\"wp-element-caption\">An avoidable problem: a notice prepared on one date and served on another — with the wrong date on the document. Leave the date blank. Fill it in by hand the moment you serve it.</figcaption></figure>\n<!-- /wp:image -->\n\n",
   "replace": "",
   "regex": false
+ },
+ {
+  "name": "r7-intro-methods",
+  "search": "(2) serve it by one of the three methods in CCP §1162 — personal service, substituted service only if the tenant is absent from home and work, and post-and-mail only if no suitable person can be found —",
+  "replace": "(2) use a service method authorized for that notice — CCP §1162 provides personal service, substituted service and post-and-mail, each subject to its statutory conditions, and a 30- or 60-day notice under Civil Code §1946.1 may also be sent by certified or registered mail (§1946.1(f)) —",
+  "regex": false
+ },
+ {
+  "name": "r7-steps-intro",
+  "search": "Every California eviction — in Alameda County, Oakland, Berkeley, or anywhere in the state — must follow this sequence:",
+  "replace": "For a residential notice served under CCP §1162, the steps look like this (a 30- or 60-day notice under Civil Code §1946.1 may instead be sent by certified or registered mail):",
+  "regex": false
+ },
+ {
+  "name": "r7-steps-nofault",
+  "search": "(nonpayment → Pay or Quit; lease violation → Cure or Quit; no-fault → 30/60-Day Terminate)</li>",
+  "replace": "(nonpayment → Pay or Quit; lease violation → Cure or Quit; no-fault → the notice and period required for the specific grounds; some use 30/60 days, while Ellis Act withdrawals follow a separate, longer process)</li>",
+  "regex": false
+ },
+ {
+  "name": "r7-checklist-nofault",
+  "search": "non-curable → Quit only; no-fault → 30/60-Day Terminate)</li>",
+  "replace": "non-curable → Quit only; no-fault → the notice and period required for the specific grounds; some use 30/60 days, while Ellis Act withdrawals follow a separate, longer process)</li>",
+  "regex": false
+ },
+ {
+  "name": "r7-woodman",
+  "search": "<li>Accepting rent after a 3-day notice (waiver) — <em>Case law.</em> <em>Woodman Partners v. Sofa U Love</em> (2001) 94 Cal.App.4th 766</li>",
+  "replace": "<li>Accepting partial rent after a 3-day notice — <em>Case law (commercial partial-payment and nonwaiver example).</em> <em>Woodman Partners v. Sofa U Love</em> (2001) 94 Cal.App.4th 766. In a residential tenancy, the effect of accepting rent depends on the facts.</li>",
+  "regex": false
+ },
+ {
+  "name": "r7-share-links",
+  "search": "<!-- wp:social-links {\"openInNewTab\":true,\"size\":\"has-small-icon-size\",\"className\":\"is-style-default\"} -->\n<ul class=\"wp-block-social-links has-small-icon-size is-style-default\"><!-- wp:social-link {\"url\":\"https://www.facebook.com/sharer.php?u=https://dev.alleastbayproperties.com/california-eviction-notice-requirements-2026/\",\"service\":\"facebook\"} /-->\n\n<!-- wp:social-link {\"url\":\"https://twitter.com/intent/tweet?url=https://dev.alleastbayproperties.com/california-eviction-notice-types-service-rules-2026u0026text=How%20to%20Serve%20an%20Eviction%20Notice%20in%20California%3A%203-Day%2C%2030-Day%20%26%2060-Day%20Rules%20for%20East%20Bay%20Landlords%20%282026%29\",\"service\":\"x\",\"label\":\"Twitter\"} /-->\n\n<!-- wp:social-link {\"url\":\"https://www.linkedin.com/sharing/share-offsite/?url=https://dev.alleastbayproperties.com/california-eviction-notice-requirements-2026/\",\"service\":\"linkedin\"} /-->\n\n<!-- wp:social-link {\"url\":\"https://wa.me/?text=How%20to%20Serve%20an%20Eviction%20Notice%20in%20California%3A%203-Day%2C%2030-Day%20%26%2060-Day%20Rules%20for%20East%20Bay%20Landlords%20%282026%29%20https://dev.alleastbayproperties.com/california-eviction-notice-requirements-2026/\",\"service\":\"whatsapp\"} /-->\n\n<!-- wp:social-link {\"url\":\"https://bsky.app/intent/compose?text=How%20to%20Serve%20an%20Eviction%20Notice%20in%20California%3A%203-Day%2C%2030-Day%20%26%2060-Day%20Rules%20for%20East%20Bay%20Landlords%20%282026%29%20https://dev.alleastbayproperties.com/california-eviction-notice-requirements-2026/\",\"service\":\"bluesky\"} /-->\n\n<!-- wp:social-link {\"url\":\"https://reddit.com/submit?url=https://dev.alleastbayproperties.com/california-eviction-notice-types-service-rules-2026u0026title=How%20to%20Serve%20an%20Eviction%20Notice%20in%20California%3A%203-Day%2C%2030-Day%20%26%2060-Day%20Rules%20for%20East%20Bay%20Landlords%20%282026%29\",\"service\":\"reddit\"} /-->\n\n<!-- wp:social-link {\"url\":\"mailto:?subject=How%20to%20Serve%20an%20Eviction%20Notice%20in%20California%3A%203-Day%2C%2030-Day%20%26%2060-Day%20Rules%20for%20East%20Bay%20Landlords%20%282026%29u0026body=Check%20this%20out:%20https://dev.alleastbayproperties.com/california-eviction-notice-requirements-2026/\",\"service\":\"mail\"} /-->\n<!-- wp:social-link {\"url\":\"?aebp_pdf=1\",\"service\":\"link\",\"label\":\"Download PDF\"} /-->\n</ul>\n<!-- /wp:social-links -->",
+  "replace": "<!-- wp:social-links {\"openInNewTab\":true,\"size\":\"has-small-icon-size\",\"className\":\"is-style-default\"} -->\n<ul class=\"wp-block-social-links has-small-icon-size is-style-default\"><!-- wp:social-link {\"url\":\"https://www.facebook.com/sharer.php?u=https%3A%2F%2Falleastbayproperties.com%2Fcalifornia-eviction-notice-requirements-2026%2F\",\"service\":\"facebook\"} /-->\n\n<!-- wp:social-link {\"url\":\"https://twitter.com/intent/tweet?text=California%20Eviction%20Notice%20Requirements%20%282027%29%3A%20How%20to%20Serve%20a%203-Day%2C%2030-Day%20%26%2060-Day%20Notice%20https%3A%2F%2Falleastbayproperties.com%2Fcalifornia-eviction-notice-requirements-2026%2F\",\"service\":\"x\",\"label\":\"Twitter\"} /-->\n\n<!-- wp:social-link {\"url\":\"https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Falleastbayproperties.com%2Fcalifornia-eviction-notice-requirements-2026%2F\",\"service\":\"linkedin\"} /-->\n\n<!-- wp:social-link {\"url\":\"https://wa.me/?text=California%20Eviction%20Notice%20Requirements%20%282027%29%3A%20How%20to%20Serve%20a%203-Day%2C%2030-Day%20%26%2060-Day%20Notice%20https%3A%2F%2Falleastbayproperties.com%2Fcalifornia-eviction-notice-requirements-2026%2F\",\"service\":\"whatsapp\"} /-->\n\n<!-- wp:social-link {\"url\":\"https://bsky.app/intent/compose?text=California%20Eviction%20Notice%20Requirements%20%282027%29%3A%20How%20to%20Serve%20a%203-Day%2C%2030-Day%20%26%2060-Day%20Notice%20https%3A%2F%2Falleastbayproperties.com%2Fcalifornia-eviction-notice-requirements-2026%2F\",\"service\":\"bluesky\"} /-->\n\n<!-- wp:social-link {\"url\":\"https://reddit.com/submit?url=https%3A%2F%2Falleastbayproperties.com%2Fcalifornia-eviction-notice-requirements-2026%2F\",\"service\":\"reddit\"} /-->\n\n<!-- wp:social-link {\"url\":\"mailto:?body=California%20Eviction%20Notice%20Requirements%20%282027%29%3A%20How%20to%20Serve%20a%203-Day%2C%2030-Day%20%26%2060-Day%20Notice%20https%3A%2F%2Falleastbayproperties.com%2Fcalifornia-eviction-notice-requirements-2026%2F\",\"service\":\"mail\"} /-->\n<!-- wp:social-link {\"url\":\"?aebp_pdf=1\",\"service\":\"link\",\"label\":\"Download PDF\"} /-->\n</ul>\n<!-- /wp:social-links -->",
+  "regex": false
+ },
+ {
+  "name": "r7-intro-punct",
+  "search": "A mistake in any one of these steps can get your case thrown out in Alameda County Superior Court ; a legally defective notice or improper service can prevent a judgment for possession and may mean restarting the notice and filing process.",
+  "replace": "A mistake in any one of these steps can prevent a judgment for possession in Alameda County Superior Court and may mean restarting the notice and filing process.",
+  "regex": false
  }
 ]

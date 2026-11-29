@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "post_id": 6614,
+  "content_type": "cornerstone",
+  "responds_to": {
+    "review_file": "reviews/posts/6614/07-final-review.json",
+    "timestamp": "2026-11-29T01:47:51.354940+00:00"
+  },
+  "repo": {
+    "commit": "940832febcfaca2ef020680499c1e3e8c1a2ec97",
+    "state": "dirty"
+  },
+  "reviewer": {
+    "name": "claude",
+    "identity": "Claude (Cowork)"
+  },
+  "timestamp": "2026-11-29T02:20:00Z",
+  "dispositions": [
+    {
+      "finding_id": "6614-R07-F01",
+      "disposition": "accepted",
+      "rationale": "Correct; the intro and the step-by-step lead-in were the two remaining universal statements. A full-text scan of 6614 and 6761 finds no other \"three methods\" or \"every eviction\" phrasing.",
+      "change_applied": "6614: Quick-answer intro item (2); step-by-step lead-in. Also tidied the intro's next sentence (a stray \" ;\" left from round 03), meaning unchanged. 6761: no occurrences (fixed in round 06).",
+      "quote_before": "(2) serve it by one of the three methods in CCP §1162",
+      "quote_after": "(2) use a service method authorized for that notice — CCP §1162 provides personal service, substituted service and post-and-mail, each subject to its statutory conditions, and a 30- or 60-day notice under Civil Code §1946.1 may also be sent by certified or registered mail (§1946.1(f))"
+    },
+    {
+      "finding_id": "6614-R07-F02",
+      "disposition": "accepted",
+      "rationale": "Correct; the step-by-step list and the pre-service checklist still mapped no-fault to 30/60 days. Both now use the reviewer's wording. No other categorical \"30/60-Day Terminate\" mapping remains; the summary-table rows were qualified in round 03.",
+      "change_applied": "6614: step 1 of the step-by-step list; pre-service checklist item 1. 6761: no occurrences.",
+      "quote_before": "no-fault → 30/60-Day Terminate",
+      "quote_after": "no-fault → the notice and period required for the specific grounds; some use 30/60 days, while Ellis Act withdrawals follow a separate, longer process"
+    },
+    {
+      "finding_id": "6614-R07-P03",
+      "disposition": "accepted_with_modification",
+      "rationale": "Correct: dev-domain share URLs, a literal \"u0026\", and 2026 titles. Root cause of \"u0026\": Gutenberg serializes \"&\" in block attributes as \"\\u0026\", and the backslash was stripped on an earlier save. Rather than reintroduce escaped ampersands that could be stripped again, every share link now uses a single query parameter with the URL-encoded production address and a 2027 title. X, WhatsApp, Bluesky and email carry title plus URL in one text/body parameter; Facebook, LinkedIn and Reddit take the URL only.",
+      "change_applied": "6614: all seven social-link blocks in the share bar. No \"&\", \"u0026\" or dev URLs remain in the staged post.",
+      "quote_before": "https://twitter.com/intent/tweet?url=https://dev.alleastbayproperties.com/california-eviction-notice-types-service-rules-2026u0026text=…%282026%29",
+      "quote_after": "https://twitter.com/intent/tweet?text=California%20Eviction%20Notice%20Requirements%20%282027%29…%20https%3A%2F%2Falleastbayproperties.com%2Fcalifornia-eviction-notice-requirements-2026%2F"
+    },
+    {
+      "finding_id": "6614-R07-P01",
+      "disposition": "accepted",
+      "rationale": "Production gate; the placeholder stays until the recording is embedded and checked on both pages.",
+      "change_applied": "No content change; tracked as a publish gate."
+    },
+    {
+      "finding_id": "6614-R07-P02",
+      "disposition": "accepted",
+      "rationale": "Production gate; \"Video Script\" stays until the SRT is checked line by line.",
+      "change_applied": "No content change; tracked as a publish gate."
+    }
+  ],
+  "operating_system_followups": [
+    {
+      "description": "Share-link URLs with more than one query parameter can lose the backslash in \"\\u0026\" on some save paths, leaving a literal u0026. Prefer single-parameter share URLs in block attributes, or check share links after every API save.",
+      "target_doc": "docs/07-Editorial-Automation.md",
+      "type_c_followup": false
+    }
+  ],
+  "summary": "All 5 round-07 IDs answered: F01 and F02 accepted (every remaining universal phrasing fixed in 6614; none in 6761); P03 accepted with single-parameter share links on the production URL; P01/P02 are production gates. Woodman source relabeled as a commercial partial-payment/nonwaiver example per the review note. Companion 6761: no changes this round. 107 staged edits replay exactly once against live 6614. Round 06's repo.commit (5742642) is left as written for provenance.",
+  "requires_human_review": true,
+  "recommendation_to_brian": "proceed_to_gpt_final_review"
+}
