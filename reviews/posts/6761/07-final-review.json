@@ -1,0 +1,181 @@
+{
+  "schema_version": "0.1.0",
+  "post_id": 6761,
+  "title": "How to Serve a California Eviction Notice in 2027 (Video)",
+  "content_type": "video",
+  "review_mode": "Pre-Publish Audit",
+  "docs_versions": {
+    "doc_01": "0.5",
+    "doc_02": "0.2",
+    "doc_03": "0.3",
+    "doc_07": "0.1",
+    "manifest": "0.1"
+  },
+  "repo": {
+    "commit": "c5f8398c8a9982a56d7f20e81ea6f00a523a1010",
+    "state": "clean"
+  },
+  "reviewer": {
+    "name": "chatgpt",
+    "identity": "Codex (GPT-6)"
+  },
+  "timestamp": "2026-11-29T01:47:51.359071+00:00",
+  "gates": [
+    {
+      "gate_id": "GATE-LEGAL-ACCURACY",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "GATE-LOCAL-ACCURACY",
+      "status": "FAIL",
+      "findings": [
+        {
+          "finding_id": "6761-R07-F01",
+          "quote": "Unpaid rent still gets a 3-day notice to pay rent or quit",
+          "find_type": [
+            "A"
+          ],
+          "root_cause": "Carry-forward of 6761-R05-F04. The parent now includes the local thresholds, so the linked-guide dependency is resolved. But the companion still has no local-coverage/threshold caveat, and its categorical nonpayment takeaway and shared spoken script remain unqualified. Round 06 lists only the 11 main-post IDs and missed this companion-only requested change. Rechecked current Berkeley and Oakland guidance: https://rentboard.berkeleyca.gov/rights-responsibilities/evictions/just-cause-other-local-requirements and https://www.oaklandca.gov/Community/Housing-Programs-Support/Evictions-and-Tenant-Rights/Managing-Evictions-For-Landlords/Understanding-Evictions-in-Oakland.",
+          "fix": "Nonpayment generally calls for a 3-day notice to pay rent or quit, subject to applicable protections. Covered Oakland and Berkeley tenancies have minimum unpaid-rent thresholds; confirm coverage and the current threshold before serving.",
+          "future_prevention": "Add the qualification to the companion takeaway and both matching scripts; synchronize the external recording master. Each companion finding needs its own disposition, even in a combined response."
+        }
+      ]
+    },
+    {
+      "gate_id": "GATE-TECHNICAL-SEO",
+      "status": "FAIL",
+      "findings": [
+        {
+          "finding_id": "6761-R07-P01",
+          "quote": "Video in production.",
+          "find_type": [
+            "B"
+          ],
+          "root_cause": "Carried-forward production gate, not a newly discovered content error. Recording, SRT, embed, timestamps and deployed metadata/schema cannot be verified from these staged files. These are carried-forward production gates. No live WordPress content was consulted. The dated update in 6614 is November 30, later than the local review date November 28.",
+          "fix": "Watch the updated 2027 video.",
+          "future_prevention": "Use the replacement only after recording from corrected copy, verifying captions/transcript, embedding on both pages, adding working chapters, and completing deployed-page QA. Retain Video Script until then."
+        }
+      ]
+    },
+    {
+      "gate_id": "GATE-COMPLIANCE-RISK",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "GATE-ANECDOTE-INTEGRITY",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "VIDEO-TRANSCRIPT-LITERAL",
+      "status": "FAIL",
+      "findings": [
+        {
+          "finding_id": "6761-R07-P02",
+          "quote": "Video Script",
+          "find_type": [
+            "B"
+          ],
+          "root_cause": "Carried-forward production gate, not a newly discovered content error. The pre-recording label is correct and passes the literal-label rule at this stage. Actual recording/transcript correspondence is untested, so final publication clearance remains open; this is not an instruction to relabel now.",
+          "fix": "Video Transcript",
+          "future_prevention": "Relabel only after comparing every paragraph and SRT cue with the final recording; otherwise keep Video Script."
+        }
+      ]
+    },
+    {
+      "gate_id": "VIDEO-CONSISTENCY",
+      "status": "PASS"
+    }
+  ],
+  "scores": [
+    {
+      "score_id": "SCORE-SEO",
+      "value": 95,
+      "threshold": 90,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "Improved source list, local rules, notice/summons distinction and documented company workflow.",
+      "whats_holding_back": "Residual repeated wording or companion omission plus unfinished production; estimates, not measured scores."
+    },
+    {
+      "score_id": "SCORE-GEO",
+      "value": 94,
+      "threshold": 95,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Improved source list, local rules, notice/summons distinction and documented company workflow.",
+      "whats_holding_back": "Residual repeated wording or companion omission plus unfinished production; estimates, not measured scores."
+    },
+    {
+      "score_id": "SCORE-EEAT",
+      "value": 95,
+      "threshold": 95,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "Improved source list, local rules, notice/summons distinction and documented company workflow.",
+      "whats_holding_back": "Residual repeated wording or companion omission plus unfinished production; estimates, not measured scores."
+    },
+    {
+      "score_id": "SCORE-READABILITY",
+      "value": 93,
+      "threshold": 90,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "Improved source list, local rules, notice/summons distinction and documented company workflow.",
+      "whats_holding_back": "Residual repeated wording or companion omission plus unfinished production; estimates, not measured scores."
+    },
+    {
+      "score_id": "SCORE-CONVERSION",
+      "value": 95,
+      "threshold": 85,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "Improved source list, local rules, notice/summons distinction and documented company workflow.",
+      "whats_holding_back": "Residual repeated wording or companion omission plus unfinished production; estimates, not measured scores."
+    },
+    {
+      "score_id": "SCORE-OVERALL",
+      "value": 94,
+      "threshold": 95,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Improved source list, local rules, notice/summons distinction and documented company workflow.",
+      "whats_holding_back": "Residual repeated wording or companion omission plus unfinished production; estimates, not measured scores."
+    }
+  ],
+  "claim_provenance": [
+    {
+      "claim_id": "6761-R07-C1",
+      "quote": "For the 600+ East Bay units we manage, AEBP prepares and serves termination notices, checks each one against current state law and the local ordinance, and keeps a record of when, where and how it was served. If a case goes to court, the eviction attorneys we hire handle it.",
+      "provenance": "documented",
+      "source": "knowledge/company/anecdote-log.md, November 12 and 28, 2026; knowledge/company/overview.md for 600+ units.",
+      "note": "Documented internal confirmation; not AI owner_verified."
+    },
+    {
+      "claim_id": "6761-R07-C2",
+      "quote": "At All East Bay Properties, we prepare and serve notices for the units we manage, and each one is checked against state law and the local ordinance first. We keep a record of when, where and how it was served, with a copy on the tenant's page in AppFolio. If a case goes to court, the eviction attorneys we hire handle it.",
+      "provenance": "documented",
+      "source": "knowledge/company/anecdote-log.md, November 12 and 28, 2026; knowledge/company/overview.md for 600+ units.",
+      "note": "Documented internal confirmation; not AI owner_verified."
+    }
+  ],
+  "strengths": [
+    "Round 06 corrects the major local omissions and expressly acknowledges the prior Berkeley source-search error.",
+    "Sources and closing CTA added; FAQ class fixed; dated body graphics removed.",
+    "Both embedded scripts match and contain 417 whitespace-delimited words; photo and Ellis qualifications are materially improved.",
+    "Brian’s specific live-source confirmation is documented; no unnecessary repeat approval is requested."
+  ],
+  "article_fixes": [
+    "6761-R07-F01: Nonpayment generally calls for a 3-day notice to pay rent or quit, subject to applicable protections. Covered Oakland and Berkeley tenancies have minimum unpaid-rent thresholds; confirm coverage and the current threshold before serving.",
+    "6761-R07-P01: Watch the updated 2027 video.",
+    "6761-R07-P02: Video Transcript"
+  ],
+  "operating_system_improvements": [
+    {
+      "description": "Enumerate companion finding IDs in combined responses and scan all repeated claims before stating that every occurrence is fixed. No schema change is required to include companion IDs in the existing finding_id strings.",
+      "target_doc": "docs/07-Editorial-Automation.md",
+      "type_c_followup": true
+    }
+  ],
+  "recommendation": "hold_pending_fixes",
+  "notes": "Reviewed staged files at c5f8398c8a9982a56d7f20e81ea6f00a523a1010, matching remote main before review. Local working tree was clean. Source HTML remains in reviews/posts/6614/ for BOTH posts. Read round 06 Markdown/JSON including the final addendum, compared all changes with round 05, and reconciled each prior finding. Standards/manifests/schema/knowledge files are unchanged since round 05. 6614-new.html SHA256 f1aaaeb564f6d57a76128c0e3ec4a1096135c366d13b371f510639c77547b934; 6761-new.html SHA256 8b5addba03b1f9093c436450d381aa018e33b22b60f27019089482ad65be420a. No WordPress retrieval, edits or publishing; no external recording master inspection.\n\nRound 05 dispositions:\n6761-R05-F01 — CLOSED: companion takeaway and script include certified/registered mail for 30/60-day notices.\n6761-R05-F02 — CLOSED: companion takeaway and script distinguish the longer Ellis process.\n6761-R05-F03 — CLOSED: each completed/attempted service, automatic stamp and explained exceptions are in both scripts; detailed text includes equivalent coordinates and door/entrance explanation. A short spoken GPS summary need not recite every permitted equivalent when the qualification and detailed written explanation are present.\n6761-R05-V01 — CLOSED for the specified three-section verification request on documented human confirmation in the round 06 addendum: Brian confirmed CCP 1166 (2027 operative version), CCP 417.10 and Civil Code 1946.1(f). This reviewer did not independently access LegInfo successfully and does not expand the confirmation to every cited code/form.\n6761-R05-F04 — PARTIAL: parent local omissions corrected, but requested companion caveat absent; R07-F01.\n6761-R05-P01 — OPEN production, R07-P01.\n6761-R05-P02 — OPEN production, R07-P02. Video Script is the correct current label.\n\nEvidence and limits: Current Berkeley and Oakland official guidance was reopened and confirms the local threshold and notice additions. DRE guidance and the Civil Code 1946.1(f) repository snapshot corroborate the mail alternative. Oakland’s official Ellis FAQ confirms a separate longer process. These checks support the remaining repeated-wording findings. The round 06 addendum records Brian’s November 28 confirmation of CCP 1166 (2027 operative version), 417.10 and Civil Code 1946.1(f); accepted as documented human verification, not represented as this reviewer’s own successful retrieval. A fresh CCP 1166 request still returned 403. Do not treat that access error alone as grounds to ask Brian to repeat the same confirmation. Other final issued forms and deployed output were not inspected.\n\nNew source-list note: Woodman Partners v. Sofa U Love is a commercial-tenancy/nonwaiver decision. The published opinion was checked; it does not establish automatic residential waiver. The body already says waiver depends on facts, so no new automatic-waiver finding is opened. For precision, label the citation “commercial partial-payment/nonwaiver example” or cite residential guidance for the residential discussion.\n\nStatic checks: block comment nesting and serialized JSON attributes parse without errors in both staged files. All eight main FAQ questions have aebp-q, both scripts match, Sources/cta-primary are present, and neither body has a dev-hosted image. The removed-image claim is closed for body images only; featured image 6754 was not inspected. Dev URLs DO remain in main social-share actions. These checks do not prove Gutenberg editor validation, valid rendered schema, live link destinations or mobile rendering.\n\nRound 06 response metadata: 11 main finding IDs are listed; none of the seven companion IDs is explicitly enumerated. The addendum supersedes earlier requires_human wording for V01, while final human publication review remains required. The response repo.commit still references 5742642; this review anchors the actual staged snapshot at c5f8398 instead. Do not overwrite historical response files to conceal that provenance discrepancy.\n\n\nSources:\nService methods: https://dre.ca.gov/publications/ResourceGuidebook/gb11_terminations.html\nEllis notice: https://www.oaklandca.gov/files/assets/city/v/1/housing-comm-dev/documents/ellis-act-faqs-english.pdf\nBerkeley: https://rentboard.berkeleyca.gov/rights-responsibilities/evictions/just-cause-other-local-requirements\nOakland: https://www.oaklandca.gov/Community/Housing-Programs-Support/Evictions-and-Tenant-Rights/Managing-Evictions-For-Landlords/Understanding-Evictions-in-Oakland\nWoodman opinion: https://caselaw.findlaw.com/court/ca-court-of-appeal/1072136.html\nCCP 1166 attempted: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=1166.\n\nRemaining production gates: correct the identified text and synchronize both scripts and the recording master; record/upload, verify SRT and literal transcript, embed on both pages and add chapters; replace placeholders only when the video exists. Resolve old YouTube video 2V_LMfjNFkI correction/unlisting with Brian. Verify final forms as appropriate, deployed FAQ/Article/VideoObject schema, metadata, canonical/share URLs, links, mobile tables and featured image. Keep the November 30 update date consistent with actual release. GBP/social package and final Brian draft review remain outside this staged-only pass. A text correction does not constitute publication approval.\n\nVerdict: HOLD. This is a narrow residual-fix review, not a request to rewrite the article. No production gate is cleared merely because its disposition says accepted."
+}
