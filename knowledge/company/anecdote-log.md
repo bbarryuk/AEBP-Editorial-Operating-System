@@ -207,3 +207,21 @@ Any future post, video script, or social copy reusing this same observation (rat
 **Not confirmed (removed from 6614/6761 in this refresh):** "most dismissed eviction cases we see are notice errors, not bad grounds"; "the wrong date is the most common avoidable UD dismissal we see"; "we see this every month" (Tuesday/Thursday scenario); "we review notices for East Bay landlords before they're served" / "10-minute review" / "20 minutes that review takes" (offered as a service to non-clients); "every service attempt is documented" and "complete, timestamped... legal history in the AppFolio owner portal" (6761 CTA).
 
 **Do not:** say AEBP serves notices with a process server or photo/GPS proof; say AEBP or its attorneys have changed practices for AB 747; quantify dismissals, notice volume or review time; offer notice reviews to non-clients; say owners can see the service record in their portal (Brian said tenant page in AppFolio, not owner portal).
+
+### 2026-11-29 — Notice service vs. process service; Oakland RAP fee tenant share (Dec 2026 plan: Dec 3 and Dec 17 Thursday Tips)
+
+**Source:** Brian, directly, in the session building the December 2026 content plan (2026-11-29), answering (1) whether AEBP will add time- and location-stamped photos to its own termination-notice service after January 1, 2027, and (2) whether AEBP pays the Oakland RAP fee and how the tenant half is billed.
+
+**Claims (company policy / practice):**
+1. AEBP will not add stamped photos to termination-notice service. In Brian's reading, the AB 747 / AB 2042 stamped-photo requirement applies to process service in the eviction case, not to 3-day or 30/60-day termination notices. Process service is handled by the law firm AEBP hires (consistent with the 2026-11-12 claim 3 and 2026-11-28 claim 1 entries).
+2. AEBP pays the Oakland RAP fee for most clients.
+3. Whether AEBP or the owner pays the RAP fee, AEBP charges 50% of it to the tenant ledger.
+
+**Confirmed by:** Brian, 2026-11-29.
+
+**Reuse limits:**
+- Claim 1 is AEBP's practice plus Brian's reading of the statute. Before publishing the legal point (that photos apply only to process service), verify it against the AB 747 / AB 2042 text on leginfo. Don't say termination notices need stamped photos. Don't say AEBP uses a process server or photo/GPS proof for notices.
+- Claim 2: "most clients". Don't give a count or share.
+- Claim 3: the city's RAP fee page says only owners who pay on time may pass half through. Before publishing, verify the timing and notice rules for the tenant charge from the RAP ordinance/regulations. Don't say AEBP bills the tenant half for owners who pay late.
+
+**Used in:** planned Dec 3, 2026 Thursday Tip (claim 1) and Dec 17, 2026 Thursday Tip / Dec 14 cornerstone (claims 2 and 3). See the December 2026 content angle plan in Brian's OneDrive 12-December folder.
