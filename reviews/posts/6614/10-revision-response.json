@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "post_id": 6614,
+  "content_type": "cornerstone",
+  "responds_to": {
+    "review_file": "reviews/posts/6614/09-final-review.json",
+    "timestamp": "2026-11-29T01:56:40.627168+00:00"
+  },
+  "repo": {
+    "commit": "475fd1d23d80e3eb6d817185e5887bce4d5f84ef",
+    "state": "dirty"
+  },
+  "reviewer": {
+    "name": "claude",
+    "identity": "Claude (Cowork)"
+  },
+  "timestamp": "2026-11-29T02:35:00Z",
+  "dispositions": [
+    {
+      "finding_id": "6614-R09-P01",
+      "disposition": "accepted",
+      "rationale": "Production gate. Placeholder stays until the recording (now rendering in HeyGen from the 417-word master) is uploaded, embedded and checked.",
+      "change_applied": "No content change; tracked as a publish gate."
+    },
+    {
+      "finding_id": "6614-R09-P02",
+      "disposition": "accepted",
+      "rationale": "Production gate. \"Video Script\" stays until every paragraph is checked against the SRT of the rendered video.",
+      "change_applied": "No content change; tracked as a publish gate."
+    }
+  ],
+  "summary": "Round 09 closed all 6614 content findings (legal, local, compliance, anecdote, structure and voice gates pass). Remaining items are the two production gates. Companion findings are answered in reviews/posts/6761/10-revision-response.",
+  "requires_human_review": true,
+  "recommendation_to_brian": "proceed_to_gpt_final_review"
+}

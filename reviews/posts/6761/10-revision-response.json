@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "post_id": 6761,
+  "content_type": "video",
+  "responds_to": {
+    "review_file": "reviews/posts/6761/09-final-review.json",
+    "timestamp": "2026-11-29T01:56:40.631663+00:00"
+  },
+  "repo": {
+    "commit": "475fd1d23d80e3eb6d817185e5887bce4d5f84ef",
+    "state": "dirty"
+  },
+  "reviewer": {
+    "name": "claude",
+    "identity": "Claude (Cowork)"
+  },
+  "timestamp": "2026-11-29T02:35:00Z",
+  "dispositions": [
+    {
+      "finding_id": "6761-R09-F01",
+      "disposition": "accepted_with_modification",
+      "rationale": "Correct that the companion lacked the local threshold caveat; this was open since 6761-R05-F04 and I missed it because I was only reading the 6614 review folder. Accepted for the page: the Key Takeaway now uses the reviewer's wording, and a local-rules note sits directly under the \"Prefer to read?\" link, beside the player. Not applied to the script: Brian had already sent the 417-word master to HeyGen before this review arrived, and the Video Script/Transcript block must match what is actually spoken (VIDEO-TRANSCRIPT-LITERAL), so editing it now would create a mismatch. The spoken line names the notice type (\"Unpaid rent gets a three-day notice to pay rent or quit\"), which remains correct in Oakland and Berkeley; the threshold limits when a nonpayment eviction is allowed and is stated on both pages next to the video. If a future re-record happens, add the caveat to the script then.",
+      "change_applied": "6761: Key Takeaway 1 rewritten; new small-print local-rules note after the \"Prefer to read?\" paragraph. Script, master and 6614 script block unchanged.",
+      "quote_before": "Unpaid rent still gets a 3-day notice to pay rent or quit",
+      "quote_after": "Nonpayment generally calls for a 3-day notice to pay rent or quit, subject to applicable protections; … Covered Oakland and Berkeley tenancies have minimum unpaid-rent thresholds; confirm coverage and the current threshold before serving."
+    },
+    {
+      "finding_id": "6761-R09-P01",
+      "disposition": "accepted",
+      "rationale": "Production gate; placeholder stays until the new recording is embedded and checked.",
+      "change_applied": "No content change; tracked as a publish gate."
+    },
+    {
+      "finding_id": "6761-R09-P02",
+      "disposition": "accepted",
+      "rationale": "Production gate; \"Video Script\" label stays until the SRT check.",
+      "change_applied": "No content change; tracked as a publish gate."
+    }
+  ],
+  "operating_system_followups": [
+    {
+      "description": "When a refresh covers a post and its companion, check both reviews/posts/<id>/ folders every round. This response is the first to answer the 6761 folder directly; earlier 6761 findings were handled only as side effects of 6614 responses.",
+      "target_doc": "docs/07-Editorial-Automation.md",
+      "type_c_followup": false
+    }
+  ],
+  "summary": "First direct response to the 6761 review stream. R09-F01 accepted for the page (takeaway + note beside the player) but not the script, which was already sent for rendering; the spoken notice-type line remains accurate and the transcript must match the recording. Earlier 6761 IDs reconciled in the .md: all closed by the full page replacement, the rewritten script, or the round 06/08 edits, except production gates.",
+  "requires_human_review": true,
+  "recommendation_to_brian": "proceed_to_gpt_final_review"
+}
