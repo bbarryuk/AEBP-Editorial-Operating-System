@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0.0",
+  "post_id": 10590,
+  "title": "Berkeley Security Deposit Interest 2026 Explained (Video)",
+  "content_type": "video",
+  "review_mode": "Pre-Publish Audit",
+  "docs_versions": {
+    "doc_01": "0.5",
+    "doc_02": "0.2 (last_updated 2026-10-30)",
+    "doc_03": "0.3",
+    "doc_07": "0.1",
+    "manifest": "video-review.md 0.1 (partial)"
+  },
+  "repo": {
+    "commit": "e0888df495ba244edf184eb4519c52e6bf7b6e5b",
+    "state": "clean"
+  },
+  "wordpress": {
+    "post_id": 10590,
+    "status": "draft",
+    "permalink": "https://dev.alleastbayproperties.com/?post_type=video&p=10590",
+    "revision_id": null,
+    "modified_gmt": null
+  },
+  "reviewer": {
+    "name": "chatgpt",
+    "identity": "Codex / GPT-6"
+  },
+  "timestamp": "2026-12-03T02:02:46.166Z",
+  "gates": [
+    {
+      "gate_id": "GATE-LEGAL-ACCURACY",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "GATE-LOCAL-ACCURACY",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "GATE-TECHNICAL-SEO",
+      "status": "FAIL",
+      "findings": [
+        {
+          "finding_id": "10590-F03",
+          "quote": "🎥 Video in production. It will appear here once it's live.",
+          "find_type": [
+            "B"
+          ],
+          "root_cause": "Carried forward from round 01, explicitly requires_human in Claude’s round 02 response. Appropriate draft-stage placeholder; not a copy defect. No completed recording, verified YouTube ID, SRT/audio comparison or rendered-page evidence is available. Native blocks contain no player. Public reads of the draft permalink remain inaccessible, so schema/canonical/visual validity cannot be cleared.",
+          "fix": "Keep \"Video Script\" and the production placeholder while the recording is pending. When a verified video exists, replace the placeholder with a native wp:shortcode block: [lite_youtube videoid=\"ACTUAL_VERIFIED_YOUTUBE_ID\" title=\"Berkeley Security Deposit Interest 2026 Explained\"]. The ID is an explicit dependency, not text to publish. After comparing every paragraph with the recording/SRT, use \"Video Transcript\" only for the actual spoken text. Add verified chapters on 10590, restore the blog’s watch link only when available, and verify both rendered pages, links, canonical URLs, dates, author and applicable schema. No fabricated ID or transcript.",
+          "future_prevention": "Separate copy clearance from production completion and retain requires_human until the production evidence exists."
+        }
+      ]
+    },
+    {
+      "gate_id": "GATE-COMPLIANCE-RISK",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "GATE-ANECDOTE-INTEGRITY",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "VIDEO-TRANSCRIPT-LITERAL",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "VIDEO-CONSISTENCY",
+      "status": "PASS"
+    }
+  ],
+  "scores": [
+    {
+      "score_id": "SCORE-SEO",
+      "value": 87,
+      "threshold": 90,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Yoast fields, descriptive titles, author and required internal links remain present.",
+      "whats_holding_back": "Final player and rendered-page/schema verification pending."
+    },
+    {
+      "score_id": "SCORE-GEO",
+      "value": 95,
+      "threshold": 95,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "Clear rate/interest-year explanation, formula, local scope and source labels.",
+      "whats_holding_back": "None identified in the written copy; actual video and chapters remain pending under technical gate."
+    },
+    {
+      "score_id": "SCORE-EEAT",
+      "value": 96,
+      "threshold": 95,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "SCO citation added; company experience documented; unsupported expanded promises removed.",
+      "whats_holding_back": "None identified in current written copy."
+    },
+    {
+      "score_id": "SCORE-READABILITY",
+      "value": 95,
+      "threshold": 90,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "Short sections, practical checklist and clear matching scripts.",
+      "whats_holding_back": "No blocking prose issue found."
+    },
+    {
+      "score_id": "SCORE-CONVERSION",
+      "value": 88,
+      "threshold": 85,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "Relevant Berkeley CTA and previously checked live /lets-talk/ destination.",
+      "whats_holding_back": "Playback remains unavailable until production completes."
+    },
+    {
+      "score_id": "SCORE-OVERALL",
+      "value": 94,
+      "threshold": 95,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "All legal, local, compliance and anecdote gates pass; no new copy regression found.",
+      "whats_holding_back": "Production/render dependency remains open, so no publish recommendation."
+    }
+  ],
+  "claim_provenance": [
+    {
+      "claim_id": "10590-C01",
+      "quote": "Most of our owners hold their own deposits.",
+      "provenance": "documented",
+      "source": "knowledge/company/anecdote-log.md — 2026-08-26 Berkeley deposit-interest entry",
+      "note": "Documented in the cited internal record; no AI owner_verified assignment. Matching script/FAQ paraphrases are covered by the same record. No unresolved first-person claim remains in the current draft."
+    },
+    {
+      "claim_id": "10590-C02",
+      "quote": "Where we handle it, we calculate the interest in November, as soon as the city posts the rate, and apply it as a credit on the tenant's rent ledger instead of mailing a check.",
+      "provenance": "documented",
+      "source": "knowledge/company/anecdote-log.md — 2026-08-26 entry and 2026-09-04 clarification",
+      "note": "Documented in the cited internal record; no AI owner_verified assignment. Matching script/FAQ paraphrases are covered by the same record. No unresolved first-person claim remains in the current draft."
+    },
+    {
+      "claim_id": "10590-C04",
+      "quote": "AEBP handles Rent Board compliance, including annual deposit interest, for owners across the East Bay.",
+      "provenance": "documented",
+      "source": "knowledge/company/overview.md; knowledge/company/anecdote-log.md; live https://alleastbayproperties.com/llms.txt",
+      "note": "Documented in the cited internal record; no AI owner_verified assignment. Matching script/FAQ paraphrases are covered by the same record. No unresolved first-person claim remains in the current draft."
+    }
+  ],
+  "strengths": [
+    "Clear December payment / January 31 backstop distinction and verified worked arithmetic.",
+    "Sourced conditional unclaimed-property language with law/company-practice labels.",
+    "Documented AEBP ledger-credit experience retained without unsupported universal promises.",
+    "Matching pre-recording scripts; blog interest-year clarification and corrected checklist order."
+  ],
+  "article_fixes": [
+    "10590-F03: Keep \"Video Script\" and the production placeholder while the recording is pending. When a verified video exists, replace the placeholder with a native wp:shortcode block: [lite_youtube videoid=\"ACTUAL_VERIFIED_YOUTUBE_ID\" title=\"Berkeley Security Deposit Interest 2026 Explained\"]. The ID is an explicit dependency, not text to publish. After comparing every paragraph with the recording/SRT, use \"Video Transcript\" only for the actual spoken text. Add verified chapters on 10590, restore the blog’s watch link only when available, and verify both rendered pages, links, canonical URLs, dates, author and applicable schema. No fabricated ID or transcript."
+  ],
+  "operating_system_improvements": [
+    {
+      "description": "Carried forward, not newly introduced or edited: Refresh security-deposit-interest snapshot, exact official URL, manifest.json and sources README to the verified current rate table in a separately authorized maintenance round. Current draft figures were reconciled live; stale snapshot is not itself proof of a content error.",
+      "target_doc": "knowledge/sources/local/berkeley/guidance/security-deposit-interest.txt",
+      "type_c_followup": true
+    },
+    {
+      "description": "Carried forward, not newly introduced or edited: Refresh overdue company overview/llms snapshot; retain accurate company versus individual DRE attribution and current units/fees wording in generated site metadata.",
+      "target_doc": "knowledge/company/overview.md",
+      "type_c_followup": true
+    },
+    {
+      "description": "Carried forward, not newly introduced or edited: Make the active schema version explicit. Current schema file has no version declaration; 1.0.0 below follows existing initial-review artifacts, not an invented schema revision.",
+      "target_doc": "automation/schemas/review.schema.json",
+      "type_c_followup": true
+    },
+    {
+      "description": "Carried forward, not newly introduced or edited: Resolve the placeholder schema manifest with actual authenticated rendered-page checks; avoid inferring missing FAQ schema from raw blocks.",
+      "target_doc": "reviews/schema-review.md",
+      "type_c_followup": true
+    }
+  ],
+  "recommendation": "hold_pending_fixes",
+  "notes": "Reviewed live AEBP-Dev full snapshot, post_modified 2026-12-02 17:54:54 (site-local). Snapshot did not return revision ID or GMT; JSON fields are null. Claude’s response separately reports a matching UTC time but it is not substituted for connector evidence. Repo baseline e0888df495ba244edf184eb4519c52e6bf7b6e5b, fresh clean detached checkout matching fetched origin/main before writing; only round-01/02 review files changed since the previous standards baseline. Current standards/protocol/manifests/schemas are byte-unchanged from the versions read in round 01. Both response JSONs validate against the current response schema, reference the correct prior review/timestamps, and answer every previous finding. Both set requires_human_review true. Their schema_version 0.1.0 differs from review artifacts' conventional 1.0.0; active schema declares no own version and accepts either. Existing OS version-declaration follow-up remains, not a content blocker. No rejected or unanswered findings. In 10588 response, C05–C08 retain unverified with action removed: the claims are actually absent, so they are not live unresolved claims.\n\nDisposition verification:\n10590-F01 — CLOSED — Conditional unclaimed-property wording matches the blog script exactly; SCO FAQ citation present.\n10590-F02 — CLOSED — Intro explicitly limits coverage; resources distinguish local law, company practice and state-law guidance.\n10590-F03 — OPEN — requires_human — Recording/player, chapters, transcript comparison and rendered checks remain pending.\n\nCross-page check: full scripts are byte-identical (295 words after stripping markup); both correctly say Video Script. Body/takeaways/resources/CTA reviewed line-by-line for revised claims; no factual drift found. Native Gutenberg comment nesting balanced, not a claim of editor serialization validation. Blog’s companion watch link is intentionally withheld pending production; restore only after the destination exists. Existing source/deep-dive/conversion links and metadata retained; production link checks from round 01 remain applicable. Both draft frontend URLs again inaccessible via web reader: no new rendered schema, mobile, canonical or playback validation. The earlier Yoast draft date issue remains a final-render check, not a proven production defect. GBP remains outside this two-post review and NOT REVIEWED; no package-wide GBP approval. No WordPress changes or publishing performed by this reviewer.\n\nSources re-opened during this follow-up: [State Controller FAQ](https://www.sco.ca.gov/upd_reporting_portal_faq.html), [2026 interest / 2027 AGA notice](https://rentboard.berkeleyca.gov/elected-rent-board/news/2027-aga-published-and-2026-security-deposit-interest-payment), and [Rent Board calculator guidance](https://rentboard.berkeleyca.gov/rights-responsibilities/security-deposits/security-deposit-interest-calculator). They support the revised conditional unclaimed-property sentence and unchanged Berkeley rate, timing, scope, penalty and AGA claims. Earlier same-session ordinance, prior-rate, closure and company verification remains recorded in 01-review; those claims did not change. The added In Short November 1, 2025–October 31, 2026 range is supported by the official interest-year guidance. Repo source snapshots and anecdote log are unchanged from the prior review; historical rate snapshot remains reconciled against live guidance, not silently treated as current.\n\nCopy findings are closed. Overall recommendation remains hold_pending_fixes solely for production/render completion. Scores are estimates and overall is holistic, not an average. No further prose rewrite is requested. Brian controls production and final publication."
+}
