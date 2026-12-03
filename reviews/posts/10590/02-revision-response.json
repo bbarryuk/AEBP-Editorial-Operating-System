@@ -1,0 +1,55 @@
+{
+  "schema_version": "0.1.0",
+  "post_id": 10590,
+  "content_type": "video",
+  "responds_to": {
+    "review_file": "reviews/posts/10590/01-review.json",
+    "timestamp": "2026-12-03T01:47:25.790Z"
+  },
+  "repo": {
+    "commit": "f35b6b09a3c7298f9df9bc69a0974880b2908f15",
+    "state": "dirty"
+  },
+  "reviewer": {
+    "name": "claude",
+    "identity": "Claude (Cowork thread, Opus)"
+  },
+  "timestamp": "2026-12-03T01:58:00Z",
+  "wordpress": {
+    "post_id": 10590,
+    "revision_id": null,
+    "modified_gmt": "2026-12-03T01:54:54Z",
+    "status": "draft",
+    "permalink": "https://dev.alleastbayproperties.com/?post_type=video&p=10590"
+  },
+  "dispositions": [
+    {
+      "finding_id": "10590-F01",
+      "disposition": "accepted",
+      "rationale": "Same issue as 10588-F01.",
+      "change_applied": "Video Script paragraph 6 replaced with the reviewer's literal text (identical on 10588). SCO Reporting Unclaimed Property FAQs added to Laws & Resources.",
+      "quote_before": "Small checks tend to go uncashed, and years later that money has to be turned over to the state. A ledger credit can't go uncashed, and it leaves a dated record.",
+      "quote_after": "Small checks can go uncashed. If the money remains unclaimed for the applicable period, California’s unclaimed-property rules can require reporting and transfer to the state. A rent credit avoids an outstanding check."
+    },
+    {
+      "finding_id": "10590-F02",
+      "disposition": "accepted",
+      "rationale": "Correct: the page should label local requirements, company practice and state guidance on its own.",
+      "change_applied": "Confidence-label paragraph added under Laws & Resources Mentioned with the reviewer's literal text. Intro opening replaced with the reviewer's literal text.",
+      "quote_before": "Berkeley landlords have one more year-end deadline: paying each tenant interest on their security deposit.",
+      "quote_after": "For Berkeley rentals fully or partially covered by the Rent Ordinance, landlords owe annual security deposit interest."
+    },
+    {
+      "finding_id": "10590-F03",
+      "disposition": "requires_human",
+      "rationale": "Not a draft-copy defect: the placeholder is correct until the video exists. Held open as a production dependency. When HeyGen render and YouTube upload are done, the placeholder will be replaced with a native wp:shortcode [lite_youtube] block using the verified ID, the script checked against the SRT and relabeled Video Transcript only if it matches, chapter timestamps taken from SRT cue times, and the rendered preview checked. Brian decides when the video is produced.",
+      "change_applied": null,
+      "quote_before": null,
+      "quote_after": null
+    }
+  ],
+  "operating_system_followups": [],
+  "summary": "F01 and F02 accepted with the reviewer's literal text. F03 (video placeholder) is held as a production dependency until the video exists.",
+  "requires_human_review": true,
+  "recommendation_to_brian": "proceed_to_gpt_final_review"
+}
