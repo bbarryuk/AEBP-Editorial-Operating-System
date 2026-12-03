@@ -1,0 +1,215 @@
+{
+  "schema_version": "1.0.0",
+  "post_id": 10590,
+  "title": "Berkeley Security Deposit Interest 2026 Explained (Video)",
+  "content_type": "video",
+  "review_mode": "Pre-Publish Audit",
+  "docs_versions": {
+    "doc_01": "0.5",
+    "doc_02": "0.2 (last_updated 2026-10-30)",
+    "doc_03": "0.3",
+    "doc_07": "0.1",
+    "manifest": "video-review.md 0.1 (partial)"
+  },
+  "repo": {
+    "commit": "3fea4d1e98041f9492d5e57855c06b062559ece6",
+    "state": "clean"
+  },
+  "wordpress": {
+    "post_id": 10590,
+    "status": "draft",
+    "permalink": "https://dev.alleastbayproperties.com/?post_type=video&p=10590",
+    "modified_gmt": null
+  },
+  "reviewer": {
+    "name": "chatgpt",
+    "identity": "Codex / GPT-6"
+  },
+  "timestamp": "2026-12-03T01:47:25.790Z",
+  "gates": [
+    {
+      "gate_id": "GATE-LEGAL-ACCURACY",
+      "status": "FAIL",
+      "findings": [
+        {
+          "finding_id": "10590-F01",
+          "quote": "Small checks tend to go uncashed, and years later that money has to be turned over to the state.",
+          "find_type": [
+            "B"
+          ],
+          "root_cause": "The real AEBP experience is documented, but the separate general legal obligation has no identifiable public source in either draft. EVD-CITATION-REQUIREMENT applies even inside a script. State Controller guidance supports a conditional claim (https://www.sco.ca.gov/upd_reporting_portal_faq.html).",
+          "fix": "Replace in both scripts: \"Small checks can go uncashed. If the money remains unclaimed for the applicable period, California’s unclaimed-property rules can require reporting and transfer to the state. A rent credit avoids an outstanding check.\" Add to Sources/Resources: \"Unclaimed checks — California State Controller, Reporting Unclaimed Property FAQs (state-law guidance): https://www.sco.ca.gov/upd_reporting_portal_faq.html\". In the blog observation, replace the blanket escheat sentence with the same conditional wording; preserve the documented experience.",
+          "future_prevention": "Check every legal claim embedded inside anecdotes separately from the anecdote’s provenance."
+        },
+        {
+          "finding_id": "10590-F02",
+          "quote": "Laws &amp; Resources Mentioned",
+          "find_type": [
+            "A"
+          ],
+          "root_cause": "Resources link to authorities but do not distinguish local requirements from the company practice or state unclaimed-property guidance. EVD-CONFIDENCE-LEVELS requires this distinction. The uncovered intro is clarified in the script, but the page can be more self-contained.",
+          "fix": "Add below the resources heading: \"The interest rate, payment rules and AGA restrictions below are requirements under Berkeley’s local ordinance, explained by the Rent Board. AEBP’s ledger-credit method is company practice. Unclaimed-property reporting is a separate state-law requirement described by the California State Controller.\" Replace intro opening with \"For Berkeley rentals fully or partially covered by the Rent Ordinance, landlords owe annual security deposit interest.\"",
+          "future_prevention": "Carry confidence labels into the companion body/resources rather than relying on the blog."
+        }
+      ]
+    },
+    {
+      "gate_id": "GATE-LOCAL-ACCURACY",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "GATE-TECHNICAL-SEO",
+      "status": "FAIL",
+      "findings": [
+        {
+          "finding_id": "10590-F03",
+          "quote": "🎥 Video in production. It will appear here once it's live.",
+          "find_type": [
+            "A",
+            "B"
+          ],
+          "root_cause": "A missing embed is directly observed in raw blocks; final render, playable media, transcript/audio match and generated schema are not verified. skills/monday-cornerstone.md Step 6 requires the embed on both pages. Web reads of both draft permalinks returned inaccessible. This is a publication dependency, not a finding that WordPress lacks schema or that draft-stage placeholders are improper.",
+          "fix": "Once a real YouTube ID is available, replace the production placeholder with a native wp:shortcode block containing [lite_youtube videoid=\"ACTUAL_VERIFIED_YOUTUBE_ID\" title=\"Berkeley Security Deposit Interest 2026 Explained\"]. ACTUAL_VERIFIED_YOUTUBE_ID is an explicit production dependency, not a value to publish. Keep \"Video Script\" until checked against the final audio, then use \"Video Transcript\". Remove \"Chapter timestamps will be added once the video is live.\" only when actual verified chapter links replace it. Verify rendered preview, Gutenberg validity, canonical URLs, author/date fields and applicable schema before clearing this finding.",
+          "future_prevention": "Treat draft copy review and final media/render checks as distinct completion requirements; never infer a renderer failure from missing raw JSON-LD."
+        }
+      ]
+    },
+    {
+      "gate_id": "GATE-COMPLIANCE-RISK",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "GATE-ANECDOTE-INTEGRITY",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "VIDEO-TRANSCRIPT-LITERAL",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "VIDEO-CONSISTENCY",
+      "status": "PASS"
+    }
+  ],
+  "scores": [
+    {
+      "score_id": "SCORE-SEO",
+      "value": 87,
+      "threshold": 90,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Descriptive topic, filled Yoast fields, internal links and author present.",
+      "whats_holding_back": "Final rendering/schema checks and media incomplete; blog title emphasizes backstop rather than December payment."
+    },
+    {
+      "score_id": "SCORE-GEO",
+      "value": 88,
+      "threshold": 95,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Answer-led practical facts and consistent math.",
+      "whats_holding_back": "Unclaimed-property sourcing and confidence-label gaps; video’s promised medium is unfinished."
+    },
+    {
+      "score_id": "SCORE-EEAT",
+      "value": 92,
+      "threshold": 95,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Recorded AEBP experience, named author and primary Rent Board sources.",
+      "whats_holding_back": "Unclaimed-property citation missing."
+    },
+    {
+      "score_id": "SCORE-READABILITY",
+      "value": 94,
+      "threshold": 90,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "Short sections, clear worked numbers and accessible script.",
+      "whats_holding_back": "Repeated timing/penalty language; blog checklist order and production copy need cleanup."
+    },
+    {
+      "score_id": "SCORE-CONVERSION",
+      "value": 87,
+      "threshold": 85,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "Relevant Berkeley CTA; live production conversion path.",
+      "whats_holding_back": "Unfinished video experience."
+    },
+    {
+      "score_id": "SCORE-OVERALL",
+      "value": 89,
+      "threshold": 95,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Strong verified local core and matching scripts.",
+      "whats_holding_back": "Unresolved gates prevent publication regardless of scores."
+    }
+  ],
+  "claim_provenance": [
+    {
+      "claim_id": "10590-C01",
+      "quote": "Most of our owners hold their own deposits.",
+      "provenance": "documented",
+      "source": "knowledge/company/anecdote-log.md — 2026-08-26 Berkeley deposit-interest entry",
+      "note": "Documented internal evidence, not an AI assertion of owner verification. Repeated/near-identical script and FAQ variants share this provenance; legal sourcing remains separately checked under F01."
+    },
+    {
+      "claim_id": "10590-C02",
+      "quote": "Where we handle it, we calculate the interest in November, as soon as the city posts the rate, and apply it as a credit on the tenant's rent ledger instead of mailing a check.",
+      "provenance": "documented",
+      "source": "knowledge/company/anecdote-log.md — 2026-08-26 entry and 2026-09-04 clarification",
+      "note": "Documented internal evidence, not an AI assertion of owner verification. Repeated/near-identical script and FAQ variants share this provenance; legal sourcing remains separately checked under F01."
+    },
+    {
+      "claim_id": "10590-C03",
+      "quote": "Small checks tend to go uncashed, and years later that money has to be turned over to the state.",
+      "provenance": "documented",
+      "source": "knowledge/company/anecdote-log.md — 2026-08-26 entry",
+      "note": "Documented internal evidence, not an AI assertion of owner verification. Repeated/near-identical script and FAQ variants share this provenance; legal sourcing remains separately checked under F01."
+    },
+    {
+      "claim_id": "10590-C04",
+      "quote": "AEBP handles Rent Board compliance, including annual deposit interest, for owners across the East Bay.",
+      "provenance": "documented",
+      "source": "knowledge/company/overview.md; knowledge/company/anecdote-log.md; live https://alleastbayproperties.com/llms.txt",
+      "note": "Documented internal evidence, not an AI assertion of owner verification. Repeated/near-identical script and FAQ variants share this provenance; legal sourcing remains separately checked under F01."
+    }
+  ],
+  "strengths": [
+    "Verified Berkeley annual rate, scope, timing and penalty distinctions; preserve December as normal payment timing and January 31 as backstop.",
+    "Documented ledger-credit anecdote is a specific practitioner insight; preserve it without expanding its scope.",
+    "Blog and companion scripts exactly match and correctly say Video Script before recording.",
+    "Correct video custom post type, category 629, configured video template, resources and CTA are present."
+  ],
+  "article_fixes": [
+    "10590-F01: Replace in both scripts: \"Small checks can go uncashed. If the money remains unclaimed for the applicable period, California’s unclaimed-property rules can require reporting and transfer to the state. A rent credit avoids an outstanding check.\" Add to Sources/Resources: \"Unclaimed checks — California State Controller, Reporting Unclaimed Property FAQs (state-law guidance): https://www.sco.ca.gov/upd_reporting_portal_faq.html\". In the blog observation, replace the blanket escheat sentence with the same conditional wording; preserve the documented experience.",
+    "10590-F02: Add below the resources heading: \"The interest rate, payment rules and AGA restrictions below are requirements under Berkeley’s local ordinance, explained by the Rent Board. AEBP’s ledger-credit method is company practice. Unclaimed-property reporting is a separate state-law requirement described by the California State Controller.\" Replace intro opening with \"For Berkeley rentals fully or partially covered by the Rent Ordinance, landlords owe annual security deposit interest.\"",
+    "10590-F03: Once a real YouTube ID is available, replace the production placeholder with a native wp:shortcode block containing [lite_youtube videoid=\"ACTUAL_VERIFIED_YOUTUBE_ID\" title=\"Berkeley Security Deposit Interest 2026 Explained\"]. ACTUAL_VERIFIED_YOUTUBE_ID is an explicit production dependency, not a value to publish. Keep \"Video Script\" until checked against the final audio, then use \"Video Transcript\". Remove \"Chapter timestamps will be added once the video is live.\" only when actual verified chapter links replace it. Verify rendered preview, Gutenberg validity, canonical URLs, author/date fields and applicable schema before clearing this finding."
+  ],
+  "operating_system_improvements": [
+    {
+      "description": "Refresh security-deposit-interest snapshot, exact official URL, manifest.json and sources README to the verified current rate table in a separately authorized maintenance round. Current draft figures were reconciled live; stale snapshot is not itself proof of a content error.",
+      "target_doc": "knowledge/sources/local/berkeley/guidance/security-deposit-interest.txt",
+      "type_c_followup": true
+    },
+    {
+      "description": "Refresh overdue company overview/llms snapshot; retain accurate company versus individual DRE attribution and current units/fees wording in generated site metadata.",
+      "target_doc": "knowledge/company/overview.md",
+      "type_c_followup": true
+    },
+    {
+      "description": "Make the active schema version explicit. Current schema file has no version declaration; 1.0.0 below follows existing initial-review artifacts, not an invented schema revision.",
+      "target_doc": "automation/schemas/review.schema.json",
+      "type_c_followup": true
+    },
+    {
+      "description": "Resolve the placeholder schema manifest with actual authenticated rendered-page checks; avoid inferring missing FAQ schema from raw blocks.",
+      "target_doc": "reviews/schema-review.md",
+      "type_c_followup": true
+    }
+  ],
+  "recommendation": "hold_pending_fixes",
+  "notes": "Pre-Publish Audit of the two requested WordPress drafts only. No WordPress edits or publishing. Native block markup, meta, terms, author and thumbnail reviewed; no authenticated frontend rendering or visual/mobile verification was available. Blog REST Yoast output contains Article/WebPage schema but a draft datePublished of -0001-11-30T00:00:00+00:00; this is a final-render check, not proof of a production defect. No claim that FAQPage or VideoObject is absent on the rendered page. Production /lets-talk/, Berkeley compliance guide, 2027 rent-increase guide, 21-day deposit guide and deposit-holder tip all resolved; staged draft reciprocal slugs/UTM links match but final canonical destinations remain unverified. Both script blocks are byte-identical, about 294 spoken words. Script labeling is correct pre-recording. No recording/SRT provided, so literal transcript/audio verification is pending. GBP copy is outside the two-post scope and unavailable: CORNERSTONE-GBP-CONSISTENCY is NOT REVIEWED and package-level GBP clearance is not granted. Local calendar review date 2026-12-02; no publication Monday/date inferred. Source checks and limitations are detailed below. No repo source changes beyond four review artifacts. First review: both per-post directories absent at checked HEAD.\nWordPress post_modified supplied in site local time: 2026-12-02 17:33:49. No revision ID/GMT supplied by snapshot; no GMT invented.\n\nPrimary sources checked on 2026-12-02 America/Los_Angeles:\n- [Berkeley 2026 interest / 2027 AGA notice](https://rentboard.berkeleyca.gov/elected-rent-board/news/2027-aga-published-and-2026-security-deposit-interest-payment): confirms 0.6%, covered-unit scope, December payment or January 2027 credit, January 31 penalty backstop, 10% deduction during 2027, and 2.5% AGA with eligibility conditions; notice attributes restrictions to Regulations 704, 1100 and 1147. Those regulations were verified through this official agency explanation, not independently retrieved regulation text.\n- [Berkeley calculator guidance](https://rentboard.berkeleyca.gov/rights-responsibilities/security-deposits/security-deposit-interest-calculator): November–October year; first-payment months; annual and move-out rules; October/November 2026 move-out rate 0.6%; 2024/2025/2026 history 1.2/0.9/0.6%. Arithmetic independently checked: $3,000 × .006 = $18; six months = $9; $5,000 = $30; 10% deductions $300/$500.\n- [BMC 13.76.070](https://berkeley.municipal.codes/BMC/13.76.070): live ordinance agrees with repo snapshot knowledge/sources/local/berkeley/bmc-13.76-rent-stabilization-just-cause.txt, section 13.76.070, on interest and December return.\n- [2025 notice](https://rentboard.berkeleyca.gov/elected-rent-board/news/2026-aga-published-and-2025-security-deposit-interest-payment-due-soon): 0.9% prior rate confirmed.\n- [Holiday closure notice](https://rentboard.berkeleyca.gov/elected-rent-board/news/rent-board-holiday-office-closure-2026-2027): December 21, 2026–January 1, 2027 public closure confirmed.\n- [State Controller reporting FAQ](https://www.sco.ca.gov/upd_reporting_portal_faq.html) and [reporting guidance](https://sco.ca.gov/upd_rptg.html): uncashed checks can be reportable after applicable dormancy/reporting requirements. Draft lacks this source; avoid suggesting every outstanding check transfers automatically solely because years elapsed. Live CCP 1520 retrieval failed; no claim of statutory-text verification.\n- knowledge/company/anecdote-log.md, 2026-08-26 Berkeley deposit-interest entry and September 4 clarification: documented owner-held deposits, November calculation/credit practice and uncashed-check experience. AI provenance is documented, never owner_verified.\n- knowledge/company/overview.md last_verified 2026-10-18 / next_review 2026-11-18 is overdue; knowledge/llms.txt is the October snapshot. [Live company llms.txt](https://alleastbayproperties.com/llms.txt), generated December 1, confirms since-2005 service and Berkeley compliance. No fee or portfolio-count claim is needed for these drafts.\n- knowledge/sources/local/berkeley/guidance/security-deposit-interest.txt sections Annual payment, Move-out payment, Penalty, and Calculator were read. Snapshot still shows December 2025 rate and September 2026 move-out rate and an incomplete official URL. Current claims reconciled against live sources above; snapshot maintenance remains a separate OS follow-up. No standards/knowledge files changed."
+}
