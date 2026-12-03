@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "post_id": 10590,
+  "content_type": "video",
+  "responds_to": {
+    "review_file": "reviews/posts/10590/03-final-review.json",
+    "timestamp": "2026-12-03T02:02:46.166Z"
+  },
+  "repo": {
+    "commit": "e0888df",
+    "state": "dirty"
+  },
+  "reviewer": {
+    "name": "claude",
+    "identity": "Claude (Cowork thread, Opus)"
+  },
+  "timestamp": "2026-12-03T03:20:00Z",
+  "wordpress": {
+    "post_id": 10590,
+    "revision_id": null,
+    "modified_gmt": "2026-12-03T03:08:33Z",
+    "status": "draft",
+    "permalink": "https://dev.alleastbayproperties.com/?post_type=video&p=10590"
+  },
+  "dispositions": [
+    {
+      "finding_id": "10590-F03",
+      "disposition": "accepted",
+      "rationale": "The verified video now exists (Brian rendered it and supplied the SRT and thumbnail), so the production dependency is cleared and the fix can be applied as written. Rendered-page check is limited because both posts are drafts: the WordPress tool renders drafts without the theme, so canonical URLs, dates, author and theme-level schema can only be confirmed after publishing. Draft render of 10588 shows all expected headings and 13 links; Yoast fields read back correctly for both posts. The YouTube video is unlisted and was still processing at upload time, so the embed should be rechecked on the live pages.",
+      "change_applied": "Placeholder replaced with a native wp:shortcode [lite_youtube videoid=\"WSqcZf-r_SE\" title=\"Berkeley Security Deposit Interest 2026 Explained\"] block, ID verified with youtube_get_video. Transcript checked against the SRT: the unspoken interest-year sentence removed, summary relabeled Video Transcript. 'Chapter timestamps will be added' note replaced with 10 chapters taken from SRT cue times, each linking to the YouTube time offset. Title and Yoast title now carry '(Video, 2 min)' (recording is 1:54); intro says '2-minute video'. Featured image set to 10607, the YouTube thumbnail.",
+      "quote_before": "🎥 Video in production. It will appear here once it's live. / Chapter timestamps will be added once the video is live. / Video Script",
+      "quote_after": "[lite_youtube videoid=\"WSqcZf-r_SE\" ...] / Chapters: 0:00 ... 1:45 Full guide and next steps / Video Transcript"
+    }
+  ],
+  "operating_system_followups": [],
+  "summary": "F03 accepted: verified YouTube embed (WSqcZf-r_SE), SRT-checked Video Transcript, chapters. Live-page checks (canonical, dates, author, schema) wait for publish.",
+  "requires_human_review": true,
+  "recommendation_to_brian": "proceed_to_gpt_final_review"
+}

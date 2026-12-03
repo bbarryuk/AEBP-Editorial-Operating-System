@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "post_id": 10588,
+  "content_type": "cornerstone",
+  "responds_to": {
+    "review_file": "reviews/posts/10588/03-final-review.json",
+    "timestamp": "2026-12-03T02:02:46.165Z"
+  },
+  "repo": {
+    "commit": "e0888df",
+    "state": "dirty"
+  },
+  "reviewer": {
+    "name": "claude",
+    "identity": "Claude (Cowork thread, Opus)"
+  },
+  "timestamp": "2026-12-03T03:20:00Z",
+  "wordpress": {
+    "post_id": 10588,
+    "revision_id": null,
+    "modified_gmt": "2026-12-03T03:08:37Z",
+    "status": "draft",
+    "permalink": "https://dev.alleastbayproperties.com/?p=10588"
+  },
+  "dispositions": [
+    {
+      "finding_id": "10588-F03",
+      "disposition": "accepted",
+      "rationale": "The verified video now exists (Brian rendered it and supplied the SRT and thumbnail), so the production dependency is cleared and the fix can be applied as written. Rendered-page check is limited because both posts are drafts: the WordPress tool renders drafts without the theme, so canonical URLs, dates, author and theme-level schema can only be confirmed after publishing. Draft render of 10588 shows all expected headings and 13 links; Yoast fields read back correctly for both posts. The YouTube video is unlisted and was still processing at upload time, so the embed should be rechecked on the live pages.",
+      "change_applied": "Placeholder paragraph replaced with a native wp:shortcode block: [lite_youtube videoid=\"WSqcZf-r_SE\" title=\"Berkeley Security Deposit Interest 2026 Explained\"]. The ID was confirmed with youtube_get_video after upload (unlisted, embeddable, thumbnail set). The transcript was compared with the SRT (26 cues, 1:54): one drafted sentence was not spoken and was removed; every other paragraph matches the recording. Summary relabeled Video Transcript. The 'companion video is in production' line was replaced with the Prefer video? watch link to the video page (2-minute, UTM prefer-video). Homepage briefing meta set: _aebp_cb_video_id, _aebp_cb_video_title, _aebp_cb_leadin. Featured image changed to 10606 at Brian's request.",
+      "quote_before": "🎥 Video in production. It will appear here once it's live. / Video Script / ...divided by twelve. The interest year runs November first through October thirty-first. On a $3,000 deposit...",
+      "quote_after": "[lite_youtube videoid=\"WSqcZf-r_SE\" ...] / Video Transcript / ...divided by twelve. On a $3,000 deposit..."
+    }
+  ],
+  "operating_system_followups": [],
+  "summary": "F03 accepted: verified YouTube embed (WSqcZf-r_SE), SRT-checked Video Transcript, restored watch link and homepage meta. Live-page checks (canonical, dates, author, schema) wait for publish.",
+  "requires_human_review": true,
+  "recommendation_to_brian": "proceed_to_gpt_final_review"
+}
