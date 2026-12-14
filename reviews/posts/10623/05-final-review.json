@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0.0",
+  "post_id": 10623,
+  "title": "East Bay Landlord Year-End Checklist for 2027: What's Due in December, on January 1 and by March 1",
+  "content_type": "cornerstone",
+  "review_mode": "Pre-Publish Audit",
+  "docs_versions": {
+    "doc_01": "0.5",
+    "doc_02": "0.2",
+    "doc_03": "0.3",
+    "doc_07": "0.1",
+    "manifest": "monday-cornerstone-review.md 0.1"
+  },
+  "repo": {
+    "commit": "cf039ec9d8025d5f7fd4d5893af32bf31879d5f6",
+    "state": "clean"
+  },
+  "wordpress": {
+    "post_id": 10623,
+    "status": "draft",
+    "modified_gmt": "2026-12-14T04:09:36Z",
+    "permalink": "https://dev.alleastbayproperties.com/?p=10623"
+  },
+  "reviewer": {
+    "name": "chatgpt",
+    "identity": "Codex / GPT-6"
+  },
+  "timestamp": "2026-12-14T04:12:08.643Z",
+  "gates": [
+    {
+      "gate_id": "GATE-LEGAL-ACCURACY",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "GATE-LOCAL-ACCURACY",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "GATE-TECHNICAL-SEO",
+      "status": "FAIL",
+      "findings": [
+        {
+          "finding_id": "10623-F07",
+          "quote": "🎥 Video in production. It will appear here once it's published.",
+          "find_type": [
+            "B"
+          ],
+          "root_cause": "Seven production share targets verified. The blog still offers a video and includes its placeholder. No featured image or embed appears in the draft. Rendered canonical and schema checks still await production.",
+          "fix": "For a blog-first launch, remove the “Prefer video?” watch link and “Video in production” placeholder. Add the featured image and check the rendered canonical, schema and links. For a joint launch, replace the placeholder with the verified video and check the chapter and companion links.",
+          "future_prevention": "Verify production dependencies on the rendered pages before approving publication."
+        }
+      ]
+    },
+    {
+      "gate_id": "GATE-COMPLIANCE-RISK",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "GATE-ANECDOTE-INTEGRITY",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "CORNERSTONE-STRUCTURE",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "CORNERSTONE-AEBP-VOICE",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "CORNERSTONE-COMPANION-VIDEO",
+      "status": "PASS"
+    }
+  ],
+  "scores": [
+    {
+      "score_id": "SCORE-SEO",
+      "value": 89,
+      "threshold": 90,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Production share targets and article metadata verified.",
+      "whats_holding_back": "Rendered preview and media checks pending."
+    },
+    {
+      "score_id": "SCORE-GEO",
+      "value": 95,
+      "threshold": 95,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "Deadline summaries and spoken copy match the sourced eligibility.",
+      "whats_holding_back": "Copy review cleared."
+    },
+    {
+      "score_id": "SCORE-EEAT",
+      "value": 96,
+      "threshold": 95,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "Direct City sources and documented AEBP workflow.",
+      "whats_holding_back": "Copy review cleared."
+    },
+    {
+      "score_id": "SCORE-READABILITY",
+      "value": 93,
+      "threshold": 90,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "Updated leads and takeaways distinguish city-specific requirements.",
+      "whats_holding_back": "Copy review cleared."
+    },
+    {
+      "score_id": "SCORE-CONVERSION",
+      "value": 88,
+      "threshold": 85,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "The article and companion have a clear owner CTA.",
+      "whats_holding_back": "Video watch journey awaits the final player."
+    },
+    {
+      "score_id": "SCORE-OVERALL",
+      "value": 94,
+      "threshold": 95,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "All targeted copy revisions verified.",
+      "whats_holding_back": "Production gate remains open."
+    }
+  ],
+  "claim_provenance": [
+    {
+      "claim_id": "10623-C01",
+      "quote": "Every year we send all of our Oakland owners a RAP fee reminder, and most reply by asking us to pay it for them.",
+      "provenance": "documented",
+      "source": "knowledge/company/anecdote-log.md · 2026-12-13"
+    },
+    {
+      "claim_id": "10623-C02",
+      "quote": "For eligible units, we bill the tenant's share after confirming timely payment.",
+      "provenance": "documented",
+      "source": "knowledge/company/anecdote-log.md · 2026-12-13 and 2026-11-29"
+    },
+    {
+      "claim_id": "10623-C03",
+      "quote": "We took on a new client whose multi-unit Berkeley properties had never been registered with the Rent Board.",
+      "provenance": "documented",
+      "source": "knowledge/company/anecdote-log.md · 2026-08-26 Berkeley registration"
+    },
+    {
+      "claim_id": "10623-C04",
+      "quote": "A client who had just bought a Richmond rental got a letter directly from the City of Richmond",
+      "provenance": "documented",
+      "source": "knowledge/company/anecdote-log.md · 2026-08-26 Richmond letter and 2026-08-29 correction"
+    },
+    {
+      "claim_id": "10623-C05",
+      "quote": "Where AEBP handles deposits, it's a January rent-ledger credit",
+      "provenance": "documented",
+      "source": "knowledge/company/anecdote-log.md · 2026-08-26 Berkeley deposit interest and 2026-09-04 clarification"
+    },
+    {
+      "claim_id": "10623-C06",
+      "quote": "AEBP has managed East Bay rentals since 2005",
+      "provenance": "documented",
+      "source": "knowledge/company/overview.md; knowledge/company/anecdote-log.md · Company overview and jurisdiction-specific observations"
+    },
+    {
+      "claim_id": "10623-C07",
+      "quote": "Worked example (hypothetical 4-unit Oakland building, $137 per unit)",
+      "provenance": "hypothetical_example",
+      "source": null
+    }
+  ],
+  "strengths": [
+    "The March 1 Richmond rental-tax deadline is independently supported by RMC §7.04.300(C).",
+    "The adopted Oakland amount, worked example, registration guidance and seven production share targets are intact."
+  ],
+  "article_fixes": [
+    "For a blog-first launch, remove the “Prefer video?” watch link and “Video in production” placeholder. Add the featured image and check the rendered canonical, schema and links. For a joint launch, replace the placeholder with the verified video and check the chapter and companion links."
+  ],
+  "operating_system_improvements": [
+    {
+      "description": "Archive the verified City-hosted RAP Regulations §8.22.500(B) and Richmond §7.04.300(C) for the Thursday Tip and future calendars. Review the earlier December Week 1 title separately.",
+      "target_doc": "knowledge/sources/manifest.json",
+      "type_c_followup": true
+    }
+  ],
+  "recommendation": "hold_pending_fixes",
+  "notes": "Verified the revised AEBP-Dev WordPress draft against 04-revision-response.json and 03-final-review.json. WordPress local modification time 2026-12-13 20:09:36 matches the reported UTC time. All outstanding copy findings are closed. The article can launch ahead of the companion once the featured image is added, the watch link and production placeholder are removed, and the rendered launch checks pass. F02 Closed. The Berkeley lead gives the December payment or January credit and limits the rent-increase and relocation instructions to the relevant cases. F03 Closed. The owner example and shared script limit billing to eligible units after timely payment is confirmed. The shared script states $137 per covered unit. The WordPress source links to the verified City-hosted RAP Regulations. F05 Closed. Richmond’s March 1 date links to RMC §7.04.300(C). The earlier unsupported current-year rates remain absent. F06 Closed. The lead, city section and FAQ distinguish Richmond’s tax due date from Emeryville’s delinquency cutoff for existing landlords. The Emeryville termination requirement keeps the covered-unit and landlord-initiated qualifiers. F07 Production pending. Seven production share targets verified. The blog still offers a video and includes its placeholder. No featured image or embed appears in the draft."
+}

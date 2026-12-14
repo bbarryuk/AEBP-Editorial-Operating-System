@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0.0",
+  "post_id": 10624,
+  "title": "East Bay Landlord Year-End Deadlines Explained (Video)",
+  "content_type": "video",
+  "review_mode": "Pre-Publish Audit",
+  "docs_versions": {
+    "doc_01": "0.5",
+    "doc_02": "0.2",
+    "doc_03": "0.3",
+    "doc_07": "0.1",
+    "manifest": "video-review.md 0.1 (partial)"
+  },
+  "repo": {
+    "commit": "cf039ec9d8025d5f7fd4d5893af32bf31879d5f6",
+    "state": "clean"
+  },
+  "wordpress": {
+    "post_id": 10624,
+    "status": "draft",
+    "modified_gmt": "2026-12-14T04:09:37Z",
+    "permalink": "https://dev.alleastbayproperties.com/?post_type=video&p=10624"
+  },
+  "reviewer": {
+    "name": "chatgpt",
+    "identity": "Codex / GPT-6"
+  },
+  "timestamp": "2026-12-14T04:12:08.643Z",
+  "gates": [
+    {
+      "gate_id": "GATE-LEGAL-ACCURACY",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "GATE-LOCAL-ACCURACY",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "GATE-TECHNICAL-SEO",
+      "status": "FAIL",
+      "findings": [
+        {
+          "finding_id": "10624-F05",
+          "quote": "🎥 Video in production. It will appear here once it's published.",
+          "find_type": [
+            "B"
+          ],
+          "root_cause": "The WordPress excerpt is clean. The body still shows a production placeholder with a correctly labeled script. No player, video metadata or thumbnail is present. Final captions, chapters and rendered VideoObject could not be verified.",
+          "fix": "Replace “Video in production” with the verified video player. Check captions, chapters, thumbnail, rendered VideoObject and reciprocal links. Keep “Video Script” until the text is compared with the final recording. Use “Video Transcript” for the verified spoken text.",
+          "future_prevention": "Verify production dependencies on the rendered pages before approving publication."
+        }
+      ]
+    },
+    {
+      "gate_id": "GATE-COMPLIANCE-RISK",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "GATE-ANECDOTE-INTEGRITY",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "VIDEO-TRANSCRIPT-LITERAL",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "VIDEO-CONSISTENCY",
+      "status": "PASS"
+    }
+  ],
+  "scores": [
+    {
+      "score_id": "SCORE-SEO",
+      "value": 88,
+      "threshold": 90,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Clean excerpt, distinct metadata and descriptive headings.",
+      "whats_holding_back": "Rendered preview and media checks pending."
+    },
+    {
+      "score_id": "SCORE-GEO",
+      "value": 95,
+      "threshold": 95,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "Deadline summaries and spoken copy match the sourced eligibility.",
+      "whats_holding_back": "Copy review cleared."
+    },
+    {
+      "score_id": "SCORE-EEAT",
+      "value": 96,
+      "threshold": 95,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "Direct City sources and documented AEBP workflow.",
+      "whats_holding_back": "Copy review cleared."
+    },
+    {
+      "score_id": "SCORE-READABILITY",
+      "value": 93,
+      "threshold": 90,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "Updated leads and takeaways distinguish city-specific requirements.",
+      "whats_holding_back": "Copy review cleared."
+    },
+    {
+      "score_id": "SCORE-CONVERSION",
+      "value": 87,
+      "threshold": 85,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "The article and companion have a clear owner CTA.",
+      "whats_holding_back": "Video watch journey awaits the final player."
+    },
+    {
+      "score_id": "SCORE-OVERALL",
+      "value": 94,
+      "threshold": 95,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "All targeted copy revisions verified.",
+      "whats_holding_back": "Production gate remains open."
+    }
+  ],
+  "claim_provenance": [
+    {
+      "claim_id": "10624-C01",
+      "quote": "For eligible units, we bill the tenant's share after confirming timely payment.",
+      "provenance": "documented",
+      "source": "knowledge/company/anecdote-log.md · 2026-12-13 and 2026-11-29"
+    },
+    {
+      "claim_id": "10624-C02",
+      "quote": "If an owner pays it themselves, we wait for them to confirm it's paid before charging the tenant.",
+      "provenance": "documented",
+      "source": "knowledge/company/anecdote-log.md · 2026-12-13"
+    }
+  ],
+  "strengths": [
+    "The WordPress video script matches the blog script exactly after normalizing whitespace and block markup.",
+    "The page has three H2 headings, separate resources, and the correct script label for an unrecorded video."
+  ],
+  "article_fixes": [
+    "Replace “Video in production” with the verified video player. Check captions, chapters, thumbnail, rendered VideoObject and reciprocal links. Keep “Video Script” until the text is compared with the final recording. Use “Video Transcript” for the verified spoken text."
+  ],
+  "operating_system_improvements": [],
+  "recommendation": "hold_pending_fixes",
+  "notes": "Verified the revised AEBP-Dev WordPress draft against 04-revision-response.json and 03-final-review.json. WordPress local modification time 2026-12-13 20:09:37 matches the reported UTC time. All outstanding copy findings are closed. Keep the companion in draft until the rendered video and production checks are complete. F03 Closed. The script uses $137 per covered unit and limits the AEBP example to eligible units after timely payment is confirmed. The two scripts match after markup and whitespace normalization. F04 Closed. The takeaway and spoken copy apply the Emeryville tax cutoff to existing landlords and reserve the license requirement for landlord-initiated terminations of covered units. F05 Production pending. The WordPress excerpt is clean. The body still shows a production placeholder with a correctly labeled script. No player, video metadata or thumbnail is present."
+}
