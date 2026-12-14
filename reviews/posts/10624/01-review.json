@@ -1,0 +1,209 @@
+{
+  "schema_version": "1.0.0",
+  "post_id": 10624,
+  "title": "East Bay Landlord Year-End Deadlines Explained (Video)",
+  "content_type": "video",
+  "review_mode": "Pre-Publish Audit",
+  "docs_versions": {
+    "doc_01": "0.5",
+    "doc_02": "0.2",
+    "doc_03": "0.3",
+    "doc_07": "0.1",
+    "manifest": "video-review.md 0.1 (partial)"
+  },
+  "repo": {
+    "commit": "1514e0d6148663132690be1f90d8332bc84eff77",
+    "state": "clean"
+  },
+  "wordpress": {
+    "post_id": 10624,
+    "status": "draft",
+    "modified_gmt": null,
+    "permalink": "https://dev.alleastbayproperties.com/?post_type=video&p=10624"
+  },
+  "reviewer": {
+    "name": "chatgpt",
+    "identity": "Codex / GPT-6"
+  },
+  "timestamp": "2026-12-14T02:54:17.463Z",
+  "gates": [
+    {
+      "gate_id": "GATE-LEGAL-ACCURACY",
+      "status": "FAIL",
+      "findings": [
+        {
+          "finding_id": "10624-F01",
+          "quote": "If you need staff help, get it done this week or next. Security deposit interest for 2026 is due by January thirty-first.",
+          "find_type": [
+            "A",
+            "B"
+          ],
+          "root_cause": "The relative instruction runs into Berkeley’s closure week. The takeaways and script also conflate the payment requirement and the Regulation 704 penalty cutoff. https://rentboard.berkeleyca.gov/elected-rent-board/news/rent-board-holiday-office-closure-2026-2027 https://rentboard.berkeleyca.gov/elected-rent-board/news/2027-aga-published-and-2026-security-deposit-interest-payment",
+          "fix": "“If you need staff help, contact the Rent Board before December 21. For units fully or partially covered by Berkeley’s Rent Ordinance, pay 2026 deposit interest at 0.6% by the end of December or credit it against January rent. If it remains unpaid after January 31, the tenant may deduct 10% of the deposit from a rent payment during 2027.” In takeaways use “Berkeley deposit interest: Pay by year-end or credit January rent. January 31 is the penalty cutoff.” Add the Rent Board’s November 4 notice to Laws & Resources.",
+          "future_prevention": "Use fixed dates in recorded scripts and mirror the corrected script in 10623."
+        },
+        {
+          "finding_id": "10624-F02",
+          "quote": "And starting January first, the AGA is two and a half percent and the relocation payment is twenty thousand, one hundred fifty-one dollars.",
+          "find_type": [
+            "A",
+            "B"
+          ],
+          "root_cause": "The script omits the AGA eligibility cutoff and the types of termination triggering the quoted relocation payment. https://rentboard.berkeleyca.gov/elected-rent-board/news/2027-aga-published-and-2026-security-deposit-interest-payment https://rentboard.berkeleyca.gov/elected-rent-board/news/2027-adjustments-relocation-assistance-payments",
+          "fix": "“Starting January 1, 2027, eligible Berkeley landlords may apply the 2.5% AGA to fully covered tenancies that began before January 1, 2026, with proper written notice. The standard owner move-in and Ellis Act relocation payment rises to $20,151 on January 1, with another $6,717 for qualifying households.” Link the Rent Board relocation notice and mirror the corrected script in 10623.",
+          "future_prevention": "Read eligibility and scope aloud with the numbers."
+        },
+        {
+          "finding_id": "10624-F03",
+          "quote": "Pay on time and you can pass half to the tenant. Pay late and you can't.",
+          "find_type": [
+            "A",
+            "B"
+          ],
+          "root_cause": "The page implies an automatic pass-through without the unit and billing qualifiers and uses inconsistent wording for the delinquency date. https://www.oaklandca.gov/files/assets/city/v/2/finance/documents/financial-reporting/master-fee-schedules/fiscal-year-2026-27-adopted-mfs.pdf#page=77 https://gocodebook.com/library/us/ca/oakland/title-8-health-and-safety/chapter-8.22-residential-rent-adjustments-and-evictions-5/article-iv-rent-program-service-fee https://cao-94612.s3.us-west-2.amazonaws.com/documents/Oakland-Rent-Adjustments-Regulations-w-Rent-Registry-Regulations-12.5.2023.PDF#page=39",
+          "fix": "“Oakland’s RAP fee is due January 1. It is $137 per covered unit under the adopted FY 2026–27 schedule. March 1 is the delinquency cutoff. For RAP-covered units, owners who pay on time may collect half from the tenant during the fiscal year in which the fee is due. Most of our Oakland owners ask us to pay the fee. When owners pay it themselves, we confirm payment before billing an eligible tenant share.” In takeaways use “For RAP-covered units, Oakland’s 50% pass-through depends on timely payment.” Link the adopted fee schedule and OMC §8.22.500.",
+          "future_prevention": "Mirror the script in 10623 and verify the current regulations before describing the billing procedure."
+        }
+      ]
+    },
+    {
+      "gate_id": "GATE-LOCAL-ACCURACY",
+      "status": "FAIL",
+      "findings": [
+        {
+          "finding_id": "10624-F04",
+          "quote": "In Emeryville, a valid license is also required before you can end a tenancy.",
+          "find_type": [
+            "A",
+            "B"
+          ],
+          "root_cause": "The ordinance governs landlord-initiated termination for covered units and the March 1 delinquency rule is for existing annually taxed businesses. Direct city sources are missing from the page. https://ci.richmond.ca.us/DocumentCenter/View/75550/Rental-Property-Fee-Summary-English-FY-2025-2026#page=1 https://ecode360.com/46990009 https://ecode360.com/46994531",
+          "fix": "“Richmond rental owners should check their annual business license tax renewal by March 1. In Emeryville, annual business tax for existing landlords becomes delinquent if unpaid after March 1. A valid residential landlord business license is required for landlord-initiated termination of a tenancy in a unit covered by Emeryville’s landlord-tenant ordinance.” Match the takeaways to this scope, cite the Richmond City guidance and Emeryville code, and mirror the script in 10623.",
+          "future_prevention": "Check covered-unit and existing-business qualifiers wherever the claims appear."
+        }
+      ]
+    },
+    {
+      "gate_id": "GATE-TECHNICAL-SEO",
+      "status": "FAIL",
+      "findings": [
+        {
+          "finding_id": "10624-F05",
+          "quote": "🎥 Video in production. It will appear here once it's published.",
+          "find_type": [
+            "A"
+          ],
+          "root_cause": "The draft advertises playback without a player or video metadata. The article link also promises a printable checklist, and the main body sections use H4.",
+          "fix": "Replace the placeholder with the final player and verify rendered VideoObject, thumbnail, captions and reciprocal production links. Use “the full deadline table, a worked RAP fee example and a year-end checklist.” Use H2 for the main sections if the template supplies the H1. Keep “Video Script” during production and switch to “Video Transcript” after checking the text against the recording.",
+          "future_prevention": "Check the finished video and page together before launch."
+        }
+      ]
+    },
+    {
+      "gate_id": "GATE-COMPLIANCE-RISK",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "GATE-ANECDOTE-INTEGRITY",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "VIDEO-TRANSCRIPT-LITERAL",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "VIDEO-CONSISTENCY",
+      "status": "PASS"
+    }
+  ],
+  "scores": [
+    {
+      "score_id": "SCORE-SEO",
+      "value": 87,
+      "threshold": 90,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Focused title and video template",
+      "whats_holding_back": "Player, schema and heading hierarchy"
+    },
+    {
+      "score_id": "SCORE-GEO",
+      "value": 88,
+      "threshold": 95,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Takeaways and readable script",
+      "whats_holding_back": "Missing timing and scope"
+    },
+    {
+      "score_id": "SCORE-EEAT",
+      "value": 89,
+      "threshold": 95,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Documented workflow",
+      "whats_holding_back": "Missing official citations"
+    },
+    {
+      "score_id": "SCORE-READABILITY",
+      "value": 90,
+      "threshold": 90,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "Concise city sequence",
+      "whats_holding_back": "Relative dates and compressed eligibility"
+    },
+    {
+      "score_id": "SCORE-CONVERSION",
+      "value": 86,
+      "threshold": 85,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "Guide and owner CTA",
+      "whats_holding_back": "Unfinished player and conditional checklist promise"
+    },
+    {
+      "score_id": "SCORE-OVERALL",
+      "value": 87,
+      "threshold": 95,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Matches the article",
+      "whats_holding_back": "Shared legal errors and unfinished playback"
+    }
+  ],
+  "claim_provenance": [
+    {
+      "claim_id": "10624-C01",
+      "quote": "Most owners ask us to pay it, and then half goes on the tenant's ledger.",
+      "provenance": "documented",
+      "source": "knowledge/company/anecdote-log.md · 2026-12-13 and 2026-11-29"
+    },
+    {
+      "claim_id": "10624-C02",
+      "quote": "If an owner pays it themselves, we wait for them to confirm it's paid before charging the tenant.",
+      "provenance": "documented",
+      "source": "knowledge/company/anecdote-log.md · 2026-12-13"
+    }
+  ],
+  "strengths": [
+    "The two WordPress scripts match, and the Video Script label is accurate during production.",
+    "The owner workflow is documented. The page links to the guide and a live owner CTA."
+  ],
+  "article_fixes": [
+    "10624-F01 · “If you need staff help, contact the Rent Board before December 21. For units fully or partially covered by Berkeley’s Rent Ordinance, pay 2026 deposit interest at 0.6% by the end of December or credit it against January rent. If it remains unpaid after January 31, the tenant may deduct 10% of the deposit from a rent payment during 2027.” In takeaways use “Berkeley deposit interest: Pay by year-end or credit January rent. January 31 is the penalty cutoff.” Add the Rent Board’s November 4 notice to Laws & Resources.",
+    "10624-F02 · “Starting January 1, 2027, eligible Berkeley landlords may apply the 2.5% AGA to fully covered tenancies that began before January 1, 2026, with proper written notice. The standard owner move-in and Ellis Act relocation payment rises to $20,151 on January 1, with another $6,717 for qualifying households.” Link the Rent Board relocation notice and mirror the corrected script in 10623.",
+    "10624-F03 · “Oakland’s RAP fee is due January 1. It is $137 per covered unit under the adopted FY 2026–27 schedule. March 1 is the delinquency cutoff. For RAP-covered units, owners who pay on time may collect half from the tenant during the fiscal year in which the fee is due. Most of our Oakland owners ask us to pay the fee. When owners pay it themselves, we confirm payment before billing an eligible tenant share.” In takeaways use “For RAP-covered units, Oakland’s 50% pass-through depends on timely payment.” Link the adopted fee schedule and OMC §8.22.500.",
+    "10624-F04 · “Richmond rental owners should check their annual business license tax renewal by March 1. In Emeryville, annual business tax for existing landlords becomes delinquent if unpaid after March 1. A valid residential landlord business license is required for landlord-initiated termination of a tenancy in a unit covered by Emeryville’s landlord-tenant ordinance.” Match the takeaways to this scope, cite the Richmond City guidance and Emeryville code, and mirror the script in 10623.",
+    "10624-F05 · Replace the placeholder with the final player and verify rendered VideoObject, thumbnail, captions and reciprocal production links. Use “the full deadline table, a worked RAP fee example and a year-end checklist.” Use H2 for the main sections if the template supplies the H1. Keep “Video Script” during production and switch to “Video Transcript” after checking the text against the recording."
+  ],
+  "operating_system_improvements": [
+    {
+      "description": "Keep one reviewed script for both placements and compare the final recording before relabeling it as a transcript.",
+      "target_doc": "reviews/video-review.md",
+      "type_c_followup": false
+    }
+  ],
+  "recommendation": "hold_pending_fixes",
+  "notes": "December 13 Pacific. Reviewed the AEBP-Dev WordPress draft directly against repo 1514e0d and the December Week 2 package. Snapshot modified at 18:43:16 on December 13 in site time. Final rendering and playback await launch."
+}
