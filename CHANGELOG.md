@@ -4,6 +4,14 @@ All notable changes to the AEBP Editorial Operating System are recorded here. Ve
 
 ## [Unreleased]
 
+### Added — Oakland RAP fee file with confirmed FY 2026-27 amount, 2026-12-13
+
+Building the Dec 14, 2026 cornerstone (dev post 10623), the City's RAP pages only gave "$137 as of 7/1/2025" with no fiscal year, and the FY 2026-27 Master Fee Schedule couldn't be opened from the drafting session. Brian supplied the schedule and asked for the confirmed fees to be recorded for future reference.
+
+- **Added `knowledge/laws/oakland-rap-fee.md`:** FY 2026-27 Rent Program Service Fee $137.00/unit (unchanged from FY 2025-26), late tiers +10% / +25% / +50% plus 1% monthly interest, Ellis Act application fee $262.50/unit, and the OMC 8.22.500 rules (due Jan 1, delinquent March 1, 50% pass-through only if paid before delinquency, no pass-through of penalties, pass-through is not a rent increase per 8.22.070 G). `next_review` 2027-07-01.
+- **Added source snapshot** `knowledge/sources/local/oakland/oakland-mfs-fy2026-27-rent-adjustment.txt` (p. N-1 excerpt, both extracted columns verbatim plus a labeled reconstructed pairing); `manifest.json` and `README.md` updated.
+- **`knowledge/company/anecdote-log.md`:** new 2026-12-13 entry refining the 2026-11-29 RAP claim. AEBP sends all owners an annual reminder, most ask AEBP to pay, and for owner-paid fees the tenant half is charged only after the owner confirms payment.
+
 ### Added — Three more chaptered bills in `knowledge/sources/state/bills/`, 2026-11-02
 
 Brian saved the chaptered texts of SB 1365, SB 610 and AB 1414 to the OneDrive `bill-texts` folder to verify three new rental-law pages (dev posts 10291, 10292, 10293), and asked for them in the repo alongside the 2026-10-30 set.

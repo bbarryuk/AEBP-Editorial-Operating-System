@@ -225,3 +225,22 @@ Any future post, video script, or social copy reusing this same observation (rat
 - Claim 3: the city's RAP fee page says only owners who pay on time may pass half through. Before publishing, verify the timing and notice rules for the tenant charge from the RAP ordinance/regulations. Don't say AEBP bills the tenant half for owners who pay late.
 
 **Used in:** planned Dec 3, 2026 Thursday Tip (claim 1) and Dec 17, 2026 Thursday Tip / Dec 14 cornerstone (claims 2 and 3). See the December 2026 content angle plan in Brian's OneDrive 12-December folder.
+
+### 2026-12-13 — Oakland RAP fee: owner-paid fees and the tenant half (Dec 14 cornerstone, post 10623)
+
+**Source:** Brian, directly, in the session building the Dec 14, 2026 cornerstone (2026-12-13), answering whether AEBP checks that an owner paid the RAP fee on time before charging the tenant half.
+
+**Claims (company policy / practice), refining 2026-11-29 claim 3:**
+1. AEBP sends all owners an annual reminder about the RAP fee.
+2. Most owners respond by asking AEBP to pay it for them, so few owners pay it themselves.
+3. For owners who pay it themselves, AEBP charges 50% to the tenant ledger only after the owner confirms the fee has been paid. The tenant is not charged automatically for those owners.
+
+**Confirmed by:** Brian, 2026-12-13.
+
+**Reuse limits:**
+- "Most" and "not that many": don't give a count or share.
+- Brian said "confirmed they have paid it." Don't say AEBP verifies the payment date with the City or checks receipts; say the owner confirms payment.
+- Legal point to pair it with: OMC 8.22.500 G allows the pass-through only if the fee is paid before it's delinquent (March 1). See `knowledge/laws/oakland-rap-fee.md`.
+
+**Used in:** Dev post 10623 and video page 10624 (Dec 14, 2026 cornerstone). Planned: Dec 17, 2026 Thursday Tip.
+

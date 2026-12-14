@@ -104,6 +104,7 @@ Brian supplied official-page text for Civil Code §1941.7 and Health & Safety Co
 
 | File | Title | Level | Version | Saved | URL |
 |---|---|---|---|---|---|
+| `local/oakland/oakland-mfs-fy2026-27-rent-adjustment.txt` | Oakland Master Fee Schedule FY 2026-27 — Residential Rent Adjustment (p. N-1): RAP fee $137/unit, late tiers, Ellis Act fee | 2 | FY 2026-27 Adopted, effective 2026-07-01 | 2026-12-13 | [link](https://www.oaklandca.gov/Government/Finance-Budget/Financial-Reporting/City-of-Oakland-Master-Fee-Schedules) |
 | `local/oakland/omc-5.04-business-tax.txt` | OMC Ch. 5.04 — Business taxes (incl. residential rental tax) | 2 | Saved 2026-10-06; Municode version date not recorded | 2026-10-06 | [link](https://library.municode.com/ca/oakland/codes/code_of_ordinances) (to confirm) |
 | `local/oakland/omc-8.22-art1-rent-adjustment.txt` | OMC 8.22 Art. I — Residential Rent Adjustment Program | 2 | Municode version dated 2026-07-13 (per original filename) | 2026-09-26 | [link](https://library.municode.com/ca/oakland/codes/code_of_ordinances) (to confirm) |
 | `local/oakland/omc-8.22-art2-just-cause.txt` | OMC 8.22 Art. II — Just Cause for Eviction (Measure EE) | 2 | Municode version dated 2026-07-13 (per original filename) | 2026-09-26 | [link](https://library.municode.com/ca/oakland/codes/code_of_ordinances) (to confirm) |

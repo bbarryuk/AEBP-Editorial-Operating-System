@@ -824,5 +824,19 @@
     "src": "HSC-17920_3.txt",
     "notes": "Supplied by Brian 2026-11-20 after automated leginfo access returned 403 (reviews 10515/10516). Cited in post 10515.",
     "ocr": false
+  },
+  {
+    "dest": "local/oakland/oakland-mfs-fy2026-27-rent-adjustment.txt",
+    "title": "City of Oakland Master Fee Schedule FY 2026-27 — Residential Rent Adjustment (p. N-1)",
+    "jurisdiction": "Oakland",
+    "type": "Adopted fee schedule",
+    "evd_level": 2,
+    "url": "https://www.oaklandca.gov/files/assets/city/v/2/finance/documents/financial-reporting/master-fee-schedules/fiscal-year-2026-27-adopted-mfs.pdf",
+    "url_status": "confirmed",
+    "version": "FY 2026-27 Adopted, effective July 1, 2026",
+    "saved": "2026-12-13",
+    "src": "fiscal-year-2026-27-adopted-mfs.pdf (text extraction supplied by Brian)",
+    "notes": "Excerpt of p. N-1 only. RAP fee $137.00/unit; late tiers +10/25/50%; Ellis Act application $262.50/unit. Re-save when FY 2027-28 is adopted.",
+    "ocr": false
   }
 ]

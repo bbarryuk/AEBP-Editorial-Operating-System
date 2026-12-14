@@ -1,0 +1,49 @@
+=== AEBP SOURCE SNAPSHOT — NOT THE LIVE LAW ===
+Title: City of Oakland Master Fee Schedule FY 2026-27 — Housing & Community Development, Residential Rent Adjustment (p. N-1)
+Jurisdiction: Oakland
+Source type: Adopted local fee schedule (EVD-SOURCE-HIERARCHY level 2; sets the fee amount OMC 8.22.500 C delegates to the Master Fee Schedule)
+Official URL: https://www.oaklandca.gov/files/assets/city/v/2/finance/documents/financial-reporting/master-fee-schedules/fiscal-year-2026-27-adopted-mfs.pdf  (listed on https://www.oaklandca.gov/Government/Finance-Budget/Financial-Reporting/City-of-Oakland-Master-Fee-Schedules)
+Version: FY 2026-27 Adopted, "Effective July 1, 2026"
+Saved: 2026-12-13 (Brian uploaded the full schedule as text; excerpt only)   Added to repo: 2026-12-13
+Original file: fiscal-year-2026-27-adopted-mfs.pdf (text extraction)
+Notes: The text extraction prints the fee-description column and the amount column as separate blocks. Both blocks for page N-1 (Residential Rent Adjustment only) are reproduced verbatim below, then a pairing table reconstructed from their A/B/C numbering. The pairing is AEBP's reading; quote the verbatim blocks, not the table.
+Rule: draft and review from this copy; verify against the official URL before publishing (EVD-SOURCE-SNAPSHOTS in docs/02). Re-save when the FY 2027-28 schedule is adopted (typically effective July 1).
+=== BEGIN VERBATIM TEXT ===
+--- Description column (p. N-1, Residential Rent Adjustment) ---
+RESIDENTIAL RENT ADJUSTMENT
+SALES OF MATERIALS
+Copies
+Tapes
+Compact Disc
+RENT PROGRAM SERVICE FEE
+Annual Service Fee per Unit (Fees are due January 1 and delinquent March 1)
+If paid within 60 days late, add 25%
+If paid after 60 days late, add 50%. In addition, add simple interest of 1% of the 
+balance owed (Fee + late charges) per month or fraction of a month late
+ELLIS ACT FEE
+Application fee to withdraw rental unit from rental market
+N - 1
+
+--- Amount column (p. N-1, Residential Rent Adjustment rows) ---
+A.
+1 0.06 Page
+2 5.00 Each
+3 11.00 Each
+B.
+1 137.00 Unit
+2 137.00 + 10% Unit
+3 137.00 + 25% Unit
+4 137.00 + 50% Unit
+C.
+1 262.50 Unit
+HOUSING & COMMUNITY
+=== END VERBATIM TEXT ===
+
+--- Reconstructed pairing (AEBP reading, not verbatim) ---
+A. Sales of materials: 1 Copies $0.06/page; 2 Tapes $5.00 each; 3 Compact Disc $11.00 each
+B. Rent Program Service Fee (due January 1, delinquent March 1):
+   1 Annual Service Fee: $137.00 per unit
+   2 Paid within 30 days late: $137.00 + 10% per unit   (the 10% description line prints under Housing Development Services in the extraction: "If Paid within 30 days late, add 10% late fee")
+   3 Paid within 60 days late: $137.00 + 25% per unit
+   4 Paid after 60 days late: $137.00 + 50% per unit, plus simple interest of 1% per month on fee + late charges
+C. Ellis Act Fee: 1 Application fee to withdraw rental unit from rental market: $262.50 per unit
