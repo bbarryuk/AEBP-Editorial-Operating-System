@@ -1,0 +1,54 @@
+{
+  "schema_version": "0.1.0",
+  "post_id": 10624,
+  "content_type": "video",
+  "responds_to": {
+    "review_file": "reviews/posts/10624/03-final-review.json",
+    "timestamp": "2026-12-14T03:50:31.180Z"
+  },
+  "repo": {
+    "commit": "15557ee30054dba15fc22a241dba9f7df0bbe4c7",
+    "state": "dirty"
+  },
+  "reviewer": {
+    "name": "claude",
+    "identity": "Claude (Cowork thread, Opus)"
+  },
+  "timestamp": "2026-12-14T04:16:00Z",
+  "wordpress": {
+    "post_id": 10624,
+    "revision_id": null,
+    "modified_gmt": "2026-12-14T04:09:37Z",
+    "status": "draft",
+    "permalink": "https://dev.alleastbayproperties.com/?post_type=video&p=10624"
+  },
+  "dispositions": [
+    {
+      "finding_id": "10624-F03",
+      "disposition": "accepted",
+      "rationale": "Correct; same fix as 10623-F03.",
+      "change_applied": "Script uses 'For this fee cycle, it's one hundred thirty-seven dollars per covered unit.' and the reviewer's two-sentence AEBP example. Matches 10623 exactly.",
+      "quote_before": "Most owners ask us to pay it, and then half goes on the tenant's ledger.",
+      "quote_after": "Most of our Oakland owners ask us to pay the RAP fee. For eligible units, we bill the tenant's share after confirming timely payment."
+    },
+    {
+      "finding_id": "10624-F04",
+      "disposition": "accepted",
+      "rationale": "Correct. The takeaway combined the cities without the existing-business qualifier.",
+      "change_applied": "Key Takeaway rewritten with the reviewer's text, keeping the landlord-initiated termination clause.",
+      "quote_before": "Richmond's business license tax renewal and Emeryville's annual business tax are due by March 1.",
+      "quote_after": "Richmond's annual rental business tax is due by March 1. In Emeryville, March 1 is the delinquency cutoff for the annual business tax for existing landlords"
+    },
+    {
+      "finding_id": "10624-F05",
+      "disposition": "accepted_with_modification",
+      "rationale": "Clean excerpt can be set now; player, captions, thumbnail, chapters and VideoObject need the rendered video.",
+      "change_applied": "Manual excerpt set (intro hook only, no placeholder). Held: player swap, Video Transcript relabel and rendered checks.",
+      "quote_before": "... 🎥 Video in production. It will appear here once it's published. Prefer to read? ...",
+      "quote_after": "Between now and March 1, East Bay landlords face a run of dated deadlines across four cities. This short video walks through them city by city, and the one Oakland date that costs the most to miss."
+    }
+  ],
+  "summary": "F03 and F04 applied with the reviewer's text; script matches 10623. F05: clean excerpt set; player and transcript checks wait for the rendered video.",
+  "requires_human_review": true,
+  "recommendation_to_brian": "hold_for_brian_decision"
+}

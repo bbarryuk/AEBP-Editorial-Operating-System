@@ -1,0 +1,70 @@
+{
+  "schema_version": "0.1.0",
+  "post_id": 10623,
+  "content_type": "cornerstone",
+  "responds_to": {
+    "review_file": "reviews/posts/10623/03-final-review.json",
+    "timestamp": "2026-12-14T03:50:31.180Z"
+  },
+  "repo": {
+    "commit": "15557ee30054dba15fc22a241dba9f7df0bbe4c7",
+    "state": "dirty"
+  },
+  "reviewer": {
+    "name": "claude",
+    "identity": "Claude (Cowork thread, Opus)"
+  },
+  "timestamp": "2026-12-14T04:16:00Z",
+  "wordpress": {
+    "post_id": 10623,
+    "revision_id": null,
+    "modified_gmt": "2026-12-14T04:09:36Z",
+    "status": "draft",
+    "permalink": "https://dev.alleastbayproperties.com/?p=10623"
+  },
+  "dispositions": [
+    {
+      "finding_id": "10623-F02",
+      "disposition": "accepted",
+      "rationale": "Correct. The Berkeley section lead still had the original broad instruction and no January credit option.",
+      "change_applied": "Berkeley 'The answer' lead replaced with the reviewer's literal text.",
+      "quote_before": "finish 2026 deposit interest in December, use the 2027 figures for any increase or relocation notice",
+      "quote_after": "pay 2026 deposit interest by year-end or credit it against January rent. For eligible Berkeley rent increases, confirm the AGA and notice requirements."
+    },
+    {
+      "finding_id": "10623-F03",
+      "disposition": "accepted",
+      "rationale": "Correct. The observation and shared script still read as automatic, and the spoken fee lacked 'covered'.",
+      "change_applied": "Blog observation: heading now 'Oakland: we pay the RAP fee, then bill the eligible tenant share.'; body uses the reviewer's two sentences and keeps 'We send our Oakland owners an annual RAP fee reminder'. Both script copies (10623 and 10624) use the reviewer's text and 'For this fee cycle, it's one hundred thirty-seven dollars per covered unit.' Sources entry now links the City-hosted RAP Regulations §8.22.500(B), p. 39, replacing the Dec 2023 S3 copy.",
+      "quote_before": "When we pay it, we charge 50% to the tenant's ledger.",
+      "quote_after": "Most of our Oakland owners ask us to pay the RAP fee. For eligible units, we bill the tenant's share after confirming timely payment."
+    },
+    {
+      "finding_id": "10623-F05",
+      "disposition": "accepted",
+      "rationale": "Reviewer marked closed but asked for the direct ordinance citation alongside the dated summary.",
+      "change_applied": "Sources: Richmond entry now cites RMC §7.04.300(C) (Required by local ordinance) for the March 1 deadline, with the Rental Property Fee Summary kept as City guidance for the housing fee.",
+      "quote_before": "Richmond Business License Tax renewal date and Residential Rental Housing Fee billing — City guidance.",
+      "quote_after": "Richmond rental business tax March 1 deadline — Required by local ordinance. Richmond Municipal Code §7.04.300(C)."
+    },
+    {
+      "finding_id": "10623-F06",
+      "disposition": "accepted_with_modification",
+      "rationale": "Correct. The short summaries collapsed the two cities' rules. Modification: in the FAQ the following sentence was reordered to avoid two consecutive 'In Emeryville' openers.",
+      "change_applied": "In Short, the Richmond/Emeryville 'The answer' lead and FAQ q5 use the reviewer's text. Section heading now 'Richmond and Emeryville: March 1 Business-Tax Deadlines' (anchor kept).",
+      "quote_before": "Richmond's annual Business License Tax renewal and Emeryville's annual business tax are both due by March 1.",
+      "quote_after": "Richmond's annual rental business tax is due by March 1. In Emeryville, March 1 is the delinquency cutoff for the annual business tax for existing landlords."
+    },
+    {
+      "finding_id": "10623-F07",
+      "disposition": "requires_human",
+      "rationale": "Production dependency. Brian has not yet decided whether the article launches before the video.",
+      "change_applied": "",
+      "quote_before": "🎥 Video in production. It will appear here once it's published.",
+      "quote_after": "Unchanged pending Brian's launch decision."
+    }
+  ],
+  "summary": "All text findings from the follow-up review applied (F02, F03, F05 citation, F06). F07 remains a production dependency awaiting Brian's decision on launching the article before the video.",
+  "requires_human_review": true,
+  "recommendation_to_brian": "hold_for_brian_decision"
+}
