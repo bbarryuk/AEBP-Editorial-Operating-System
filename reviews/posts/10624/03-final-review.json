@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "post_id": 10624,
+  "title": "East Bay Landlord Year-End Deadlines Explained (Video)",
+  "content_type": "video",
+  "review_mode": "Pre-Publish Audit",
+  "docs_versions": {
+    "doc_01": "0.5",
+    "doc_02": "0.2",
+    "doc_03": "0.3",
+    "doc_07": "0.1",
+    "manifest": "video-review.md 0.1 (partial)"
+  },
+  "repo": {
+    "commit": "cf7dbcaf28d82c4b360f1aaa0801f30d2501a934",
+    "state": "clean"
+  },
+  "wordpress": {
+    "post_id": 10624,
+    "status": "draft",
+    "modified_gmt": "2026-12-14T03:27:37Z",
+    "permalink": "https://dev.alleastbayproperties.com/?post_type=video&p=10624"
+  },
+  "reviewer": {
+    "name": "chatgpt",
+    "identity": "Codex / GPT-6"
+  },
+  "timestamp": "2026-12-14T03:50:31.180Z",
+  "gates": [
+    {
+      "gate_id": "GATE-LEGAL-ACCURACY",
+      "status": "FAIL",
+      "findings": [
+        {
+          "finding_id": "10624-F03",
+          "quote": "Most owners ask us to pay it, and then half goes on the tenant's ledger.",
+          "find_type": [
+            "A"
+          ],
+          "root_cause": "The regulation is verified directly against the City-hosted version. The text and takeaways distinguish eligible, timely pass-through elsewhere, but the service example in the shared script and the blog observation still read as automatic. The fee sentence in the shared script still says “a unit” without the “covered” qualifier. https://www.oaklandca.gov/files/assets/city/v/1/housing-comm-dev/documents/rap/ordinance/oakland-rent-adjustments-regulations-w-rent-registry-regulations-3.28.2024_2024-03-28-185402_eaxp.pdf#page=39",
+          "fix": "Use “Most of our Oakland owners ask us to pay the RAP fee. For eligible units, we bill the tenant’s share after confirming timely payment.” in both script copies and the blog observation. Keep “We send our Oakland owners an annual RAP fee reminder” in the blog. In both scripts use “For this fee cycle, it’s one hundred thirty-seven dollars per covered unit.” In the blog Sources entry link the verified City-hosted regulation to §8.22.500(B), p. 39.",
+          "future_prevention": "Use the same eligibility wording in owner examples, the table and the recording."
+        }
+      ]
+    },
+    {
+      "gate_id": "GATE-LOCAL-ACCURACY",
+      "status": "FAIL",
+      "findings": [
+        {
+          "finding_id": "10624-F04",
+          "quote": "Richmond's business license tax renewal and Emeryville's annual business tax are due by March 1.",
+          "find_type": [
+            "A"
+          ],
+          "root_cause": "The detailed Emeryville copy now limits the March 1 tax cutoff to existing businesses, and the landlord-initiated termination qualifier is in place. The short summaries still collapse the cities' rules into one line. Emeryville separately addresses new businesses in §3-1.116(a)(2). https://ecode360.com/46990009 https://www.richmondca.gov/DocumentCenter/View/54680/City-of-Richmond-Gross-Receipts-Tax-Ordinance---UPDATED-8-13-2022-PDF#page=22",
+          "fix": "Use “Richmond’s annual rental business tax is due by March 1. In Emeryville, March 1 is the delinquency cutoff for the annual business tax for existing landlords.” in Key Takeaways. The corresponding Emeryville sentence in the script already carries the qualifier.",
+          "future_prevention": "Keep existing-business renewal, initial licensing and the termination condition distinct."
+        }
+      ]
+    },
+    {
+      "gate_id": "GATE-TECHNICAL-SEO",
+      "status": "FAIL",
+      "findings": [
+        {
+          "finding_id": "10624-F05",
+          "quote": "🎥 Video in production. It will appear here once it's published.",
+          "find_type": [
+            "B"
+          ],
+          "root_cause": "All three main sections are H2, the checklist wording is fixed, and the Video Script label matches the draft stage. The revised script matches the blog copy exactly. No player or video metadata is present, and the draft excerpt includes the placeholder.",
+          "fix": "Replace the production placeholder with the verified player. Set a clean excerpt, verify thumbnail, captions, chapters, rendered VideoObject and reciprocal links. Use “Video Transcript” after comparing the copy with the final recording.",
+          "future_prevention": "Verify production dependencies on the rendered pages before approving publication."
+        }
+      ]
+    },
+    {
+      "gate_id": "GATE-COMPLIANCE-RISK",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "GATE-ANECDOTE-INTEGRITY",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "VIDEO-TRANSCRIPT-LITERAL",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "VIDEO-CONSISTENCY",
+      "status": "PASS"
+    }
+  ],
+  "scores": [
+    {
+      "score_id": "SCORE-SEO",
+      "value": 88,
+      "threshold": 90,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Metadata and corrected links",
+      "whats_holding_back": "Final media and rendered checks pending"
+    },
+    {
+      "score_id": "SCORE-GEO",
+      "value": 94,
+      "threshold": 95,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Correct dates and sourced eligibility in main sections",
+      "whats_holding_back": "Inconsistent eligibility wording in short summaries"
+    },
+    {
+      "score_id": "SCORE-EEAT",
+      "value": 95,
+      "threshold": 95,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "Official City regulation, Rent Board and Municipal Code sources",
+      "whats_holding_back": "No remaining primary-source gap on the verified RAP mechanics"
+    },
+    {
+      "score_id": "SCORE-READABILITY",
+      "value": 91,
+      "threshold": 90,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "Direct deadlines and city-specific guidance",
+      "whats_holding_back": "A few summaries omit key qualifiers"
+    },
+    {
+      "score_id": "SCORE-CONVERSION",
+      "value": 86,
+      "threshold": 85,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "Clear route to the owner CTA",
+      "whats_holding_back": "Final video unavailable"
+    },
+    {
+      "score_id": "SCORE-OVERALL",
+      "value": 92,
+      "threshold": 95,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Most of the first-round edits verified",
+      "whats_holding_back": "Residual qualifiers and launch production remain"
+    }
+  ],
+  "claim_provenance": [
+    {
+      "claim_id": "10624-C01",
+      "quote": "Most owners ask us to pay it, and then half goes on the tenant's ledger.",
+      "provenance": "documented",
+      "source": "knowledge/company/anecdote-log.md · 2026-12-13 and 2026-11-29"
+    },
+    {
+      "claim_id": "10624-C02",
+      "quote": "If an owner pays it themselves, we wait for them to confirm it's paid before charging the tenant.",
+      "provenance": "documented",
+      "source": "knowledge/company/anecdote-log.md · 2026-12-13"
+    }
+  ],
+  "strengths": [
+    "The WordPress video script matches the blog script exactly after normalizing whitespace and block markup.",
+    "The page has three H2 headings, separate resources, and the correct script label for an unrecorded video."
+  ],
+  "article_fixes": [
+    "10624-F03 · Use “Most of our Oakland owners ask us to pay the RAP fee. For eligible units, we bill the tenant’s share after confirming timely payment.” in both script copies and the blog observation. Keep “We send our Oakland owners an annual RAP fee reminder” in the blog. In both scripts use “For this fee cycle, it’s one hundred thirty-seven dollars per covered unit.” In the blog Sources entry link the verified City-hosted regulation to §8.22.500(B), p. 39.",
+    "10624-F04 · Use “Richmond’s annual rental business tax is due by March 1. In Emeryville, March 1 is the delinquency cutoff for the annual business tax for existing landlords.” in Key Takeaways. The corresponding Emeryville sentence in the script already carries the qualifier.",
+    "10624-F05 · Replace the production placeholder with the verified player. Set a clean excerpt, verify thumbnail, captions, chapters, rendered VideoObject and reciprocal links. Use “Video Transcript” after comparing the copy with the final recording."
+  ],
+  "operating_system_improvements": [],
+  "recommendation": "hold_pending_fixes",
+  "notes": "Follow-up to 01-review and 02-revision-response for 10624. Verified the updated AEBP-Dev WordPress draft. Snapshot site-local modification time 2026-12-13 19:27:37 matches the response's reported UTC time. F01 Closed. The matched script gives the fixed staff deadline and distinguishes deposit-interest payment from the penalty cutoff. The City notice is linked. F02 Closed. The matched script gives the AGA cutoff, notice qualifier, relocation triggers and qualifying supplement. The relocation notice is linked. F03 Partially closed. The takeaways qualify the fee and pass-through. The shared script still presents the AEBP charge as automatic and says $137 “a unit” without the coverage qualifier. F04 Partially closed. The script is correctly scoped and the codes are linked. The takeaway still combines the cities' tax rules without the existing-business qualifier. F05 Production pending. H2 and checklist copy fixed. No player, verified captions, thumbnail or rendered VideoObject yet."
+}
