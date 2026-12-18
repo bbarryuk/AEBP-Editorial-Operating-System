@@ -1,0 +1,246 @@
+{
+  "schema_version": "1.0.0",
+  "post_id": 10788,
+  "title": "Virtual Staging and AI Photo Edits in Rental Listings: California's New Disclosure Rule Starting January 1, 2027",
+  "content_type": "cornerstone",
+  "review_mode": "Pre-Publish Audit",
+  "docs_versions": {
+    "doc_01": "0.5",
+    "doc_02": "0.2",
+    "doc_03": "0.3",
+    "doc_07": "0.1",
+    "manifest": "monday-cornerstone-review.md 0.1"
+  },
+  "repo": {
+    "commit": "f3d11bb6c75efb72c30696aeed63ff64fa6e0a71",
+    "state": "clean"
+  },
+  "wordpress": {
+    "post_id": 10788,
+    "status": "draft",
+    "modified_gmt": null,
+    "permalink": "https://dev.alleastbayproperties.com/?p=10788"
+  },
+  "reviewer": {
+    "name": "chatgpt",
+    "identity": "Codex / GPT-6"
+  },
+  "timestamp": "2026-12-18T03:27:00.751Z",
+  "gates": [
+    {
+      "gate_id": "GATE-LEGAL-ACCURACY",
+      "status": "FAIL",
+      "findings": [
+        {
+          "finding_id": "10788-F01",
+          "quote": "rental ads with virtually staged, AI-generated or edited photos need a label next to the image and the unaltered original",
+          "find_type": [
+            "A"
+          ],
+          "root_cause": "The excerpt and Yoast description make originals sound mandatory for fully generated images. The Bottom Line and checklist repeat that omission, while the opening and script reduce capture-device images to photos and do not consistently state the public-page and identification conditions. The disclosure and original-image duties are distinct under §1940.11(b)(1)–(2). knowledge/sources/state/bills/ab-2025-2026.txt, §2 (Civ. Code §1940.11), checked against chaptered AB 2025: https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2025",
+          "fix": "Use this excerpt and meta description: “From Jan. 1, 2027, California rental ads need to label digitally altered images and make the unaltered original available where required.” Use this rule in In Short, Key Facts, the checklist and Bottom Line: “Put a clear disclosure on or next to each digitally altered image. If it began with a camera or another capture device, include the unaltered image in the ad or use a link, URL or QR code to a public page that clearly identifies it. If you use one of those routes, say in the disclosure how to find the original. Fully AI-generated images still need a disclosure.” Use “Include or link to the original where required” in the own-owner table row and soften the checklist platform rule to “If the site can’t display the required label and provide the original where required, use the unaltered image or leave the altered image out.” In the blog script use “If the altered image started with a camera or another capture device, include the unaltered image in the ad. You can also use a link, web address or QR code that takes renters to a public page clearly identifying the original. If you use one, say in the disclosure how to find it. A fully AI-generated image still needs the disclosure.” Replace the carryover lines with “The law gives no express exception for ads already running. Our recommendation is to update those ads before January 1: add the disclosure and make the original available where required.”",
+          "future_prevention": "Check the two statutory requirements independently in all standalone summaries and companion copy."
+        },
+        {
+          "finding_id": "10788-F02",
+          "quote": "Not named in the text. We'd label it (our reading)",
+          "find_type": [
+            "A"
+          ],
+          "root_cause": "The table makes availability of the original depend on the advertiser's choice to label. Replacing a sky adds or changes an element under §1940.11(a)(2)(A)(ii), even though the non-exhaustive examples do not name skies. The three routine-edit rows also need their statutory condition visible in the table itself. knowledge/sources/state/bills/ab-2025-2026.txt, §2 (Civ. Code §1940.11), checked against chaptered AB 2025: https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2025",
+          "fix": "Gray-sky row: “Yes. Replacing the sky changes an element of the image.” Original column: “Yes, for a photo-based edit.” Add just above the table: “The everyday edits marked ‘No’ are exempt only if they do not change how the property is represented.”",
+          "future_prevention": "Check edited elements against the general definition before relying on its list of examples."
+        },
+        {
+          "finding_id": "10788-F03",
+          "quote": "No altered-photo statute",
+          "find_type": [
+            "A",
+            "B"
+          ],
+          "root_cause": "The comparison uses the absence of a dedicated rule for certain ads as an absolute. The 2026 sales rule can already reach licensee-side ads for leaseholds over one year and applies to qualifying alterations of existing images. A generic owner or AI row needs express scope. The carryover interpretation is defensible because the new text has no express exception, but it is a practical reading rather than a separately prescribed December deadline. knowledge/sources/state/bills/ab-2025-2026.txt, §§1–2; https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2025; https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB723; https://law.justia.com/codes/california/code-bpc/division-4/part-1/chapter-1/section-10018-10/",
+          "fix": "Use “Generally outside AB 723’s sales-photo rule” for ordinary 12-month rentals and “AB 723 applied to qualifying altered images in longer leasehold ads by a broker, salesperson or someone acting for them” for the over-one-year row. Use “Outside AB 723 when the owner advertised independently” in the owner row. For the entirely generated row use “AB 723’s definition addressed alteration of an existing image. General false-advertising rules still applied.” In the opening and carryover section use “AB 2025 gives no express exception for ads already running. We recommend updating those ads before January 1.” Cite B&P Code §10018.10(c) for the 2026 leasehold definition and current chaptered AB 2025 for the amendment.",
+          "future_prevention": "Scope historical comparisons to the particular statute and distinguish effective dates from preparation advice."
+        }
+      ]
+    },
+    {
+      "gate_id": "GATE-LOCAL-ACCURACY",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "GATE-TECHNICAL-SEO",
+      "status": "FAIL",
+      "findings": [
+        {
+          "finding_id": "10788-F05",
+          "quote": "Watch the short video version",
+          "find_type": [
+            "A"
+          ],
+          "root_cause": "The draft promises chapter links and a transcript while both drafts contain production placeholders. The snapshot has no featured image. The share buttons already target production and the existing referenced guides and owner CTA resolve.",
+          "fix": "For a paired launch, replace the production placeholder with a working embed, set the featured image and verify chapters, final transcript, reciprocal links, canonical and rendered schema. For an article-first launch, remove the watch CTA and video placeholder until the companion can be played.",
+          "future_prevention": "Verify the two public URLs and production schema after promotion."
+        }
+      ]
+    },
+    {
+      "gate_id": "GATE-COMPLIANCE-RISK",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "GATE-ANECDOTE-INTEGRITY",
+      "status": "FAIL",
+      "findings": [
+        {
+          "finding_id": "10788-F04",
+          "quote": "In our own site analytics this fall, individual listing pages produced far more rental inquiries than any article we published.",
+          "find_type": [
+            "B"
+          ],
+          "root_cause": "The repo documents the photography/staging practice but contains no underlying fall analytics or owner confirmation of this comparison. The draft’s source label does not identify a date range, event definition or report, and the following sentence adds an unsupported inference about the cost of a missing label.",
+          "fix": "Delete the analytics paragraph and its source-list clause. Keep the documented November 12 photography and staging practice. If the comparison stays, give the exact date range and tracked inquiry event and add the supporting report or Brian’s confirmation to the editorial record. Drop the claimed cost effect.",
+          "future_prevention": "Log the supporting analytics and metric definition before publishing first-person performance comparisons."
+        }
+      ]
+    },
+    {
+      "gate_id": "CORNERSTONE-STRUCTURE",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "CORNERSTONE-AEBP-VOICE",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "CORNERSTONE-COMPANION-VIDEO",
+      "status": "PASS"
+    }
+  ],
+  "scores": [
+    {
+      "score_id": "SCORE-SEO",
+      "value": 89,
+      "threshold": 90,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Specific title and production share URLs",
+      "whats_holding_back": "Overbroad metadata and unfinished media"
+    },
+    {
+      "score_id": "SCORE-GEO",
+      "value": 92,
+      "threshold": 95,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Answer-first copy, comparison and five FAQs",
+      "whats_holding_back": "Compact summaries need the original-image distinction"
+    },
+    {
+      "score_id": "SCORE-EEAT",
+      "value": 92,
+      "threshold": 95,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Chaptered bill and confirmed AEBP photography detail",
+      "whats_holding_back": "Analytics comparison lacks an underlying record"
+    },
+    {
+      "score_id": "SCORE-READABILITY",
+      "value": 93,
+      "threshold": 90,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "Photo examples, sample labels and checklist",
+      "whats_holding_back": "Exception needs a single consistent formulation"
+    },
+    {
+      "score_id": "SCORE-CONVERSION",
+      "value": 90,
+      "threshold": 85,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "Clear owner CTA and live target",
+      "whats_holding_back": "Promised video cannot play"
+    },
+    {
+      "score_id": "SCORE-OVERALL",
+      "value": 90,
+      "threshold": 95,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Practical walkthrough for owners and their photographers",
+      "whats_holding_back": "Legal wording, provenance and launch gates remain open"
+    }
+  ],
+  "claim_provenance": [
+    {
+      "claim_id": "10788-C01",
+      "quote": "most of our listing photos come from a professional photographer, and sometimes the agent shoots them",
+      "provenance": "documented",
+      "source": "knowledge/company/anecdote-log.md, 2026-11-12 (Brian confirmation)"
+    },
+    {
+      "claim_id": "10788-C02",
+      "quote": "We've used virtual staging before, but not often.",
+      "provenance": "documented",
+      "source": "knowledge/company/anecdote-log.md, 2026-11-12 (Brian confirmation)"
+    },
+    {
+      "claim_id": "10788-C03",
+      "quote": "Any staged photo we use after January first will carry the label and the original.",
+      "provenance": "documented",
+      "source": "knowledge/company/anecdote-log.md, 2026-11-12 (Brian confirmation)"
+    },
+    {
+      "claim_id": "10788-C04",
+      "quote": "AEBP has managed East Bay rentals since 2005.",
+      "provenance": "documented",
+      "source": "knowledge/company/overview.md"
+    },
+    {
+      "claim_id": "10788-C05",
+      "quote": "We handle the photography, the listing and the compliance details like this one",
+      "provenance": "documented",
+      "source": "knowledge/company/anecdote-log.md, 2026-11-12 (Brian confirmation); knowledge/company/overview.md; https://alleastbayproperties.com/how-aebp-uses-ai/"
+    },
+    {
+      "claim_id": "10788-C06",
+      "quote": "In our own site analytics this fall, individual listing pages produced far more rental inquiries than any article we published.",
+      "provenance": "unverified",
+      "source": null
+    },
+    {
+      "claim_id": "10788-C07",
+      "quote": "Our AI policy already says that if we ever use a virtually staged or edited photo of an owner's property, it will be labeled and the original shown alongside it.",
+      "provenance": "documented",
+      "source": "https://alleastbayproperties.com/how-aebp-uses-ai/"
+    }
+  ],
+  "strengths": [
+    "Keep the label examples, edit-by-edit table and December carryover checklist.",
+    "The November 12 record supports AEBP’s actual photography and staging workflow.",
+    "The first-person photo practice satisfies the cornerstone voice check. The video companion was audited separately."
+  ],
+  "article_fixes": [
+    "10788-F01 — Use this excerpt and meta description: “From Jan. 1, 2027, California rental ads need to label digitally altered images and make the unaltered original available where required.” Use this rule in In Short, Key Facts, the checklist and Bottom Line: “Put a clear disclosure on or next to each digitally altered image. If it began with a camera or another capture device, include the unaltered image in the ad or use a link, URL or QR code to a public page that clearly identifies it. If you use one of those routes, say in the disclosure how to find the original. Fully AI-generated images still need a disclosure.” Use “Include or link to the original where required” in the own-owner table row and soften the checklist platform rule to “If the site can’t display the required label and provide the original where required, use the unaltered image or leave the altered image out.” In the blog script use “If the altered image started with a camera or another capture device, include the unaltered image in the ad. You can also use a link, web address or QR code that takes renters to a public page clearly identifying the original. If you use one, say in the disclosure how to find it. A fully AI-generated image still needs the disclosure.” Replace the carryover lines with “The law gives no express exception for ads already running. Our recommendation is to update those ads before January 1: add the disclosure and make the original available where required.”",
+    "10788-F02 — Gray-sky row: “Yes. Replacing the sky changes an element of the image.” Original column: “Yes, for a photo-based edit.” Add just above the table: “The everyday edits marked ‘No’ are exempt only if they do not change how the property is represented.”",
+    "10788-F03 — Use “Generally outside AB 723’s sales-photo rule” for ordinary 12-month rentals and “AB 723 applied to qualifying altered images in longer leasehold ads by a broker, salesperson or someone acting for them” for the over-one-year row. Use “Outside AB 723 when the owner advertised independently” in the owner row. For the entirely generated row use “AB 723’s definition addressed alteration of an existing image. General false-advertising rules still applied.” In the opening and carryover section use “AB 2025 gives no express exception for ads already running. We recommend updating those ads before January 1.” Cite B&P Code §10018.10(c) for the 2026 leasehold definition and current chaptered AB 2025 for the amendment.",
+    "10788-F05 — For a paired launch, replace the production placeholder with a working embed, set the featured image and verify chapters, final transcript, reciprocal links, canonical and rendered schema. For an article-first launch, remove the watch CTA and video placeholder until the companion can be played.",
+    "10788-F04 — Delete the analytics paragraph and its source-list clause. Keep the documented November 12 photography and staging practice. If the comparison stays, give the exact date range and tracked inquiry event and add the supporting report or Brian’s confirmation to the editorial record. Drop the claimed cost effect."
+  ],
+  "operating_system_improvements": [
+    {
+      "description": "Update the AB 2025 snapshot header and source manifest to record chapter 572 and both code sections.",
+      "target_doc": "knowledge/sources/manifest.json",
+      "type_c_followup": true
+    },
+    {
+      "description": "Check the first sentence of the listing-photo bullet on the linked AI policy page for the same 2026 sales versus 2027 rentals distinction. The public AB 2025 law-library summary should say when the original is required. https://alleastbayproperties.com/how-aebp-uses-ai/",
+      "target_doc": null,
+      "type_c_followup": true
+    }
+  ],
+  "recommendation": "hold_pending_fixes",
+  "notes": "Reviewed the full AEBP-Dev draft snapshot modified 2026-12-17 19:19:45 in site time. The snapshot returned no GMT modification field. GBP was outside the requested scope. Production canonicals, rendered schema and final media remain unverified. Existing related guides and the owner CTA were checked on production."
+}

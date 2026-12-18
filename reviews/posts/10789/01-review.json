@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0.0",
+  "post_id": 10789,
+  "title": "Virtual Staging and AI Listing Photos: California's 2027 Rule Explained (Video)",
+  "content_type": "video",
+  "review_mode": "Pre-Publish Audit",
+  "docs_versions": {
+    "doc_01": "0.5",
+    "doc_02": "0.2",
+    "doc_03": "0.3",
+    "doc_07": "0.1",
+    "manifest": "video-review.md 0.1"
+  },
+  "repo": {
+    "commit": "f3d11bb6c75efb72c30696aeed63ff64fa6e0a71",
+    "state": "clean"
+  },
+  "wordpress": {
+    "post_id": 10789,
+    "status": "draft",
+    "modified_gmt": null,
+    "permalink": "https://dev.alleastbayproperties.com/?post_type=video&p=10789"
+  },
+  "reviewer": {
+    "name": "chatgpt",
+    "identity": "Codex / GPT-6"
+  },
+  "timestamp": "2026-12-18T03:27:00.752Z",
+  "gates": [
+    {
+      "gate_id": "GATE-LEGAL-ACCURACY",
+      "status": "FAIL",
+      "findings": [
+        {
+          "finding_id": "10789-F01",
+          "quote": "If the image started as a photo, the ad also needs the unaltered original, or a link or QR code to it.",
+          "find_type": [
+            "A"
+          ],
+          "root_cause": "Key Takeaways and the script omit the public-page and clear-identification requirements. The summary also omits the disclosure instruction when the original is linked. The intro says right next to the image, while the statute permits on or adjacent. The chapter outline should carry the exception for common edits only when they preserve representation. knowledge/sources/state/bills/ab-2025-2026.txt, §2 (Civ. Code §1940.11), checked against chaptered AB 2025: https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2025",
+          "fix": "Intro: “Starting January 1, 2027, the disclosure goes on or next to the altered image.” Takeaway: “If the altered image began with a camera or another capture device, include the original or provide a link, URL or QR code to a public page that clearly identifies it. Tell readers in the disclosure how to find the original if you use one of those routes.” Outline: “Everyday edits that preserve how the property is represented.” In the script use “If the altered image started with a camera or another capture device, include the unaltered image in the ad. You can also use a link, web address or QR code that takes renters to a public page clearly identifying the original. If you use one, say in the disclosure how to find it. A fully AI-generated image still needs the disclosure.” Replace the carryover lines with “The law gives no express exception for ads already running. Our recommendation is to update those ads before January 1: add the disclosure and make the original available where required.”",
+          "future_prevention": "Check standalone video text and both script copies against §1940.11 before recording."
+        }
+      ]
+    },
+    {
+      "gate_id": "GATE-LOCAL-ACCURACY",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "GATE-TECHNICAL-SEO",
+      "status": "FAIL",
+      "findings": [
+        {
+          "finding_id": "10789-F02",
+          "quote": "Chapter timestamps will be added once the video is live.",
+          "find_type": [
+            "A"
+          ],
+          "root_cause": "The snapshot has a production placeholder, no embed, no chapter timestamps, no thumbnail and no original recording available for playback or transcript verification. The draft correctly labels the dialogue Video Script.",
+          "fix": "Replace “🎥 Video in production. It will appear here once it's live.” with the playable final embed. Verify the published URLs, self-canonicals, reciprocal links and rendered structured data. Set the final thumbnail and add chapter timestamps from the recording. After comparing the text with the recording, label the verbatim block “Video Transcript.” Verify VideoObject against the real media and confirm the owner CTA and reciprocal blog link on the public page.",
+          "future_prevention": "Run a final playback, thumbnail, chapter, schema and transcript check when the video is ready."
+        }
+      ]
+    },
+    {
+      "gate_id": "GATE-COMPLIANCE-RISK",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "GATE-ANECDOTE-INTEGRITY",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "VIDEO-TRANSCRIPT-LITERAL",
+      "status": "PASS"
+    },
+    {
+      "gate_id": "VIDEO-CONSISTENCY",
+      "status": "PASS"
+    }
+  ],
+  "scores": [
+    {
+      "score_id": "SCORE-SEO",
+      "value": 88,
+      "threshold": 90,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Specific topic, dedicated metadata and article links",
+      "whats_holding_back": "Unfinished video and structured data"
+    },
+    {
+      "score_id": "SCORE-GEO",
+      "value": 92,
+      "threshold": 95,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Standalone takeaways and chaptered source link",
+      "whats_holding_back": "Key instructions for accessing the original are incomplete"
+    },
+    {
+      "score_id": "SCORE-EEAT",
+      "value": 94,
+      "threshold": 95,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Confirmed AEBP workflow and primary law source",
+      "whats_holding_back": "Public-page and identifying details are missing"
+    },
+    {
+      "score_id": "SCORE-READABILITY",
+      "value": 94,
+      "threshold": 90,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "Concrete hook and spoken examples",
+      "whats_holding_back": "Carryover wording could identify it as preparation advice"
+    },
+    {
+      "score_id": "SCORE-CONVERSION",
+      "value": 88,
+      "threshold": 85,
+      "status": "PASS",
+      "estimated": true,
+      "whats_working": "Owner CTA and path back to the guide",
+      "whats_holding_back": "Playback is pending"
+    },
+    {
+      "score_id": "SCORE-OVERALL",
+      "value": 90,
+      "threshold": 95,
+      "status": "FAIL",
+      "estimated": true,
+      "whats_working": "Script and article script agree at this snapshot",
+      "whats_holding_back": "Shared edits and launch checks are pending"
+    }
+  ],
+  "claim_provenance": [
+    {
+      "claim_id": "10789-C01",
+      "quote": "most of our listing photos come from a professional photographer, and sometimes the agent shoots them",
+      "provenance": "documented",
+      "source": "knowledge/company/anecdote-log.md, 2026-11-12 (Brian confirmation)"
+    },
+    {
+      "claim_id": "10789-C02",
+      "quote": "We've used virtual staging before, but not often.",
+      "provenance": "documented",
+      "source": "knowledge/company/anecdote-log.md, 2026-11-12 (Brian confirmation)"
+    },
+    {
+      "claim_id": "10789-C03",
+      "quote": "Any staged photo we use after January first will carry the label and the original.",
+      "provenance": "documented",
+      "source": "knowledge/company/anecdote-log.md, 2026-11-12 (Brian confirmation)"
+    },
+    {
+      "claim_id": "10789-C04",
+      "quote": "AEBP has managed East Bay rentals since 2005.",
+      "provenance": "documented",
+      "source": "knowledge/company/overview.md"
+    },
+    {
+      "claim_id": "10789-C05",
+      "quote": "We handle the photography, the listing and the compliance details like this one",
+      "provenance": "documented",
+      "source": "knowledge/company/anecdote-log.md, 2026-11-12 (Brian confirmation); knowledge/company/overview.md; https://alleastbayproperties.com/how-aebp-uses-ai/"
+    }
+  ],
+  "strengths": [
+    "The empty-room and utility-pole examples show what a substantive edit looks like.",
+    "The draft uses Video Script and has matching dialogue in the article. Apply the same revisions to both copies before recording."
+  ],
+  "article_fixes": [
+    "10789-F01 — Intro: “Starting January 1, 2027, the disclosure goes on or next to the altered image.” Takeaway: “If the altered image began with a camera or another capture device, include the original or provide a link, URL or QR code to a public page that clearly identifies it. Tell readers in the disclosure how to find the original if you use one of those routes.” Outline: “Everyday edits that preserve how the property is represented.” In the script use “If the altered image started with a camera or another capture device, include the unaltered image in the ad. You can also use a link, web address or QR code that takes renters to a public page clearly identifying the original. If you use one, say in the disclosure how to find it. A fully AI-generated image still needs the disclosure.” Replace the carryover lines with “The law gives no express exception for ads already running. Our recommendation is to update those ads before January 1: add the disclosure and make the original available where required.”",
+    "10789-F02 — Replace “🎥 Video in production. It will appear here once it's live.” with the playable final embed. Verify the published URLs, self-canonicals, reciprocal links and rendered structured data. Set the final thumbnail and add chapter timestamps from the recording. After comparing the text with the recording, label the verbatim block “Video Transcript.” Verify VideoObject against the real media and confirm the owner CTA and reciprocal blog link on the public page."
+  ],
+  "operating_system_improvements": [],
+  "recommendation": "hold_pending_fixes",
+  "notes": "Reviewed the full AEBP-Dev draft snapshot modified 2026-12-17 19:20:29 in site time. The snapshot returned no GMT modification field. VIDEO-TRANSCRIPT-LITERAL passes for draft labeling. Verbatim comparison is pending the recording. VIDEO-CONSISTENCY passes for script parity, with shared legal and clarity edits tracked separately. The final video, schema and production links are pending."
+}
